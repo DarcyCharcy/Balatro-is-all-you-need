@@ -1,0 +1,17 @@
+{
+  "target": 50000,
+  "current": 35124,
+  "chips": 50,
+  "mult": 6,
+  "played": [
+    {"id": "glass Q", "glass": true, "effects": "c10 m5"},
+    {"id": "J", "effects": "c10 m5"},
+    {"id": "red lucky 10", "red": true, "effects": "c10"},
+    {"id": "6", "effects": "c6 c30 c10"},
+    {"id": "3", "effects": "c3 c30 c10"}
+  ],
+  "jokers": [
+    {"id": "scaling", "effects": "x1.56"},
+    {"id": "finisher", "effects": "x2"}
+  ]
+}

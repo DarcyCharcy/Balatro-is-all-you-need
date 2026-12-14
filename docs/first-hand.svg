@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="404" viewBox="0 0 1120 404" role="img" aria-labelledby="title desc">
+  <title id="title">The Glass Queen goes last</title>
+  <desc id="desc">A hand needs 14,876 points. With the Glass Queen before the Jack it scores 12,286. Dragging her past the Jack and the Red Seal ten raises that to 15,078.</desc>
+  <defs>
+    <linearGradient id="felt" x2="1" y2="1">
+      <stop stop-color="#113b36"/>
+      <stop offset="1" stop-color="#092825"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="1" y2="1">
+      <stop stop-color="#edfffb"/>
+      <stop offset=".5" stop-color="#93e6dd"/>
+      <stop offset=".51" stop-color="#b7f5eb"/>
+      <stop offset="1" stop-color="#65cdbc"/>
+    </linearGradient>
+    <g id="base">
+      <rect y="4" width="74" height="96" rx="8" fill="#061f1b"/>
+      <rect width="74" height="96" rx="8" fill="#fcf6df"/>
+    </g>
+    <path id="spade" d="M0-13C-3-8-12-4-12 3A6.4 6.4 0 0 0 -1 7Q-1 12-5 14H5Q1 12 1 7A6.4 6.4 0 0 0 12 3C12-4 3-8 0-13" fill="#183e39"/>
+    <g id="q">
+      <rect y="4" width="74" height="96" rx="8" fill="#061f1b"/>
+      <rect x="1" y="1" width="72" height="94" rx="7" fill="url(#glass)" stroke="#eafffa" stroke-width="2"/>
+      <text x="10" y="34">Q</text>
+      <use xlink:href="#spade" transform="translate(49 52) scale(.78)"/>
+      <text x="11" y="83" font-size="21">×2</text>
+      <path d="M49 17h14M56 10v14" stroke="white" stroke-width="3"/>
+    </g>
+    <g id="j"><use xlink:href="#base"/><text x="10" y="34">J</text><use xlink:href="#spade" transform="translate(46 57)"/><text x="9" y="84" fill="#137b5d" font-size="19">+5</text></g>
+    <g id="ten"><use xlink:href="#base"/><text x="8" y="34">10</text><use xlink:href="#spade" transform="translate(44 57)"/>
+      <circle cx="18" cy="78" r="12" fill="#c03d35"/><circle cx="18" cy="78" r="8" fill="none" stroke="#ffab8d" stroke-width="1.7"/>
+    </g>
+    <g id="six"><use xlink:href="#base"/><text x="10" y="34">6</text><use xlink:href="#spade" transform="translate(44 57)"/></g>
+    <g id="three"><use xlink:href="#base"/><text x="10" y="34">3</text><use xlink:href="#spade" transform="translate(44 57)"/></g>
+  </defs>
+  <rect width="1120" height="404" rx="24" fill="url(#felt)"/>
+  <rect x="12" y="12" width="1096" height="380" rx="17" fill="none" stroke="#427365"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="52" y="66" fill="#fcf6df" font-size="35" font-weight="700">Play the Glass Queen last</text>
+    <text x="1066" y="62" text-anchor="end" fill="#b0d9c9" font-size="21" font-weight="600">14,876 points needed</text>
+    <path d="M52 91H1068M52 237H1068" stroke="#467664" stroke-dasharray="4 5"/>
+    <g fill="#c7e3d5" font-size="20" font-weight="700" letter-spacing="2">
+      <text x="52" y="157">BEFORE</text><text x="52" y="303">AFTER</text>
+    </g>
+    <g fill="#9bc8b7" font-size="18">
+      <text x="52" y="185">Q before J</text><text x="52" y="331">J before Q</text>
+    </g>
+    <g font-size="32" fill="#143731" font-weight="700">
+      <g transform="translate(218 114)">
+        <use xlink:href="#q"/><use xlink:href="#j" x="87"/><use xlink:href="#ten" x="174"/><use xlink:href="#six" x="261"/><use xlink:href="#three" x="348"/>
+      </g>
+      <g transform="translate(218 260)">
+        <use xlink:href="#j"/><use xlink:href="#six" x="87"/><use xlink:href="#three" x="174"/><use xlink:href="#ten" x="261"/><use xlink:href="#q" x="348"/>
+      </g>
+    </g>
+    <g fill="#a5ccb9" font-size="19">
+      <text x="690" y="156">6 × 2 + 5 + 5</text>
+      <text x="690" y="183" font-weight="700" fill="#f6efd8">22 Mult</text>
+      <text x="690" y="302">(6 + 5) × 2 + 5</text>
+      <text x="690" y="329" font-weight="700" fill="#f6efd8">27 Mult</text>
+    </g>
+    <g text-anchor="end" font-size="48" font-weight="700">
+      <text x="1066" y="164" fill="#ffb5a5">12,286</text>
+      <text x="1066" y="310" fill="#8ceed0">15,078</text>
+      <g font-size="18" letter-spacing=".5">
+        <text x="1066" y="192" fill="#ffb5a5">2,590 short</text>
+        <text x="1066" y="338" fill="#8ceed0">202 to spare</text>
+      </g>
+    </g>
+  </g>
+</svg>

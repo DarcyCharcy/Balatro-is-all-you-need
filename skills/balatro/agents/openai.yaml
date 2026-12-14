@@ -1,0 +1,4 @@
+interface:
+  display_name: "Balatro is all you need"
+  short_description: "Play or coach Balatro with verified moves and scoring"
+  default_prompt: "Use $balatro to inspect my current Balatro hand and explain the best play before acting."
