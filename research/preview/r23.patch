@@ -1,0 +1,284 @@
+--- a/skills/balatro/scripts/red_gold/adaptive.py
++++ b/skills/balatro/scripts/red_gold/adaptive.py
+@@ -109,6 +109,10 @@
+         z = s["plan"]
+         out["plan"] = {k: round(v, 6) for k, v in z["w"].items()}
+         out["plan"]["base_blend"] = 0.54 if z["checked"] < 500 or z["loss"] <= z["reference"] else 0.12
++    if "payout" in s:
++        import earnings
++
++        out["payout"] = earnings.model(s["payout"])
+     if "offers" in s:
+         import decision_set
+
+@@ -163,6 +167,11 @@
+     import decision_set
+
+     s["offers"] = decision_set.initial()
++    for name in ("w", "acc", "moments"):
++        s["offers"][name] = deepcopy(parent["offers"][name])
++    import earnings
++
++    s["payout"] = earnings.initial()
+     s["response"] = response.initial()
+     prior = deepcopy(parent["response"])
+     for name in ("w", "acc", "credit"):
+@@ -355,6 +364,10 @@
+         financing.learn(state["financing"], trace)
+     if "response" in state:
+         response.learn(state["response"], trace)
++    if "payout" in state:
++        import earnings
++
++        earnings.learn(state["payout"], trace)
+     if "offers" in state:
+         import decision_set
+
+--- a/skills/balatro/scripts/red_gold/policy.py
++++ b/skills/balatro/scripts/red_gold/policy.py
+@@ -86,6 +86,9 @@
+         "level_feedback": (1.0, 0.38, 0.0, 1.7),
+         "stacked_levels": (1.0, 0.36, 0.0, 1.9),
+         "seal_response": (1.0, 0.42, 0.0, 2.1),
++        "payback": (1.0, 0.46, 0.0, 2.4),
++        "runway": (1.0, 0.46, 0.0, 2.1),
++        "cash_quality": (1.0, 0.39, 0.0, 2.4),
+     }
+ )
+ START = {k: v[0] for k, v in SPEC.items()}
+@@ -419,9 +422,7 @@
+         sy += 8
+     if name == "vagabond" and a <= 3 and cash(s) <= 9:
+         sy += 4
+-    if name == "lucky_cat" and any(
+-        mod(q).get("enhancement") == "LUCKY" for q in s.get("composition", [])
+-    ):
++    if name == "lucky_cat" and any(mod(q).get("enhancement") == "LUCKY" for q in s.get("composition", [])):
+         sy += 5
+     if name == "shoot_the_moon" and k["j_mime"]:
+         sy += 6
+@@ -532,9 +533,7 @@
+     value = chips * w["chips"] * (1.28 if nch == 0 else 0.77 if nch == 1 else 0.5)
+     value += flat * w["flat"] * (1.34 if nfl == 0 else 0.95 if nfl == 1 else 0.67)
+     value += prod * w["product"] * (0.63 if a <= 2 and not nfl else 1.12 if late else 1.0)
+-    value += ENGINE.get(name, 0) * w["engine"] + ECON.get(name, 0) * w["economy"] * (
+-        0.50 if late else 1.0
+-    )
++    value += ENGINE.get(name, 0) * w["engine"] + ECON.get(name, 0) * w["economy"] * (0.50 if late else 1.0)
+     value += SCALE.get(name, 0) * w["scaling"] * max(0.10, (9 - a) / 7)
+     value += sy
+     if name in (
+@@ -689,9 +688,7 @@
+     ok = [i for i in h.all if h.ok[i] and i not in h.force]
+     rejected = set(h.force)
+     if h.dark:
+-        d = list(dict.fromkeys(list(h.force) + list(h.dark[::-1]) + [i for i in h.all if not h.ok[i]]))[
+-            :5
+-        ]
++        d = list(dict.fromkeys(list(h.force) + list(h.dark[::-1]) + [i for i in h.all if not h.ok[i]]))[:5]
+         return d, 1.3, "hidden"
+     options = []
+
+@@ -1127,12 +1124,7 @@
+                     utility += 0.7 * w["growth"]
+                 if len(ix) == 4 and k["j_square"]:
+                     utility += 0.45 * w["growth"]
+-        if (
+-            h.blind == "The Arm"
+-            and h.levels[NAMES[kind]]["level"] > 1
+-            and h.hl >= 2
+-            and s["ante_num"] < 8
+-        ):
++        if h.blind == "The Arm" and h.levels[NAMES[kind]]["level"] > 1 and h.hl >= 2 and s["ante_num"] < 8:
+             # A lower-level clear avoids losing an investment in the main hand.
+             # Do not sacrifice a definite clear just to avoid that penalty.
+             utility -= 2.4 if covers else 1.0 if n * h.hl >= target * 0.84 else 0.3
+@@ -1364,9 +1356,7 @@
+             if redirect:
+                 return redirect
+         if selection:
+-            return (
+-                reconsider(h, selected, candidates, seen, selection) if not masked_jokers else selection
+-            )
++            return reconsider(h, selected, candidates, seen, selection) if not masked_jokers else selection
+     if not covers and h.dl > 0 and disc and selection is None:
+         sc = h.classify(ix)[1]
+         need = target / max(1, h.hl)
+--- a/skills/balatro/scripts/red_gold/portfolio.py
++++ b/skills/balatro/scripts/red_gold/portfolio.py
+@@ -1,4 +1,4 @@
+-"""Compare full visible shop options with the previous one-offer decision.
++"""Compare visible Joker trades with and without extrapolating net income.
+
+ Randomize before seeing the opening, initially balanced. After the first balanced cohort of
+ assignments, sample on a beta-posterior scale using settlement and partial progress.
+@@ -9,17 +9,18 @@
+ from policy import interest
+
+
+-def initial(packs=False, levels=False, market=False):
++def initial(packs=False, levels=False, market=False, payout=False):
+     return dict(
+         block=[],
+         assigned=0,
+-        balanced=1024 if levels or market else 512 if packs else 128,
++        balanced=1024 if levels or market or payout else 512 if packs else 128,
++        payout=payout,
+         market=market,
+         levels=levels,
+         packs=packs,
+         cells={
+             str(k): dict(n=0, wins=0, ante=0, reward=0.0, a5=0, a7=0)
+-            for k in range(2 if packs or market else 4)
++            for k in range(2 if packs or market or payout else 4)
+         },
+     )
+
+@@ -65,7 +66,7 @@
+     q["a5"] += int(a >= 5)
+     q["a7"] += int(a >= 7)
+     q["reward"] += 0.78 * int(result["won"]) + 0.22 * min(1, max(0, (a - 1) / 7))
+-    if (s.get("packs") or s.get("levels") or s.get("market")) and trace is not None:
++    if (s.get("packs") or s.get("levels") or s.get("market") or s.get("payout")) and trace is not None:
+         exit3 = next((z for z in trace if z["method"] == "next_round" and z["a"] == 3), None)
+         paid = sum(
+             z["money"] - z["after"]
+@@ -83,7 +84,7 @@
+             ("rich", int(bool(exit3 and exit3["money"] >= 25))),
+         ):
+             q[name] = q.get(name, 0) + value
+-        if s.get("levels") or s.get("market"):
++        if s.get("levels") or s.get("market") or s.get("payout"):
+             import planet_credit
+
+             exposures = list(planet_credit.receipts(trace))
+@@ -104,7 +105,29 @@
+                 ),
+             ):
+                 q[name] = q.get(name, 0) + value
+-        if s.get("market"):
++        if s.get("payout"):
++            billed = [t for t in trace if t.get("income_quotes")]
++            from market import FUND
++
++            last = [x for x in trace if x["method"] == "next_round" and x["a"] <= 4]
++            for name, val in (
++                ("interventions", len(billed)),
++                ("repriced", sum(sum(abs(i["change"]) >= 1 for i in t["income_quotes"]) for t in billed)),
++                ("restored", sum(sum(i["added"] for i in t["income_quotes"]) for t in billed)),
++                (
++                    "savings",
++                    sum(
++                        t["method"] == "next_round"
++                        and any(i["quoted"] > 0 and i["score"] <= 0 for i in t["income_quotes"])
++                        for t in billed
++                    ),
++                ),
++                ("earn", int(bool(exit3 and set(exit3["jokers"]) & FUND))),
++                ("sales", sum(t["method"] == "sell" and t["a"] <= 4 for t in trace)),
++                ("balance_exits", sum(t["money"] >= 25 for t in last)),
++            ):
++                q[name] = q.get(name, 0) + int(val)
++        if s.get("market") or s.get("payout"):
+             market = [t["adapt"]["offers"] for t in trace if t.get("adapt", {}).get("offers")]
+             for name, val in (
+                 ("sets", len(market)),
+@@ -119,6 +142,17 @@
+
+
+ def summary(s):
++    if s.get("payout"):
++        return dict(
++            assigned=s["assigned"],
++            balanced=s["balanced"],
++            recommended=recommended(s),
++            fixed=s.get("fixed"),
++            cells=[
++                dict(q, mode=int(k), expected_reward=average(q), payout=bool(int(k)))
++                for k, q in s["cells"].items()
++            ],
++        )
+     if s.get("market"):
+         return dict(
+             assigned=s["assigned"],
+--- a/skills/balatro/scripts/red_gold/power.py
++++ b/skills/balatro/scripts/red_gold/power.py
+@@ -7,6 +7,7 @@
+ import capital
+ import closing
+ import decision_set
++import earnings as payout_model
+ import leafrisk
+ import leases
+ import levels
+@@ -308,8 +309,7 @@
+         if "j_madness" in k or (
+             a < 5
+             and any(
+-                q in k
+-                for q in ("j_green_joker", "j_square", "j_ride_the_bus", "j_trousers", "j_supernova")
++                q in k for q in ("j_green_joker", "j_square", "j_ride_the_bus", "j_trousers", "j_supernova")
+             )
+         ):
+             return False
+@@ -754,6 +754,11 @@
+             in_danger = clear < (0.63 if a <= 4 else 0.71) or (in_danger and clear < 0.82)
+             if a <= 3:
+                 early_short = (early_short and clear < 0.9) or clear < 0.68
++        import vessel_guard
++
++        rescue_boss = vessel_guard.prepare(self, s, weak, clear)
++        if rescue_boss:
++            s["_boss_finance"] = rescue_boss
+         poor = money < 17 and a <= 4 and weak > 0.93
+
+         has_flat = any((altkind(q) in FLAT or edition(q) == "HOLO") and active(q) for q in js)
+@@ -844,6 +849,9 @@
+         if plan and (boss_shop or self.purchases < 16):
+             self.purchases += 1
+             return plan
++        secure = vessel_guard.secure(self, s, rescue_boss)
++        if secure is not None:
++            return secure
+         if self.purchases >= 16 and not boss_shop:
+             return act("next_round")
+         if cont == 0:
+@@ -963,9 +971,7 @@
+                 ):
+                     if name.startswith("p_standard") and not blue_in_stock(s) and a <= 4:
+                         pass
+-                    elif name.startswith("p_celestial") and "v_telescope" in (
+-                        s.get("used_vouchers") or {}
+-                    ):
++                    elif name.startswith("p_celestial") and "v_telescope" in (s.get("used_vouchers") or {}):
+                         pass
+                     elif name.startswith("p_buffoon") or name.startswith("p_arcana") and v >= 11:
+                         pass
+@@ -1671,6 +1677,7 @@
+             if v > 0:
+                 offer(v, c, i, "pack", why)
+         if self.adaptive:
++            payout_model.price_options(self, s, opts, weak)
+             response = self.adaptive.shop(
+                 s,
+                 budget,
+--- a/skills/balatro/scripts/red_gold/public_shop.py
++++ b/skills/balatro/scripts/red_gold/public_shop.py
+@@ -52,6 +52,8 @@
+     }
+     if s.get("ante_num") == 8 and getattr(p, "eighth_big_tag", ""):
+         flags0["eighth_big_tag"] = p.eighth_big_tag
++    if s.get("ante_num") == 8 and getattr(p, "boss_rolls", {}).get(8):
++        flags0["boss_rolls"] = {8: p.boss_rolls[8]}
+     return {"state": state, "context": flags0}
+
+
+@@ -60,6 +62,8 @@
+     for name, value in snap["context"].items():
+         if name == "sold" or name == "invalid":
+             value = set(value)
++        if name == "boss_rolls":
++            value = {int(k): int(v) for k, v in value.items()}
+         setattr(actor, name, value)
+     # Surrogate labels distinguish visible offers from owned Jokers in a replay.
+     for a, name in enumerate(("jokers", "consumables", "shop", "packs", "vouchers")):

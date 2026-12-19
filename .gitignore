@@ -16,3 +16,6 @@ dist/
 *.jpeg
 *.webp
 *.zip
+*.dylib
+*.so
+*.o

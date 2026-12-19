@@ -1,0 +1,122 @@
+{
+  "series": "R22",
+  "deck": "RED",
+  "stake": "GOLD",
+  "snapshot_update": 53,
+  "scalar_count": 48,
+  "file_sha256": "ae953720855df768246eb78b81959dce0fa10a6727b5c5280eb9ad138646f062",
+  "groups": [
+    {
+      "arm": "training",
+      "update": null,
+      "games": 860,
+      "wins": 82,
+      "ante_counts": [
+        35,
+        56,
+        74,
+        115,
+        220,
+        150,
+        61,
+        149
+      ]
+    },
+    {
+      "arm": "before",
+      "update": 16,
+      "games": 50,
+      "wins": 10,
+      "ante_counts": [
+        3,
+        2,
+        7,
+        6,
+        10,
+        8,
+        3,
+        11
+      ]
+    },
+    {
+      "arm": "after",
+      "update": 16,
+      "games": 50,
+      "wins": 7,
+      "ante_counts": [
+        1,
+        3,
+        2,
+        5,
+        10,
+        16,
+        5,
+        8
+      ]
+    },
+    {
+      "arm": "after",
+      "update": 32,
+      "games": 50,
+      "wins": 8,
+      "ante_counts": [
+        1,
+        3,
+        2,
+        7,
+        20,
+        4,
+        3,
+        10
+      ]
+    },
+    {
+      "arm": "before",
+      "update": 32,
+      "games": 50,
+      "wins": 4,
+      "ante_counts": [
+        0,
+        2,
+        9,
+        9,
+        10,
+        11,
+        2,
+        7
+      ]
+    },
+    {
+      "arm": "before",
+      "update": 48,
+      "games": 50,
+      "wins": 5,
+      "ante_counts": [
+        0,
+        4,
+        5,
+        6,
+        14,
+        8,
+        8,
+        5
+      ]
+    },
+    {
+      "arm": "after",
+      "update": 48,
+      "games": 50,
+      "wins": 2,
+      "ante_counts": [
+        2,
+        5,
+        6,
+        8,
+        10,
+        11,
+        2,
+        6
+      ]
+    }
+  ]
+}

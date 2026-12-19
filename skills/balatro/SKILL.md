@@ -1,11 +1,11 @@
 ---
 name: balatro
-description: "Coach or play Balatro (小丑牌) from screenshots or a live desktop game, especially macOS Balatro+. Use for hand scoring, Joker and card order, shops, Ante 8 runs, stake progression, collection unlocks and run reviews. Supports English and Chinese. Use a phone-specific skill for iPhone mirroring."
+description: "Coach or play Balatro (小丑牌) from screenshots or a live desktop game, especially macOS Balatro+. Use for scoring, card and Joker order, shops, Ante 8 runs, stake progression, unlocks, run reviews and offline Red Deck Gold Stake (红牌金注) policy experiments. Supports English and Chinese. Use a phone-specific skill for iPhone mirroring."
 ---
 
 # Balatro is all you need
 
-Respond in the player's language. Treat the visible game as the source of truth. Commands below are relative to this skill directory, regardless of the current workspace. The Python helpers use only the standard library.
+Respond in the player's language. Treat the visible game as the source of truth. Commands below are relative to this skill directory, regardless of the current workspace. Core calculators use the Python standard library. The optional R22 policy also needs a local C++17 build for decision examples.
 
 ## Pick the requested mode
 
@@ -13,6 +13,7 @@ Respond in the player's language. Treat the visible game as the source of truth.
 - **Play / 实战** — Use app-specific screenshot and gesture tools only when the player requests play. Read [controls](references/controls.md) first. A request to continue means resume the existing run. Starting over, repeated attempts, moving between decks and Endless mode each follow the user's actual goal.
 - **Collect / 收藏** — Check the active profile and current collection against [unlock routes](references/collection.md). Separate a condition met, an item found, and a persistent collection entry. Preserve a viable winning line when collecting incidental items.
 - **Review / 复盘** — Use the supplied evidence or [local run log](references/session.md). Separate confirmed results from hypotheses. Keep private history out of shared files.
+- **Model / 红牌金注** — For R22 weights, training results, a standard opening hand or a shop experiment, read the [model guide](references/red-gold.md). Start with `python3 scripts/red_gold/advise.py info`. Use the decision tools only for matching inputs. The shop fixture is synthetic. Report the chosen action, assumptions and any experimental override. Never infer a run win rate from a draw sample or a mixed training total.
 
 If control is unavailable, say what is missing and continue with any available screenshot. Use only the normal game UI. Do not read or edit game saves, change cloud settings, inject code, install mods or take over the system pointer. Pause input immediately on a player takeover or stop request.
 
