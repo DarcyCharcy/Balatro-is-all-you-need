@@ -1,0 +1,29 @@
+{
+  "history": {
+    "games": 1848,
+    "wins": 202,
+    "actions": 54020,
+    "losses": 1646
+  },
+  "train": {
+    "episodes": 117,
+    "rows": 686,
+    "actions": 1455
+  },
+  "tune": {
+    "episodes": 28,
+    "rows": 168,
+    "actions": 351
+  },
+  "holdout": {
+    "episodes": 46,
+    "rows": 286,
+    "actions": 617
+  },
+  "digest": {
+    "history": "7d2f797eae2b51e09cd787daf0ec9811c27e30cb7d260c0d9cbcdfc9dc271b2a",
+    "train": "45f3066fec050f4f7ec303a1b1c2f5d031f99614b2303e5d8ae0d512aa256ef3",
+    "tune": "415f17fc54a64f18e6593d8ccba5797f0c68c1c606c5ff14f1847668cf4d6efe",
+    "holdout": "9249c3ae13186615d6487788597495458fe5819609dd5d47947c1e998ce5cb17"
+  }
+}

@@ -1,0 +1,779 @@
+{
+ "generation": 0,
+ "seed": 32221226,
+ "hard": 0,
+ "q": {
+  "architecture": "R29 masked dueling Q",
+  "target": "supplied multi-step return",
+  "seed": 32221226,
+  "parameters": 32513,
+  "state_features": 19,
+  "action_features": 43,
+  "historical_rows": 54020,
+  "historical_labels": 54020,
+  "paired_rows": 686,
+  "paired_labels": 1455,
+  "pairs": 852,
+  "paired_three_actions": 83,
+  "pair_weight": 1.5,
+  "batch_sizes": [
+   512,
+   96
+  ],
+  "learning_rates": [
+   0.0015,
+   0.0004
+  ],
+  "history": {
+   "pretrain": [
+    {
+     "epoch": 1,
+     "loss": 0.047070803541534256,
+     "return_mse": 0.047070803541534256,
+     "pair_gap_mse": null
+    },
+    {
+     "epoch": 2,
+     "loss": 0.044599533561577136,
+     "return_mse": 0.044599533561577136,
+     "pair_gap_mse": null
+    },
+    {
+     "epoch": 3,
+     "loss": 0.0442009430010422,
+     "return_mse": 0.0442009430010422,
+     "pair_gap_mse": null
+    },
+    {
+     "epoch": 4,
+     "loss": 0.0440350860969661,
+     "return_mse": 0.0440350860969661,
+     "pair_gap_mse": null
+    },
+    {
+     "epoch": 5,
+     "loss": 0.04363903142829067,
+     "return_mse": 0.04363903142829067,
+     "pair_gap_mse": null
+    }
+   ],
+   "paired": [
+    {
+     "epoch": 1,
+     "loss": 0.05966348980849408,
+     "return_mse": 0.035206822814208075,
+     "pair_gap_mse": 0.01630444497680536
+    },
+    {
+     "epoch": 2,
+     "loss": 0.05691159896704615,
+     "return_mse": 0.03309458719007128,
+     "pair_gap_mse": 0.015878007825974472
+    },
+    {
+     "epoch": 3,
+     "loss": 0.0561896042990615,
+     "return_mse": 0.032596891344071476,
+     "pair_gap_mse": 0.01572847578663694
+    },
+    {
+     "epoch": 4,
+     "loss": 0.055387677532503975,
+     "return_mse": 0.032012723060460546,
+     "pair_gap_mse": 0.01558330345290656
+    },
+    {
+     "epoch": 5,
+     "loss": 0.05466095612278485,
+     "return_mse": 0.03146348427709616,
+     "pair_gap_mse": 0.015464981588868984
+    },
+    {
+     "epoch": 6,
+     "loss": 0.05405642307273848,
+     "return_mse": 0.03104775503234335,
+     "pair_gap_mse": 0.015339112039601142
+    },
+    {
+     "epoch": 7,
+     "loss": 0.053590784479291026,
+     "return_mse": 0.030718431441498915,
+     "pair_gap_mse": 0.01524823555402436
+    },
+    {
+     "epoch": 8,
+     "loss": 0.053039464219839856,
+     "return_mse": 0.030388668744279066,
+     "pair_gap_mse": 0.015100529944149468
+    },
+    {
+     "epoch": 9,
+     "loss": 0.052584967899079224,
+     "return_mse": 0.030103959012830916,
+     "pair_gap_mse": 0.014987338562400974
+    },
+    {
+     "epoch": 10,
+     "loss": 0.052016341608050264,
+     "return_mse": 0.029830042593202856,
+     "pair_gap_mse": 0.014790866267392221
+    },
+    {
+     "epoch": 11,
+     "loss": 0.05158835358418112,
+     "return_mse": 0.029576496582250207,
+     "pair_gap_mse": 0.014674571971341142
+    },
+    {
+     "epoch": 12,
+     "loss": 0.05110156783730921,
+     "return_mse": 0.029343799147591994,
+     "pair_gap_mse": 0.0145051794020736
+    }
+   ]
+  },
+  "pretrain_loss": [
+   0.047070803541534256,
+   0.044599533561577136,
+   0.0442009430010422,
+   0.0440350860969661,
+   0.04363903142829067
+  ],
+  "paired_loss": [
+   0.05966348980849408,
+   0.05691159896704615,
+   0.0561896042990615,
+   0.055387677532503975,
+   0.05466095612278485,
+   0.05405642307273848,
+   0.053590784479291026,
+   0.053039464219839856,
+   0.052584967899079224,
+   0.052016341608050264,
+   0.05158835358418112,
+   0.05110156783730921
+  ]
+ },
+ "tree": {
+  "version": 1,
+  "depth": 2,
+  "transitions": 54020,
+  "episodes": 1848,
+  "child_nodes": 52172,
+  "child_actions": 137222,
+  "terminals": 1269,
+  "truncated": 579,
+  "buckets": 12,
+  "max_branches": 40,
+  "max_mix": 0.32,
+  "prior_mass": 16.0,
+  "per_episode_cap": 1
+ },
+ "transformers": {
+  "format": "R31-shop-set-and-action-fields-1",
+  "parameters": 56210,
+  "history_rows": 54020,
+  "paired_rows": 686,
+  "paired_actions": 1455,
+  "members": {
+   "ShopSet": {
+    "seed": 32224380,
+    "parameters": 41137,
+    "history": [
+     {
+      "loss": 0.6390474069829077
+     },
+     {
+      "loss": 0.6332305430880479
+     },
+     {
+      "loss": 0.6325957016740098
+     },
+     {
+      "loss": 0.6318691814621039
+     }
+    ],
+    "paired": [
+     {
+      "loss": 0.7065938528703184,
+      "mean_pair_huber": 0.0374002372710246
+     },
+     {
+      "loss": 0.7039456867963163,
+      "mean_pair_huber": 0.03749591025249604
+     },
+     {
+      "loss": 0.7036024344210722,
+      "mean_pair_huber": 0.03746824101178361
+     },
+     {
+      "loss": 0.7019366667152493,
+      "mean_pair_huber": 0.03736173654241221
+     },
+     {
+      "loss": 0.7006645972457641,
+      "mean_pair_huber": 0.037425733299019034
+     },
+     {
+      "loss": 0.7005268853190342,
+      "mean_pair_huber": 0.03753079573892643
+     },
+     {
+      "loss": 0.6985968742356704,
+      "mean_pair_huber": 0.036794730942728913
+     },
+     {
+      "loss": 0.6992529352621851,
+      "mean_pair_huber": 0.03746718932866355
+     },
+     {
+      "loss": 0.6994856547336189,
+      "mean_pair_huber": 0.03734220103863029
+     },
+     {
+      "loss": 0.6981321693161834,
+      "mean_pair_huber": 0.03721030043443507
+     }
+    ]
+   },
+   "ActionFields": {
+    "seed": 32224406,
+    "parameters": 15073,
+    "history": [
+     {
+      "loss": 0.048685719961316355
+     },
+     {
+      "loss": 0.045037469559413595
+     },
+     {
+      "loss": 0.04467314828417558
+     },
+     {
+      "loss": 0.04436945647100571
+     }
+    ],
+    "paired": [
+     {
+      "loss": 0.09373246152334068,
+      "mean_pair_huber": 0.038547884998707316
+     },
+     {
+      "loss": 0.09064756897508924,
+      "mean_pair_huber": 0.03754601292529363
+     },
+     {
+      "loss": 0.09003996601431433,
+      "mean_pair_huber": 0.03750357657410313
+     },
+     {
+      "loss": 0.0894353608261392,
+      "mean_pair_huber": 0.03737111637265619
+     },
+     {
+      "loss": 0.08846354108770804,
+      "mean_pair_huber": 0.036825098640369605
+     },
+     {
+      "loss": 0.08901024868293685,
+      "mean_pair_huber": 0.0372454558577899
+     },
+     {
+      "loss": 0.08839517469048153,
+      "mean_pair_huber": 0.03701283089794848
+     },
+     {
+      "loss": 0.08800489198058062,
+      "mean_pair_huber": 0.036934662186717156
+     },
+     {
+      "loss": 0.08733819653185046,
+      "mean_pair_huber": 0.0366927564317909
+     },
+     {
+      "loss": 0.0869961311828899,
+      "mean_pair_huber": 0.03665075384884117
+     }
+    ]
+   }
+  }
+ },
+ "trials": [
+  {
+   "generation": 0,
+   "config": [
+    0.5,
+    0.25,
+    0.25,
+    0.01,
+    0.004
+   ],
+   "metrics": {
+    "passed": 154,
+    "four": 122,
+    "keep": 83,
+    "buy": 72,
+    "changed": 77,
+    "next_round": 81,
+    "reroll": 15,
+    "n": 168,
+    "seeds": 28,
+    "objective": 0.44302393925080313,
+    "utility": 0.5026655038690476,
+    "regret": 0.03770645238095236,
+    "mean_cash": 26.75595238095238
+   }
+  },
+  {
+   "generation": 0,
+   "config": [
+    0.5,
+    0.25,
+    0.25,
+    0.02,
+    0.002
+   ],
+   "metrics": {
+    "passed": 154,
+    "four": 124,
+    "keep": 82,
+    "buy": 79,
+    "changed": 59,
+    "next_round": 62,
+    "reroll": 27,
+    "n": 168,
+    "seeds": 28,
+    "objective": 0.44698293038506237,
+    "utility": 0.5083233764880952,
+    "regret": 0.032048579761904755,
+    "mean_cash": 26.017857142857142
+   }
+  },
+  {
+   "generation": 0,
+   "config": [
+    0.5,
+    0.25,
+    0.25,
+    0.032,
+    0.001
+   ],
+   "metrics": {
+    "passed": 154,
+    "four": 124,
+    "keep": 78,
+    "buy": 79,
+    "changed": 42,
+    "next_round": 49,
+    "reroll": 40,
+    "n": 168,
+    "seeds": 28,
+    "objective": 0.44312454839786475,
+    "utility": 0.5069461829166667,
+    "regret": 0.03342577333333332,
+    "mean_cash": 25.470238095238095
+   }
+  },
+  {
+   "generation": 0,
+   "config": [
+    0.5,
+    0.25,
+    0.25,
+    0.014,
+    0.0
+   ],
+   "metrics": {
+    "passed": 154,
+    "four": 123,
+    "keep": 81,
+    "buy": 71,
+    "changed": 69,
+    "next_round": 66,
+    "reroll": 31,
+    "n": 168,
+    "seeds": 28,
+    "objective": 0.445381923222364,
+    "utility": 0.5060778564880952,
+    "regret": 0.034294099761904756,
+    "mean_cash": 26.19047619047619
+   }
+  },
+  {
+   "generation": 0,
+   "config": [
+    0.25,
+    0.45,
+    0.3,
+    0.01,
+    0.004
+   ],
+   "metrics": {
+    "passed": 154,
+    "four": 123,
+    "keep": 84,
+    "buy": 78,
+    "changed": 74,
+    "next_round": 79,
+    "reroll": 11,
+    "n": 168,
+    "seeds": 28,
+    "objective": 0.4497384196211735,
+    "utility": 0.5061601822023809,
+    "regret": 0.03421177404761904,
+    "mean_cash": 26.696428571428573
+   }
+  },
+  {
+   "generation": 0,
+   "config": [
+    0.25,
+    0.45,
+    0.3,
+    0.02,
+    0.002
+   ],
+   "metrics": {
+    "passed": 154,
+    "four": 123,
+    "keep": 81,
+    "buy": 77,
+    "changed": 49,
+    "next_round": 58,
+    "reroll": 33,
+    "n": 168,
+    "seeds": 28,
+    "objective": 0.4436485432372449,
+    "utility": 0.5036565532142857,
+    "regret": 0.03671540303571428,
+    "mean_cash": 25.708333333333332
+   }
+  },
+  {
+   "generation": 0,
+   "config": [
+    0.25,
+    0.45,
+    0.3,
+    0.032,
+    0.001
+   ],
+   "metrics": {
+    "passed": 154,
+    "four": 124,
+    "keep": 79,
+    "buy": 81,
+    "changed": 35,
+    "next_round": 48,
+    "reroll": 39,
+    "n": 168,
+    "seeds": 28,
+    "objective": 0.44265027798086737,
+    "utility": 0.5065843514285714,
+    "regret": 0.033787604821428556,
+    "mean_cash": 25.517857142857142
+   }
+  },
+  {
+   "generation": 0,
+   "config": [
+    0.25,
+    0.45,
+    0.3,
+    0.014,
+    0.0
+   ],
+   "metrics": {
+    "passed": 154,
+    "four": 123,
+    "keep": 80,
+    "buy": 72,
+    "changed": 57,
+    "next_round": 60,
+    "reroll": 36,
+    "n": 168,
+    "seeds": 28,
+    "objective": 0.44404675889366024,
+    "utility": 0.5040343691071428,
+    "regret": 0.03633758714285714,
+    "mean_cash": 25.833333333333332
+   }
+  },
+  {
+   "generation": 0,
+   "config": [
+    0.25,
+    0.25,
+    0.25,
+    0.01,
+    0.004
+   ],
+   "metrics": {
+    "passed": 154,
+    "four": 122,
+    "keep": 83,
+    "buy": 64,
+    "changed": 84,
+    "next_round": 84,
+    "reroll": 20,
+    "n": 168,
+    "seeds": 28,
+    "objective": 0.44330062296773437,
+    "utility": 0.5029478586309524,
+    "regret": 0.037424097619047594,
+    "mean_cash": 26.714285714285715
+   }
+  },
+  {
+   "generation": 0,
+   "config": [
+    0.25,
+    0.25,
+    0.25,
+    0.02,
+    0.002
+   ],
+   "metrics": {
+    "passed": 154,
+    "four": 123,
+    "keep": 80,
+    "buy": 68,
+    "changed": 65,
+    "next_round": 68,
+    "reroll": 32,
+    "n": 168,
+    "seeds": 28,
+    "objective": 0.4450927535051021,
+    "utility": 0.5058999681547619,
+    "regret": 0.03447198809523808,
+    "mean_cash": 26.220238095238095
+   }
+  },
+  {
+   "generation": 0,
+   "config": [
+    0.25,
+    0.25,
+    0.25,
+    0.032,
+    0.001
+   ],
+   "metrics": {
+    "passed": 154,
+    "four": 125,
+    "keep": 81,
+    "buy": 70,
+    "changed": 48,
+    "next_round": 54,
+    "reroll": 44,
+    "n": 168,
+    "seeds": 28,
+    "objective": 0.447172562800737,
+    "utility": 0.5086512352380952,
+    "regret": 0.03172072101190475,
+    "mean_cash": 25.654761904761905
+   }
+  },
+  {
+   "generation": 0,
+   "config": [
+    0.25,
+    0.25,
+    0.25,
+    0.014,
+    0.0
+   ],
+   "metrics": {
+    "passed": 154,
+    "four": 122,
+    "keep": 79,
+    "buy": 62,
+    "changed": 76,
+    "next_round": 72,
+    "reroll": 34,
+    "n": 168,
+    "seeds": 28,
+    "objective": 0.44318172046442744,
+    "utility": 0.502743106547619,
+    "regret": 0.03762884970238094,
+    "mean_cash": 26.285714285714285
+   }
+  },
+  {
+   "generation": 0,
+   "config": [
+    0.65,
+    0.2,
+    0.15,
+    0.01,
+    0.004
+   ],
+   "metrics": {
+    "passed": 154,
+    "four": 122,
+    "keep": 83,
+    "buy": 71,
+    "changed": 76,
+    "next_round": 77,
+    "reroll": 20,
+    "n": 168,
+    "seeds": 28,
+    "objective": 0.44364788237249625,
+    "utility": 0.5033720335119047,
+    "regret": 0.03699992273809522,
+    "mean_cash": 26.50595238095238
+   }
+  },
+  {
+   "generation": 0,
+   "config": [
+    0.65,
+    0.2,
+    0.15,
+    0.02,
+    0.002
+   ],
+   "metrics": {
+    "passed": 154,
+    "four": 124,
+    "keep": 81,
+    "buy": 75,
+    "changed": 62,
+    "next_round": 64,
+    "reroll": 29,
+    "n": 168,
+    "seeds": 28,
+    "objective": 0.4473057229710412,
+    "utility": 0.5088823883928572,
+    "regret": 0.03148956785714285,
+    "mean_cash": 26.142857142857142
+   }
+  },
+  {
+   "generation": 0,
+   "config": [
+    0.65,
+    0.2,
+    0.15,
+    0.032,
+    0.001
+   ],
+   "metrics": {
+    "passed": 154,
+    "four": 125,
+    "keep": 80,
+    "buy": 76,
+    "changed": 49,
+    "next_round": 54,
+    "reroll": 38,
+    "n": 168,
+    "seeds": 28,
+    "objective": 0.4477340733118859,
+    "utility": 0.509527315654762,
+    "regret": 0.030844640595238088,
+    "mean_cash": 25.660714285714285
+   }
+  },
+  {
+   "generation": 0,
+   "config": [
+    0.65,
+    0.2,
+    0.15,
+    0.014,
+    0.0
+   ],
+   "metrics": {
+    "passed": 154,
+    "four": 122,
+    "keep": 79,
+    "buy": 66,
+    "changed": 74,
+    "next_round": 68,
+    "reroll": 34,
+    "n": 168,
+    "seeds": 28,
+    "objective": 0.44406824271806505,
+    "utility": 0.5035162753571428,
+    "regret": 0.03685568089285712,
+    "mean_cash": 26.214285714285715
+   }
+  }
+ ],
+ "before": {
+  "generation": 0,
+  "config": [
+   0.5,
+   0.25,
+   0.25,
+   0.01,
+   0.004
+  ],
+  "metrics": {
+   "passed": 154,
+   "four": 122,
+   "keep": 83,
+   "buy": 72,
+   "changed": 77,
+   "next_round": 81,
+   "reroll": 15,
+   "n": 168,
+   "seeds": 28,
+   "objective": 0.44302393925080313,
+   "utility": 0.5026655038690476,
+   "regret": 0.03770645238095236,
+   "mean_cash": 26.75595238095238
+  }
+ },
+ "best": {
+  "generation": 0,
+  "config": [
+   0.25,
+   0.45,
+   0.3,
+   0.01,
+   0.004
+  ],
+  "metrics": {
+   "passed": 154,
+   "four": 123,
+   "keep": 84,
+   "buy": 78,
+   "changed": 74,
+   "next_round": 79,
+   "reroll": 11,
+   "n": 168,
+   "seeds": 28,
+   "objective": 0.4497384196211735,
+   "utility": 0.5061601822023809,
+   "regret": 0.03421177404761904,
+   "mean_cash": 26.696428571428573
+  }
+ },
+ "incumbent": {
+  "generation": 0,
+  "config": [
+   0.25,
+   0.45,
+   0.3,
+   0.01,
+   0.004
+  ],
+  "metrics": {
+   "passed": 154,
+   "four": 123,
+   "keep": 84,
+   "buy": 78,
+   "changed": 74,
+   "next_round": 79,
+   "reroll": 11,
+   "n": 168,
+   "seeds": 28,
+   "objective": 0.4497384196211735,
+   "utility": 0.5061601822023809,
+   "regret": 0.03421177404761904,
+   "mean_cash": 26.696428571428573
+  }
+ },
+ "permutation_max_error": 5.960464477539063e-08
+}

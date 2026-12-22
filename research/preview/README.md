@@ -2,7 +2,7 @@
 
 [Stable R22 model](../../skills/balatro/references/red-gold.md) · [R22 中文说明](../../skills/balatro/references/red-gold-zh.md)
 
-**Experimental code only.** The previews reuse the R22 update 53 weights, initialize new controls at their defaults and enable the corresponding trials. There is no R23 or R24 game-series checkpoint or performance claim in this release. The installable skill stays on R22.
+**Experimental code only.** The previews reuse the R22 update 53 weights, initialize new controls at their defaults and enable the corresponding trials. There is no R23 or R24 game-series checkpoint or performance claim in this release. The [R32 shop model](../../skills/balatro/references/r32.md) is independent of these previews.
 
 From the repository root with Python 3.9+, Git and a C++17 compiler on macOS or Linux, run
 

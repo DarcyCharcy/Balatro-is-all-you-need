@@ -1,0 +1,23 @@
+{
+  "data/history.json.gz": "7d2f797eae2b51e09cd787daf0ec9811c27e30cb7d260c0d9cbcdfc9dc271b2a",
+  "data/train.json.gz": "45f3066fec050f4f7ec303a1b1c2f5d031f99614b2303e5d8ae0d512aa256ef3",
+  "data/tune.json.gz": "415f17fc54a64f18e6593d8ccba5797f0c68c1c606c5ff14f1847668cf4d6efe",
+  "results/games.csv": "b5ba4701f8c5c7a6943ae8034d60909c72ea80691eeaf3271f2da818c5cfa43b",
+  "results/r29.json.gz": "3371e0f68ff2ca2240fb1c3599782bbaebf5e5ebfd7d41792d2e1357500b1ca7",
+  "results/r30.json.gz": "1e1dab3250b969c821d6e0018c128641e581fec1d176eac902e91bc0b43ba199",
+  "results/r31.json.gz": "6d7742568f308b133106af082a3436043d13b5c9d7cc9f7316673532831de074",
+  "results/r32.json.gz": "c7e740393810d68257f3b20f0de0f3e90e8de417b59a5f2d13378bd71cf0e9ed",
+  "results/summary.json": "8410c5ec39a4c3bd3f4a4e1b412b01b40df78f5004482f9d35da327554c25860",
+  "models/g0/duel.pt": "6c11263748352a5f64328954f4874d9aad54804568bfc7bf0bbce95f3d45d5c1",
+  "models/g0/ensemble.pt": "02f0455c38faa04b9c2ad75aedf152457bf0ea61ce60fe379a7fba9671fe11b3",
+  "models/g0/tree.npz": "3f20359fbf4c2e8de06c4c6da87b9912dd5b41f60494a92e0340ae066a01df55",
+  "models/g0-fit.json": "69944f4c05c78782f33e427e2fe165bc7f98e3535b02d98ad5a98ceddd7cdd67",
+  "models/g1-fit.json": "c4ed5511d809881f30279fdaa413ac24763f6a830c660f1636ef35092d5c5529",
+  "models/g2/duel.pt": "e9af4f93209b024de004d0476a1791d5d20dd730694e808e65bdc30c3ccfbad7",
+  "models/g2/ensemble.pt": "c055e94cf1b5f2667b52158f6ad2e910fc2fbcb11d49a1c891479a6f4cbe4ced",
+  "models/g2/tree.npz": "388e7ec7d3488477f8db7866b5209ed0842876012481515acfa8f55500d22fb0",
+  "models/g2-fit.json": "8acd8cd4c84045090b34eadca96df1c1b28623c9b26bc1e6a6aaed1963bfec3c",
+  "models/inputs.json": "155c53ec2fcec4edf0f07836864d95c66c31f42c3179737fbb48bbc2784b97f7",
+  "models/selection.json": "fa0fefd4e57c1696b1b1596db4c56aaef1edef7cafe79af2fc6c9227df07ec00",
+  "models/validation.json": "063d3a38dcb10ff607938185d33becd0b68f3fa1121ae2ccac845bb642434cc4"
+}

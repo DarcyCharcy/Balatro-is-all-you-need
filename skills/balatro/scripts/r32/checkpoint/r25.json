@@ -1,0 +1,4765 @@
+{
+ "discard": 0.91828684,
+ "flush": 1.07666474,
+ "straight": 0.948573,
+ "pairs": 1.10506185,
+ "cash_hand": 1.02459045,
+ "growth": 1.03970494,
+ "play_speed": 1.02217205,
+ "discard_cost": 0.94056947,
+ "risk": 1.00738019,
+ "tag": 1.00630982,
+ "chips": 0.97228725,
+ "flat": 1.04846116,
+ "product": 1.05951651,
+ "scaling": 0.94563772,
+ "engine": 1.00799099,
+ "economy": 1.12071493,
+ "eternal": 1.03070889,
+ "rental": 1.07453356,
+ "temporary": 1.03880684,
+ "price": 0.82096401,
+ "upgrade": 1.0957208,
+ "reroll": 1.02324089,
+ "planets": 1.03708234,
+ "tarot": 1.01844794,
+ "buffoon": 0.97650773,
+ "planet_pair": 1.08701496,
+ "planet_flush": 0.99623673,
+ "faces": 1.00205164,
+ "steel": 0.93321905,
+ "glass": 1.00534334,
+ "cash_floor": 0.94188873,
+ "skip_risk": 0.97938388,
+ "roll_search": 0.95812425,
+ "roll_fee": 1.13961003,
+ "hand_return": 0.98266011,
+ "roll_impact": 0.93635442,
+ "liquid_risk": 1.23132691,
+ "follow_roll": 1.13242402,
+ "future_cash": 0.96833514,
+ "future_hand": 0.98396746,
+ "value_buy": 1.11910823,
+ "value_search": 1.08481749,
+ "deferred_cost": 0.93125973,
+ "pack_cash": 0.97467752,
+ "level_response": 1.18344531,
+ "level_feedback": 1.01116286,
+ "stacked_levels": 0.84255806,
+ "seal_response": 1.23556784,
+ "gate_power": 1.037075,
+ "gate_search": 1.06103717,
+ "_packs": {
+  "buffoon_normal": {
+   "n": 9829,
+   "special": 725,
+   "core": 1824
+  },
+  "arcana_jumbo": {
+   "n": 7561,
+   "c_death": 1722,
+   "c_justice": 1762,
+   "c_hermit": 1771,
+   "c_temperance": 1753,
+   "c_fool": 1641,
+   "c_soul": 99
+  },
+  "arcana_normal": {
+   "n": 15830,
+   "c_temperance": 2183,
+   "c_fool": 2102,
+   "c_death": 2093,
+   "c_justice": 2175,
+   "c_hermit": 2189,
+   "c_soul": 137
+  },
+  "celestial_normal": {
+   "n": 14344,
+   "c_mercury": 5231,
+   "c_pluto": 4717,
+   "c_uranus": 5121,
+   "c_jupiter": 4746,
+   "c_saturn": 4602
+  },
+  "standard_normal": {
+   "n": 13201,
+   "special": 7005,
+   "purple": 1914,
+   "blue": 1886
+  },
+  "celestial_jumbo": {
+   "n": 6798,
+   "c_mercury": 3920,
+   "c_pluto": 3773,
+   "c_saturn": 3754,
+   "c_uranus": 3848,
+   "c_jupiter": 3711
+  },
+  "spectral_normal": {
+   "n": 3200,
+   "blue": 389,
+   "c_immolate": 417,
+   "purple": 382,
+   "c_soul": 23
+  },
+  "celestial_mega": {
+   "n": 1505,
+   "c_pluto": 841,
+   "c_jupiter": 817,
+   "c_uranus": 862,
+   "c_mercury": 878,
+   "c_saturn": 812
+  },
+  "arcana_mega": {
+   "n": 1803,
+   "c_justice": 367,
+   "c_fool": 427,
+   "c_hermit": 410,
+   "c_temperance": 418,
+   "c_death": 407,
+   "c_soul": 26
+  },
+  "buffoon_jumbo": {
+   "n": 2583,
+   "core": 856,
+   "special": 385
+  },
+  "standard_mega": {
+   "n": 1343,
+   "special": 961,
+   "blue": 328,
+   "purple": 302
+  },
+  "buffoon_mega": {
+   "n": 623,
+   "core": 201,
+   "special": 109
+  },
+  "standard_jumbo": {
+   "n": 5762,
+   "purple": 1376,
+   "special": 4102,
+   "blue": 1286
+  },
+  "spectral_jumbo": {
+   "n": 1594,
+   "blue": 372,
+   "c_immolate": 407,
+   "purple": 396,
+   "c_soul": 16
+  },
+  "spectral_mega": {
+   "n": 323,
+   "c_immolate": 79,
+   "blue": 84,
+   "purple": 91,
+   "c_soul": 3
+  }
+ },
+ "_market": {
+  "1-": {
+   "discount": 12.5269,
+   "slots": 9.4613,
+   "refresh": 3.3043,
+   "fees": 49.6617,
+   "stores": 8.727,
+   "n": 10351
+  },
+  "2-": {
+   "discount": 13.1507,
+   "slots": 9.6911,
+   "refresh": 4.8578,
+   "fees": 51.0671,
+   "stores": 7.9998,
+   "n": 12336
+  },
+  "3-": {
+   "discount": 9.9669,
+   "slots": 7.9775,
+   "refresh": 4.388,
+   "fees": 38.4429,
+   "stores": 6.2239,
+   "n": 5270
+  },
+  "2+": {
+   "discount": 20.9364,
+   "slots": 11.9581,
+   "refresh": 8.257,
+   "fees": 78.6805,
+   "stores": 8.6783,
+   "n": 4228
+  },
+  "3+": {
+   "discount": 18.8527,
+   "slots": 12.2992,
+   "refresh": 10.4747,
+   "fees": 70.3199,
+   "stores": 7.7472,
+   "n": 10090
+  },
+  "4+": {
+   "discount": 16.1286,
+   "slots": 12.1776,
+   "refresh": 12.1634,
+   "fees": 59.1902,
+   "stores": 6.6396,
+   "n": 9928
+  },
+  "5+": {
+   "discount": 13.8629,
+   "slots": 12.1994,
+   "refresh": 13.7425,
+   "fees": 49.827,
+   "stores": 5.7946,
+   "n": 7634
+  },
+  "6-": {
+   "discount": 4.3359,
+   "slots": 4.2792,
+   "refresh": 3.0097,
+   "fees": 15.7785,
+   "stores": 2.9216,
+   "n": 1772
+  },
+  "7-": {
+   "discount": 4.5685,
+   "slots": 4.668,
+   "refresh": 3.463,
+   "fees": 16.287,
+   "stores": 3.0768,
+   "n": 1042
+  },
+  "6+": {
+   "discount": 13.0761,
+   "slots": 12.806,
+   "refresh": 15.5908,
+   "fees": 45.9889,
+   "stores": 5.3738,
+   "n": 4428
+  },
+  "7+": {
+   "discount": 10.7824,
+   "slots": 11.7872,
+   "refresh": 15.7104,
+   "fees": 37.3475,
+   "stores": 4.0622,
+   "n": 2635
+  },
+  "8+": {
+   "discount": 6.5299,
+   "slots": 8.7179,
+   "refresh": 13.6311,
+   "fees": 22.0705,
+   "stores": 1.8894,
+   "n": 1826
+  },
+  "4-": {
+   "discount": 6.8274,
+   "slots": 5.9658,
+   "refresh": 3.5687,
+   "fees": 26.0423,
+   "stores": 4.41,
+   "n": 3395
+  },
+  "5-": {
+   "discount": 5.0629,
+   "slots": 4.6579,
+   "refresh": 3.2961,
+   "fees": 18.7683,
+   "stores": 3.1782,
+   "n": 2682
+  },
+  "8-": {
+   "discount": 2.9413,
+   "slots": 2.9721,
+   "refresh": 2.2948,
+   "fees": 10.3718,
+   "stores": 1.8526,
+   "n": 631
+  },
+  "1+": {
+   "discount": 19.0418,
+   "slots": 9.8317,
+   "refresh": 6.9576,
+   "fees": 74.1544,
+   "stores": 7.1667,
+   "n": 6
+  },
+  "engine": 0.03792,
+  "supply": 0.04121,
+  "cash": 0.06014,
+  "growth": 0.03038,
+  "games": 6300,
+  "offers": 252679
+ },
+ "_outlook": {
+  "bias": -0.420186,
+  "stage4": -0.460285,
+  "pace": 0.038054,
+  "power": 0.573721,
+  "press": -0.857621,
+  "slope": 0.259915,
+  "money": 0.130129,
+  "slot": -0.177472,
+  "eternal": -0.27353,
+  "main": 0.189471,
+  "high": 0.091524,
+  "primary": 0.137244,
+  "floor": 0.082455,
+  "levelers": 0.284841,
+  "telescope": 0.03991,
+  "rerun": 0.189539,
+  "stage2": 0.286612,
+  "low": -0.370278,
+  "spare": 0.56782,
+  "rent": -0.333988,
+  "fading": -0.336501,
+  "product": 0.423648,
+  "short": -0.534639,
+  "active": 0.476823,
+  "foil": 0.037289,
+  "half": -0.042343,
+  "photograph": 0.300555,
+  "pair": 0.274638,
+  "seal": 0.029891,
+  "stage6": -0.762858,
+  "many": 0.576417,
+  "more": 0.481206,
+  "both": 0.189773,
+  "extra": 0.301799,
+  "discount": 0.387493,
+  "photo": 0.137675,
+  "stage3": -0.0909,
+  "cashflow": 0.752164,
+  "stage1": 0.427037,
+  "fall": 0.53396,
+  "stage5": -0.693998,
+  "poly": 0.340634,
+  "grabber": 0.097537,
+  "stage8": -0.205984,
+  "late": -0.400405,
+  "growing": 0.843667,
+  "refund": 0.231306,
+  "copy": 0.494471,
+  "stage7": -0.442101,
+  "protect": 0.436388
+ },
+ "_development": {
+  "b": 0.144146,
+  "early": 0.020071,
+  "mid": 0.022122,
+  "cash": 0.12936,
+  "float": 0.001067,
+  "blue": 0.20316,
+  "second": 0.150454,
+  "third": 0.163366,
+  "space": 0.302182,
+  "burnt": 0.575944,
+  "astronomer": 0.07706,
+  "certificate": 0.124305,
+  "telescope": 0.235501,
+  "copy": 0.26989,
+  "mime": 0.161459,
+  "room": 0.037775,
+  "rent": -0.044715,
+  "discount": 0.034691,
+  "mult": -0.010304,
+  "focus_pair": 0.076533,
+  "focus_high": 0.125008,
+  "level": 0.151851,
+  "low": -0.029788,
+  "burglar": -0.060368,
+  "extra": -0.022233,
+  "negative": -0.052049,
+  "constellation": 0.038334
+ },
+ "_clearance": {
+  "b": 0.13893,
+  "r": 0.07203,
+  "a": 0.11335,
+  "boss": -0.50292,
+  "n": 0.18117,
+  "weak": 0.12812,
+  "peak": -0.09112,
+  "floor": 0.18105,
+  "focus": 0.07108,
+  "ace": 0.06865,
+  "pairlevel": 0.09526,
+  "two": 0.02257,
+  "most": 0.08215,
+  "ppair": 0.00717,
+  "ptwo": 0.01858,
+  "phigh": -0.09232,
+  "pstraight": -0.06343,
+  "pflush": 0.03692,
+  "j_greedy_joker": 0.00371,
+  "boss/The Goad": 0.05835,
+  "early": -0.19162,
+  "small": 0.26263,
+  "j_trousers": 0.05321,
+  "j_scholar": -0.02877,
+  "j_half": -0.03704,
+  "j_onyx_agate": -0.03784,
+  "j_banner": -0.02492,
+  "concentration": -0.27785,
+  "j_jolly": 0.00618,
+  "j_mad": 0.01184,
+  "j_bull": 0.05821,
+  "boss/The Arm": 0.35531,
+  "j_crafty": -0.0898,
+  "j_square": 0.03788,
+  "j_ice_cream": -0.05841,
+  "j_mystic_summit": -0.02192,
+  "j_mail": 0.01776,
+  "j_blue_joker": -0.00099,
+  "j_arrowhead": -0.00888,
+  "boss/The Head": 0.19708,
+  "j_crazy": 0.00565,
+  "j_raised_fist": 0.08986,
+  "j_ramen": -0.01824,
+  "j_swashbuckler": -0.01989,
+  "j_yorick": 0.01918,
+  "late": 0.20459,
+  "short": 0.55965,
+  "thin": -0.02391,
+  "j_red_card": -0.04141,
+  "j_smeared": 0.00763,
+  "j_photograph": -0.01406,
+  "j_constellation": -0.01307,
+  "boss/Amber Acorn": -0.15487,
+  "boss/The Pillar": -0.0557,
+  "j_green_joker": 0.01882,
+  "j_card_sharp": 0.11476,
+  "j_seeing_double": -0.01716,
+  "boss/The Manacle": -0.1335,
+  "empty": -0.11428,
+  "j_supernova": 0.00933,
+  "j_hanging_chad": -0.00122,
+  "j_odd_todd": -0.03522,
+  "j_runner": 0.03193,
+  "j_splash": -0.02954,
+  "j_gros_michel": 0.0558,
+  "j_juggler": 0.03414,
+  "j_delayed_grat": 0.00988,
+  "j_order": 0.04617,
+  "j_hologram": 0.0521,
+  "j_flower_pot": -0.0889,
+  "j_obelisk": 0.05386,
+  "j_abstract": -0.00608,
+  "j_even_steven": 0.02205,
+  "j_popcorn": -0.00565,
+  "boss/The Window": 0.23842,
+  "j_scary_face": 0.00361,
+  "j_sock_and_buskin": 0.00999,
+  "j_wrathful_joker": 0.00018,
+  "boss/The Needle": -1.58309,
+  "j_misprint": 0.01,
+  "j_trading": -0.04441,
+  "boss/The Mouth": -0.28682,
+  "j_ride_the_bus": 0.02274,
+  "j_madness": 0.03217,
+  "j_lusty_joker": -0.00135,
+  "j_smiley": -0.03019,
+  "boss/The Hook": 0.23128,
+  "j_rocket": 0.01856,
+  "j_acrobat": 0.01461,
+  "j_gluttenous_joker": 0.00692,
+  "j_stuntman": 0.06179,
+  "j_cartomancer": 0.01324,
+  "boss/Verdant Leaf": -0.11128,
+  "j_walkie_talkie": 0.02679,
+  "j_droll": -0.0454,
+  "j_sly": 0.00652,
+  "j_chaos": -0.02873,
+  "boss/The Fish": -0.43768,
+  "j_riff_raff": 0.02377,
+  "j_fortune_teller": 0.02011,
+  "j_steel_joker": 0.10929,
+  "boss/The Tooth": 0.49075,
+  "j_joker": -0.01854,
+  "j_blackboard": 0.15646,
+  "j_flash": -0.00405,
+  "j_castle": 0.07971,
+  "boss/The Eye": -0.31789,
+  "j_fibonacci": 0.00696,
+  "boss/The Psychic": 0.25632,
+  "j_bootstraps": 0.0555,
+  "j_duo": -0.03827,
+  "j_shoot_the_moon": 0.07536,
+  "boss/The Wheel": -0.0149,
+  "j_cloud_9": 0.04135,
+  "j_burnt": 0.01834,
+  "boss/The Flint": -0.17729,
+  "j_bloodstone": -0.1797,
+  "j_stencil": 0.00231,
+  "j_idol": -0.04692,
+  "boss/The Serpent": 0.07769,
+  "j_vampire": 0.02858,
+  "j_shortcut": -0.02138,
+  "boss/The Wall": 0.50123,
+  "boss/The House": -0.0303,
+  "j_blueprint": 0.04373,
+  "j_baseball": 0.02463,
+  "j_turtle_bean": 0.0457,
+  "j_devious": 0.01345,
+  "j_ancient": 0.06983,
+  "j_golden": 0.00253,
+  "j_dusk": 0.15816,
+  "j_selzer": -0.00068,
+  "j_clever": 0.01357,
+  "j_burglar": -0.10369,
+  "j_business": -0.02767,
+  "j_astronomer": 0.03098,
+  "boss/The Plant": -0.08115,
+  "j_wily": 0.00518,
+  "j_hiker": 0.04233,
+  "j_brainstorm": 5e-05,
+  "j_to_the_moon": 0.00294,
+  "boss/The Club": 0.14745,
+  "j_cavendish": -0.00013,
+  "j_ring_master": -0.0117,
+  "j_space": 0.02852,
+  "j_gift": 0.0196,
+  "boss/The Water": -0.65164,
+  "j_mime": 0.08886,
+  "j_zany": -0.05099,
+  "boss/The Mark": -0.35095,
+  "j_hack": -0.06835,
+  "j_rough_gem": -0.06929,
+  "j_throwback": 0.00841,
+  "j_trio": 0.01116,
+  "j_reserved_parking": -0.02827,
+  "j_wee": 0.03034,
+  "j_invisible": 0.09455,
+  "j_hallucination": 0.02614,
+  "j_certificate": -0.0003,
+  "j_oops": 0.04852,
+  "j_erosion": -0.05437,
+  "j_satellite": 0.06148,
+  "j_superposition": -0.0156,
+  "j_faceless": -0.03768,
+  "j_todo_list": 0.00281,
+  "j_marble": 0.03414,
+  "j_four_fingers": -0.29414,
+  "j_credit_card": 0.02236,
+  "j_dna": -0.11192,
+  "j_matador": 0.00444,
+  "j_egg": 0.03365,
+  "j_tribe": -0.01689,
+  "j_sixth_sense": -0.05505,
+  "boss/Violet Vessel": 0.11405,
+  "j_8_ball": 0.00987,
+  "j_mr_bones": 0.47306,
+  "j_loyalty_card": 0.07816,
+  "j_ceremonial": -0.04541,
+  "j_troubadour": -0.02854,
+  "j_campfire": 0.00596,
+  "j_drunkard": -0.00746,
+  "j_pareidolia": -0.06039,
+  "j_chicot": 0.0003,
+  "j_merry_andy": 0.11071,
+  "j_glass": -0.04209,
+  "j_stone": 0.02011,
+  "j_drivers_license": -0.01455,
+  "boss/The Ox": 0.29079,
+  "j_midas_mask": 0.0346,
+  "j_triboulet": -0.07322,
+  "j_luchador": 0.12837,
+  "j_perkeo": 0.0275,
+  "boss/Cerulean Bell": 0.43809,
+  "j_lucky_cat": -0.02718,
+  "j_ticket": -0.06258,
+  "j_seance": 0.03033,
+  "j_baron": -0.12614,
+  "j_hit_the_road": 0.15301,
+  "j_caino": 0.04047,
+  "j_family": -0.05778,
+  "boss/Crimson Heart": -0.59044,
+  "j_vagabond": -0.03296
+ },
+ "_rates": {
+  "j_green_joker": 2.37009,
+  "j_square": 9.3447,
+  "j_runner": 5.3047,
+  "j_wee": 7.22336,
+  "j_trousers": 2.55517,
+  "j_ride_the_bus": 2.40067,
+  "j_castle": 7.3403,
+  "j_flash": 1.6468,
+  "j_red_card": 2.67239,
+  "j_constellation": 0.13361,
+  "j_hologram": 0.16798,
+  "j_vampire": 0.07075,
+  "j_steel_joker": 0.01956,
+  "j_lucky_cat": 0.0424,
+  "j_glass": 0.05091,
+  "j_yorick": 0.28156,
+  "j_fortune_teller": 1.1201,
+  "j_ramen": -0.04958,
+  "j_popcorn": -4.0,
+  "j_ice_cream": -11.68853,
+  "j_madness": 0.33296,
+  "j_caino": 0.04248,
+  "j_throwback": 0.02554
+ },
+ "_horizon": {
+  "a": -0.540478,
+  "logCover": 1.027447,
+  "b": -0.083716,
+  "ante4": -0.618948,
+  "cash": 0.295747,
+  "slots": -0.072254,
+  "eternal": -0.048464,
+  "permanent": 0.016622,
+  "temp": -0.158096,
+  "pair": 0.224215,
+  "high": 0.114221,
+  "most": 0.202151,
+  "other": -0.054248,
+  "planets": 0.039971,
+  "spread": -0.136398,
+  "floor": 0.126117,
+  "scaler": 0.284771,
+  "compound": 0.618145,
+  "balanced": 0.121979,
+  "p/pair": 0.030826,
+  "p/two": 0.049285,
+  "p/high": -0.003472,
+  "p/flush": 0.041055,
+  "p/straight": -0.038307,
+  "boss/The Pillar": 0.020671,
+  "j_abstract": -0.008612,
+  "j_square": 0.089545,
+  "j_arrowhead": -0.016973,
+  "j_credit_card": -0.022871,
+  "j_madness": -0.028384,
+  "ante3": 0.045108,
+  "tight": 0.978524,
+  "low": -0.493627,
+  "boss/The Head": 0.072093,
+  "j_red_card": -0.012226,
+  "j_greedy_joker": 0.051866,
+  "boss/The Arm": 0.047729,
+  "j_green_joker": 0.01306,
+  "j_supernova": -0.001547,
+  "j_dusk": 0.139241,
+  "j_hanging_chad": 0.004965,
+  "ante5": -0.77769,
+  "mid": -0.424949,
+  "product": 0.145473,
+  "boss/The Plant": -0.032761,
+  "j_smiley": -0.039684,
+  "j_scholar": -0.055534,
+  "j_splash": -0.006738,
+  "j_card_sharp": 0.070518,
+  "ante2": 0.49852,
+  "boss/The Psychic": 0.06112,
+  "j_jolly": 0.027632,
+  "j_blackboard": 0.174905,
+  "j_trousers": 0.078813,
+  "j_gros_michel": -0.069865,
+  "j_joker": -0.087281,
+  "economy": 0.369027,
+  "joker_money": 0.292956,
+  "boss/The Flint": 0.016862,
+  "j_reserved_parking": 0.029367,
+  "has_bonus": 0.273264,
+  "j_golden": 0.069018,
+  "j_photograph": -0.059252,
+  "j_flower_pot": -0.045913,
+  "boss/The Manacle": -0.009881,
+  "boss/The Hook": 0.01906,
+  "j_even_steven": -0.004637,
+  "j_wily": 0.003757,
+  "ante6": -0.700808,
+  "spare": 0.44146,
+  "rent": -0.356428,
+  "j_runner": -0.045205,
+  "j_satellite": 0.014174,
+  "boss/The Club": 0.049048,
+  "j_ride_the_bus": -0.019371,
+  "j_four_fingers": -0.264948,
+  "boss/The House": 0.044832,
+  "j_half": -0.100439,
+  "j_banner": -0.125398,
+  "j_ice_cream": -0.145958,
+  "boss/The Mark": -0.102866,
+  "j_hack": -0.071672,
+  "boss/The Wall": -0.019334,
+  "copies": 0.346128,
+  "bus": -0.64748,
+  "boss/The Fish": 0.02555,
+  "j_raised_fist": 0.054745,
+  "j_blueprint": 0.058578,
+  "j_sly": -0.065559,
+  "j_egg": 0.114792,
+  "j_seeing_double": -0.080741,
+  "j_ramen": -0.22642,
+  "boss/The Ox": -0.135014,
+  "j_blue_joker": -0.040523,
+  "j_vampire": -0.047621,
+  "j_misprint": -0.010913,
+  "j_walkie_talkie": -0.00919,
+  "burger": 0.183508,
+  "boss/The Eye": -0.039424,
+  "j_burglar": -0.123598,
+  "j_mystic_summit": -0.093129,
+  "j_stuntman": 0.11047,
+  "j_brainstorm": -0.002486,
+  "j_trading": 0.074352,
+  "j_to_the_moon": -0.008268,
+  "ante7": -0.765458,
+  "short": -0.393365,
+  "j_gluttenous_joker": 0.015114,
+  "j_bull": 0.016574,
+  "boss/The Needle": -0.192719,
+  "j_shoot_the_moon": 0.066992,
+  "boss/The Mouth": -0.008972,
+  "j_fibonacci": 0.002057,
+  "j_bootstraps": 0.026921,
+  "j_crafty": -0.142098,
+  "ante1": 0.921919,
+  "j_juggler": 0.030485,
+  "boss/The Goad": 0.040664,
+  "j_castle": 0.0363,
+  "j_stencil": -0.067857,
+  "j_baseball": 0.14017,
+  "j_mad": -0.068533,
+  "j_swashbuckler": -0.053868,
+  "j_wrathful_joker": 0.001172,
+  "j_faceless": 0.010424,
+  "j_odd_todd": -0.072837,
+  "j_cloud_9": 0.116615,
+  "j_hologram": 0.161219,
+  "boss/The Wheel": 0.010031,
+  "j_scary_face": 0.024415,
+  "j_zany": -0.157672,
+  "j_mail": 0.016456,
+  "j_selzer": -0.110774,
+  "j_duo": -0.053496,
+  "j_cavendish": 0.219021,
+  "boss/The Water": -0.094544,
+  "j_popcorn": -0.17288,
+  "j_devious": 0.054031,
+  "j_ceremonial": 0.003864,
+  "j_obelisk": 0.059619,
+  "j_flash": 0.001226,
+  "j_constellation": -0.026164,
+  "boss/The Tooth": -0.061774,
+  "boss/The Window": 0.062691,
+  "j_fortune_teller": 0.065171,
+  "j_clever": -0.004267,
+  "j_crazy": -0.001293,
+  "j_rocket": 0.070658,
+  "j_acrobat": 0.080412,
+  "j_lusty_joker": 0.017573,
+  "boss/The Serpent": -0.041318,
+  "j_burnt": -0.020349,
+  "j_droll": -0.119661,
+  "j_luchador": 0.18968,
+  "j_bloodstone": -0.172189,
+  "ante8": 0.137876,
+  "boss/Verdant Leaf": 0.180172,
+  "j_wee": -0.04613,
+  "j_ancient": 0.056473,
+  "j_riff_raff": 0.122603,
+  "j_drunkard": -0.032868,
+  "j_astronomer": 0.151674,
+  "j_onyx_agate": 0.010736,
+  "j_mime": 0.075425,
+  "j_turtle_bean": -0.080418,
+  "j_trio": -0.077685,
+  "j_steel_joker": 0.047381,
+  "j_hiker": 0.04909,
+  "j_smeared": 0.020427,
+  "j_chaos": 0.016247,
+  "j_rough_gem": -0.013052,
+  "j_cartomancer": 0.201402,
+  "j_business": 0.016487,
+  "j_yorick": 0.277359,
+  "j_sock_and_buskin": 0.042407,
+  "j_erosion": -0.041996,
+  "j_throwback": 0.102866,
+  "j_todo_list": 0.07593,
+  "j_oops": -0.018504,
+  "j_invisible": 0.056375,
+  "j_hallucination": -0.001913,
+  "j_order": 0.215442,
+  "j_delayed_grat": -0.062509,
+  "j_matador": 0.187115,
+  "j_shortcut": 0.005364,
+  "j_loyalty_card": 0.04725,
+  "j_troubadour": -0.07685,
+  "boss/Cerulean Bell": 0.335315,
+  "j_dna": -0.07856,
+  "j_chicot": -0.047652,
+  "j_marble": 0.133765,
+  "boss/Amber Acorn": 0.000286,
+  "j_pareidolia": -0.096554,
+  "j_mr_bones": 0.315882,
+  "boss/Crimson Heart": -0.186111,
+  "j_ring_master": -0.059822,
+  "j_space": 0.116281,
+  "j_superposition": -0.007547,
+  "j_sixth_sense": 0.057911,
+  "j_caino": 0.168265,
+  "boss/Violet Vessel": -0.467887,
+  "j_merry_andy": 0.037768,
+  "j_glass": 0.077244,
+  "j_family": -0.046184,
+  "j_perkeo": 0.143227,
+  "j_hit_the_road": 0.030688,
+  "j_baron": -0.09139,
+  "j_seance": 0.128946,
+  "j_idol": -0.05265,
+  "j_tribe": -0.115287,
+  "j_stone": -0.042903,
+  "j_campfire": -0.035454,
+  "j_midas_mask": 0.073365,
+  "j_triboulet": -0.136948,
+  "j_certificate": 0.146823,
+  "j_lucky_cat": -0.067578,
+  "j_gift": 0.044373,
+  "j_8_ball": 0.019692,
+  "j_ticket": -0.000112,
+  "hologram": 0.186989,
+  "j_drivers_license": 0.0505,
+  "j_vagabond": 0.032
+ },
+ "_shop": {
+  "above25": 0.00758,
+  "ante": -0.607548,
+  "b:Amber Acorn": 0.055412,
+  "b:Cerulean Bell": 0.259178,
+  "b:Crimson Heart": -0.055342,
+  "b:The Arm": 0.049374,
+  "b:The Club": 0.038213,
+  "b:The Eye": -0.021539,
+  "b:The Fish": -0.011525,
+  "b:The Flint": 0.026766,
+  "b:The Goad": 0.042495,
+  "b:The Head": 0.04542,
+  "b:The Hook": 0.046381,
+  "b:The House": 0.022509,
+  "b:The Manacle": 0.012232,
+  "b:The Mark": -0.055448,
+  "b:The Mouth": 0.00731,
+  "b:The Needle": -0.138998,
+  "b:The Ox": 0.041818,
+  "b:The Pillar": 0.022759,
+  "b:The Plant": -0.019297,
+  "b:The Psychic": 0.03628,
+  "b:The Serpent": -0.005003,
+  "b:The Tooth": 0.02753,
+  "b:The Wall": -0.037404,
+  "b:The Water": -0.064341,
+  "b:The Wheel": 0.028273,
+  "b:The Window": 0.048535,
+  "b:Verdant Leaf": 0.171709,
+  "b:Violet Vessel": -0.231156,
+  "bestlevel": 0.097207,
+  "empty": -0.18114,
+  "eternal": 0.067276,
+  "expiring": -0.51966,
+  "foil": 0.159218,
+  "intercept": 0.142494,
+  "j_8_ball": 0.021262,
+  "j_abstract": -0.002725,
+  "j_acrobat": 0.005943,
+  "j_ancient": 0.021579,
+  "j_arrowhead": -0.028078,
+  "j_astronomer": 0.123897,
+  "j_banner": -0.071492,
+  "j_baron": -0.061075,
+  "j_baseball": 0.084039,
+  "j_blackboard": 0.173945,
+  "j_bloodstone": -0.159002,
+  "j_blue_joker": -0.003556,
+  "j_blueprint": 0.062718,
+  "j_bootstraps": -0.025722,
+  "j_brainstorm": 0.005048,
+  "j_bull": 0.011626,
+  "j_burglar": -0.053962,
+  "j_burnt": 0.007347,
+  "j_business": 0.064563,
+  "j_caino": 0.065085,
+  "j_campfire": 0.041582,
+  "j_card_sharp": 0.114145,
+  "j_cartomancer": 0.093726,
+  "j_castle": 0.106436,
+  "j_cavendish": 0.117791,
+  "j_ceremonial": -0.043661,
+  "j_certificate": 0.035316,
+  "j_chaos": 0.042886,
+  "j_chicot": -0.000463,
+  "j_clever": -0.030232,
+  "j_cloud_9": 0.131983,
+  "j_constellation": 0.053808,
+  "j_crafty": -0.100878,
+  "j_crazy": -0.033878,
+  "j_credit_card": 0.029966,
+  "j_delayed_grat": -0.023642,
+  "j_devious": -0.006297,
+  "j_dna": -0.06156,
+  "j_drivers_license": 0.057756,
+  "j_droll": -0.051757,
+  "j_drunkard": 0.004663,
+  "j_duo": -0.019359,
+  "j_dusk": 0.136264,
+  "j_egg": 0.101609,
+  "j_erosion": -0.016265,
+  "j_even_steven": -0.020737,
+  "j_faceless": -0.020483,
+  "j_family": -0.055017,
+  "j_fibonacci": -0.022554,
+  "j_flash": 0.045408,
+  "j_flower_pot": -0.123162,
+  "j_fortune_teller": -0.001511,
+  "j_four_fingers": -0.239997,
+  "j_gift": 0.035342,
+  "j_glass": 0.037543,
+  "j_gluttenous_joker": 0.032099,
+  "j_golden": 0.065436,
+  "j_greedy_joker": -0.008048,
+  "j_green_joker": 0.079265,
+  "j_gros_michel": -0.034901,
+  "j_hack": -0.084589,
+  "j_half": -0.053393,
+  "j_hallucination": 0.012109,
+  "j_hanging_chad": -0.011121,
+  "j_hiker": 0.088126,
+  "j_hit_the_road": 0.048013,
+  "j_hologram": 0.14537,
+  "j_ice_cream": -0.100612,
+  "j_idol": -0.06679,
+  "j_invisible": 0.074578,
+  "j_joker": -0.01016,
+  "j_jolly": 0.023947,
+  "j_juggler": 0.030385,
+  "j_loyalty_card": 0.070438,
+  "j_luchador": 0.081437,
+  "j_lucky_cat": -0.007764,
+  "j_lusty_joker": -0.008891,
+  "j_mad": -0.043235,
+  "j_madness": 0.009384,
+  "j_mail": 0.02004,
+  "j_marble": 0.066252,
+  "j_matador": 0.03863,
+  "j_merry_andy": 0.082149,
+  "j_midas_mask": 0.05289,
+  "j_mime": 0.039249,
+  "j_misprint": -0.013259,
+  "j_mr_bones": 0.282112,
+  "j_mystic_summit": -0.046376,
+  "j_obelisk": 0.06915,
+  "j_odd_todd": -0.052514,
+  "j_onyx_agate": -0.049276,
+  "j_oops": -0.020515,
+  "j_order": 0.041966,
+  "j_pareidolia": -0.123902,
+  "j_perkeo": 0.054525,
+  "j_photograph": -0.012654,
+  "j_popcorn": -0.095729,
+  "j_raised_fist": 0.076421,
+  "j_ramen": -0.075612,
+  "j_red_card": 0.055694,
+  "j_reserved_parking": 0.065263,
+  "j_ride_the_bus": 0.057151,
+  "j_riff_raff": 0.085557,
+  "j_ring_master": -0.06135,
+  "j_rocket": 0.077626,
+  "j_rough_gem": -0.021001,
+  "j_runner": 0.05797,
+  "j_satellite": 0.000754,
+  "j_scary_face": -0.00362,
+  "j_scholar": -0.02106,
+  "j_seance": 0.081658,
+  "j_seeing_double": -0.005953,
+  "j_selzer": -0.100489,
+  "j_shoot_the_moon": 0.051377,
+  "j_shortcut": -0.042161,
+  "j_sixth_sense": -0.009866,
+  "j_sly": -0.005755,
+  "j_smeared": 0.008665,
+  "j_smiley": -0.03699,
+  "j_sock_and_buskin": -0.010914,
+  "j_space": 0.036694,
+  "j_splash": 0.018231,
+  "j_square": 0.135899,
+  "j_steel_joker": 0.10424,
+  "j_stencil": -0.05662,
+  "j_stone": -0.046953,
+  "j_stuntman": 0.073529,
+  "j_supernova": 0.048857,
+  "j_superposition": 0.002952,
+  "j_swashbuckler": -0.032305,
+  "j_throwback": 0.02281,
+  "j_ticket": -0.061299,
+  "j_to_the_moon": 0.040365,
+  "j_todo_list": 0.006193,
+  "j_trading": 0.053266,
+  "j_tribe": -0.106931,
+  "j_triboulet": -0.1134,
+  "j_trio": -0.04534,
+  "j_troubadour": -0.03612,
+  "j_trousers": 0.107212,
+  "j_turtle_bean": 0.008888,
+  "j_vagabond": 0.034118,
+  "j_vampire": 0.093046,
+  "j_walkie_talkie": 0.00374,
+  "j_wee": 0.054823,
+  "j_wily": -0.013219,
+  "j_wrathful_joker": -0.01352,
+  "j_yorick": 0.188191,
+  "j_zany": -0.104452,
+  "late": -0.098844,
+  "low": 0.366689,
+  "max": -0.049475,
+  "money": 0.45197,
+  "negative": -0.126965,
+  "pairlevel": 0.144644,
+  "perishable": 0.04641,
+  "planets": 0.043665,
+  "pow:flush": 0.071966,
+  "pow:high": -0.148749,
+  "pow:pair": 0.02267,
+  "pow:straight": -0.037423,
+  "pow:two": 0.025398,
+  "reach": 2.05261,
+  "rent": -0.184691,
+  "sharp": -0.034042,
+  "slots": 0.002285
+ },
+ "_arm": 0,
+ "_supply": 2,
+ "_opening": 0,
+ "_tempo": 1,
+ "_approach": 2,
+ "_market_trial": 0,
+ "_cash_profile": 2,
+ "_inventory_profile": 3,
+ "_pack_profile": 1,
+ "_decisions": {
+  "hand": {
+   "bias/High Card": 0.237614,
+   "freq": 1.406928,
+   "expected": 1.195094,
+   "frequency/High Card": 0.148958,
+   "late/High Card": 0.414213,
+   "bias/Pair": 0.200257,
+   "frequency/Pair": -0.006771,
+   "late/Pair": 0.327314,
+   "bias/Two Pair": 0.157156,
+   "frequency/Two Pair": 0.228065,
+   "late/Two Pair": -0.140256,
+   "bias/Three of a Kind": 0.44446,
+   "frequency/Three of a Kind": 0.820756,
+   "late/Three of a Kind": -0.249093,
+   "bias/Straight": -0.06095,
+   "frequency/Straight": 0.192526,
+   "late/Straight": 0.036684,
+   "bias/Flush": 0.119039,
+   "observed": -0.494768,
+   "made": -0.046595,
+   "playcount": 0.392029,
+   "frequency/Flush": 0.215474,
+   "late/Flush": -0.429698,
+   "bias/Full House": 0.907313,
+   "frequency/Full House": 1.1681,
+   "late/Full House": -0.65333,
+   "bias/Four of a Kind": -0.22851,
+   "frequency/Four of a Kind": 0.024045,
+   "late/Four of a Kind": -0.026538,
+   "bias/Straight Flush": -0.424574,
+   "late/Straight Flush": -0.112444,
+   "bias/Five of a Kind": -1.538885,
+   "late/Five of a Kind": 0.367392,
+   "bias/Flush House": -1.300213,
+   "late/Flush House": 0.513051,
+   "bias/Flush Five": -1.636175,
+   "late/Flush Five": 0.325765,
+   "level": -0.049804,
+   "level/Pair": -0.045035,
+   "fit": 0.009439,
+   "fit/Pair": -0.2582,
+   "level/Flush": -0.014043,
+   "fit/High Card": -0.067773,
+   "level/Two Pair": -0.038154,
+   "fit/Straight": 0.100657,
+   "compatible": 0.808769,
+   "fit/Two Pair": -0.11674,
+   "fit/Full House": 0.160351,
+   "level/High Card": -0.220609,
+   "level/Four of a Kind": 0.135537,
+   "level/Full House": 0.511993,
+   "level/Straight": -0.141376,
+   "fit/Flush": 0.20962,
+   "frequency/Straight Flush": 0.177716,
+   "pressure": -0.745008,
+   "fit/Straight Flush": 0.837969,
+   "fit/Three of a Kind": 0.592078,
+   "level/Straight Flush": -0.062233,
+   "level/Five of a Kind": -0.054313,
+   "fit/Flush House": 0.033883,
+   "level/Three of a Kind": 0.505571,
+   "level/Flush House": 0.021061,
+   "level/Flush Five": -0.07953,
+   "frequency/Five of a Kind": -0.007669,
+   "fit/Four of a Kind": -0.004166,
+   "fit/Five of a Kind": -0.051959,
+   "fit/Flush Five": -0.077268,
+   "frequency/Flush House": 0.01104,
+   "frequency/Flush Five": -3.8e-05
+  },
+  "roll": {
+   "bias": -0.324668,
+   "ante": -0.784158,
+   "wealth": 0.02506,
+   "free_slot": 0.517105,
+   "no_mult": -0.088127,
+   "fee": 0.017999,
+   "again": -0.13658,
+   "short": -0.418614,
+   "discount": -0.117969,
+   "width": 0.239045,
+   "cashJ": -0.114725,
+   "cheap": -0.511202
+  },
+  "actor": {
+   "select/base": 0.134757,
+   "select/risk": 0.037738,
+   "select/a": -0.052434,
+   "select/poor": 0.050614,
+   "select/mult": 0.099139,
+   "select/early": 0.064751,
+   "select/slot": 0.114171,
+   "select/small": 0.086082,
+   "select/gap": 0.026172,
+   "select/tag/Charm Tag": 0.009179,
+   "skip/base": -0.134757,
+   "skip/risk": -0.037738,
+   "skip/a": 0.052434,
+   "skip/poor": -0.050614,
+   "skip/mult": -0.099139,
+   "skip/early": -0.064751,
+   "skip/slot": -0.114171,
+   "skip/small": -0.086082,
+   "skip/gap": -0.026172,
+   "skip/tag/Charm Tag": -0.009179,
+   "next_round/base": -0.099732,
+   "next_round/risk": -0.003718,
+   "next_round/a": 0.054168,
+   "next_round/poor": -0.084105,
+   "next_round/mult": -0.079711,
+   "next_round/early": -0.073058,
+   "next_round/boss": -0.099851,
+   "next_round/slot": -0.140694,
+   "next_round/fee": -0.077235,
+   "next_round/hit": -0.086985,
+   "next_round/gap": -0.06964,
+   "next_round/weak": -0.042086,
+   "next_round/gain": -0.003233,
+   "buy/base": 0.033902,
+   "buy/risk": -0.006648,
+   "buy/a": -0.040171,
+   "buy/poor": 0.090933,
+   "buy/mult": 0.036465,
+   "buy/early": 0.032256,
+   "buy/slot": 0.08027,
+   "buy/fee": 0.042582,
+   "buy/hit": 0.022837,
+   "buy/gap": 0.065079,
+   "buy/weak": -0.00478,
+   "buy/gain": -0.037538,
+   "reroll/base": 0.075613,
+   "reroll/risk": 0.010869,
+   "reroll/a": -0.02092,
+   "reroll/poor": -9.7e-05,
+   "reroll/mult": 0.055781,
+   "reroll/early": 0.04946,
+   "reroll/boss": 0.105467,
+   "reroll/slot": 0.076679,
+   "reroll/fee": 0.040066,
+   "reroll/hit": 0.070033,
+   "reroll/gap": 0.0116,
+   "reroll/weak": 0.045833,
+   "reroll/gain": 0.040669,
+   "select/tag/Juggle Tag": 0.021385,
+   "skip/tag/Juggle Tag": -0.021385,
+   "select/deferred": 0.050273,
+   "select/cash_tag": 0.126344,
+   "select/tag/Uncommon Tag": 0.127436,
+   "skip/deferred": -0.050273,
+   "skip/cash_tag": -0.126344,
+   "skip/tag/Uncommon Tag": -0.127436,
+   "next_round/fade": 0.117125,
+   "buy/boss": -0.0028,
+   "buy/fade": -0.116611,
+   "select/tag/Economy Tag": -0.010362,
+   "skip/tag/Economy Tag": 0.010362,
+   "select/tag/Voucher Tag": -0.007839,
+   "skip/tag/Voucher Tag": 0.007839,
+   "select/tag/Orbital Tag": -0.036394,
+   "skip/tag/Orbital Tag": 0.036394,
+   "select/tag/Coupon Tag": -0.020259,
+   "skip/tag/Coupon Tag": 0.020259,
+   "select/tag/Skip Tag": -0.012139,
+   "skip/tag/Skip Tag": 0.012139,
+   "select/tag/Rare Tag": 0.005831,
+   "skip/tag/Rare Tag": -0.005831,
+   "select/rent": 0.089295,
+   "skip/rent": -0.089295,
+   "next_round/wealth": -0.029626,
+   "next_round/rent": 0.041681,
+   "next_round/again": -0.052019,
+   "buy/wealth": -0.085308,
+   "buy/rent": -0.016779,
+   "buy/again": 0.011772,
+   "reroll/wealth": 0.104675,
+   "reroll/rent": -0.026438,
+   "reroll/again": 0.043712,
+   "reroll/fade": -0.006056,
+   "select/tag/Double Tag": -0.014196,
+   "skip/tag/Double Tag": 0.014185,
+   "select/tag/Handy Tag": 0.021755,
+   "skip/tag/Handy Tag": -0.021755,
+   "select/tag/Standard Tag": 0.040452,
+   "skip/tag/Standard Tag": -0.040452,
+   "select/tag/Holographic Tag": -0.051653,
+   "skip/tag/Holographic Tag": 0.051653,
+   "select/tag/Top-up Tag": -0.040238,
+   "skip/tag/Top-up Tag": 0.040207,
+   "select/tag/Garbage Tag": 0.076547,
+   "skip/tag/Garbage Tag": -0.076547,
+   "select/tag/Meteor Tag": 0.030415,
+   "skip/tag/Meteor Tag": -0.030415,
+   "select/wealth": 0.050249,
+   "select/tag/Investment Tag": 0.081116,
+   "skip/wealth": -0.050249,
+   "skip/tag/Investment Tag": -0.081116,
+   "select/tag/Ethereal Tag": -0.018611,
+   "skip/tag/Ethereal Tag": 0.018611,
+   "select/tag/D6 Tag": -0.00575,
+   "skip/tag/D6 Tag": 0.00575,
+   "select/tag/Foil Tag": -0.04237,
+   "skip/tag/Foil Tag": 0.04237,
+   "select/tag/Buffoon Tag": -0.006357,
+   "skip/tag/Buffoon Tag": 0.006357,
+   "select/tag/Negative Tag": 0.094749,
+   "skip/tag/Negative Tag": -0.094749,
+   "select/tag/Polychrome Tag": 0.010085,
+   "skip/tag/Polychrome Tag": -0.010085,
+   "select/tag/Boss Tag": 0.018083,
+   "skip/tag/Boss Tag": -0.01807,
+   "next_round/impact": -0.047241,
+   "next_round/emergency": 0.00602,
+   "next_round/capacity": -0.014181,
+   "next_round/bargain_only": -0.020377,
+   "next_round/pack": -0.083643,
+   "next_round/voucher": -0.04837,
+   "next_round/critical": 0.001161,
+   "buy/impact": 0.011628,
+   "buy/emergency": -0.002533,
+   "buy/capacity": -0.021433,
+   "buy/bargain_only": 0.021316,
+   "buy/pack": -0.006312,
+   "buy/voucher": -0.006281,
+   "buy/critical": -0.003525,
+   "reroll/impact": 0.036791,
+   "reroll/emergency": -0.003436,
+   "reroll/capacity": 0.034962,
+   "reroll/bargain_only": 0.005361,
+   "reroll/pack": 0.096535,
+   "reroll/voucher": 0.054993,
+   "reroll/critical": 0.001619,
+   "next_round/across": -0.085404,
+   "next_round/rich_safe": -0.005057,
+   "next_round/planet": 0.014893,
+   "next_round/stock": -0.007934,
+   "next_round/followup": 0.007545,
+   "next_round/replaces": 0.002884,
+   "buy/across": 0.064287,
+   "buy/rich_safe": -0.054511,
+   "buy/planet": 0.000612,
+   "buy/stock": 0.030266,
+   "buy/followup": 0.032163,
+   "buy/replaces": 0.004847,
+   "reroll/across": 0.024414,
+   "reroll/rich_safe": 0.053346,
+   "reroll/planet": -0.017088,
+   "reroll/stock": -0.023367,
+   "reroll/followup": -0.04357,
+   "reroll/replaces": -0.008225,
+   "next_round/income": 0.033707,
+   "next_round/carry": -0.005032,
+   "buy/income": -0.025241,
+   "reroll/income": -0.014044,
+   "reroll/carry": 0.001085,
+   "buy/carry": 0.00776,
+   "next_round/free": 0.004592,
+   "buy/free": -0.064521,
+   "reroll/free": 0.058878,
+   "next_round/response": -0.06758,
+   "buy/response": -0.023548,
+   "reroll/response": 0.103473,
+   "next_round/opportunity": 0.000298,
+   "buy/opportunity": -0.005858,
+   "reroll/opportunity": 0.005543,
+   "next_round/trajectory": -0.026984,
+   "next_round/low_future": -0.043474,
+   "next_round/future_roll": -0.103605,
+   "buy/trajectory": -0.019751,
+   "buy/low_future": -0.101838,
+   "buy/future_roll": -0.133648,
+   "reroll/trajectory": 0.04618,
+   "reroll/low_future": 0.141607,
+   "reroll/future_roll": 0.228077,
+   "next_round/will_buy": -0.109648,
+   "buy/will_buy": -0.135563,
+   "reroll/will_buy": 0.235915,
+   "next_round/prepare5": 0.050481,
+   "next_round/boss5": -0.020569,
+   "next_round/gap5": 0.03633,
+   "next_round/low_margin": -0.000539,
+   "next_round/weak_floor": -0.017426,
+   "buy/prepare5": -0.105568,
+   "buy/boss5": 0.024808,
+   "buy/gap5": -0.074651,
+   "buy/low_margin": -0.011914,
+   "buy/weak_floor": -0.025152,
+   "reroll/prepare5": 0.053963,
+   "reroll/boss5": -0.003433,
+   "reroll/gap5": 0.038317,
+   "reroll/low_margin": 0.012401,
+   "reroll/weak_floor": 0.042577,
+   "select/prepare5": 0.083859,
+   "select/boss5": 0.027367,
+   "select/gap5": 0.073611,
+   "select/low_margin": 0.005796,
+   "select/weak_floor": 0.027181,
+   "skip/prepare5": -0.083859,
+   "skip/boss5": -0.027367,
+   "skip/gap5": -0.073611,
+   "skip/low_margin": -0.005796,
+   "skip/weak_floor": -0.027181,
+   "next_round/boss6": -0.051036,
+   "next_round/gap6": -0.04105,
+   "next_round/spare_cash": -0.023838,
+   "buy/boss6": -0.001694,
+   "buy/gap6": -0.001195,
+   "buy/spare_cash": -0.031231,
+   "reroll/boss6": 0.052509,
+   "reroll/gap6": 0.042123,
+   "reroll/spare_cash": 0.054736,
+   "select/boss6": 0.018835,
+   "select/gap6": 0.016809,
+   "skip/boss6": -0.018835,
+   "skip/gap6": -0.016809,
+   "select/spare_cash": -0.001105,
+   "skip/spare_cash": 0.001105
+  },
+  "impact": {
+   "bias": 0.006317,
+   "ante": -0.741218,
+   "wealth": 0.147992,
+   "free_slot": 0.301023,
+   "no_mult": 0.002144,
+   "risk": 0.152908,
+   "pressure": 0.299019,
+   "mild": 0.352602,
+   "spend": 0.061299,
+   "early": 0.288101,
+   "boss": -0.098017,
+   "unwind": -0.251393,
+   "fade": 0.031673,
+   "weak_early": 0.477115,
+   "locked": -0.318827,
+   "financing": -0.020346,
+   "funded_risk": 0.077395,
+   "no_x": -0.089368,
+   "weak_free": 0.250666,
+   "lowroom": 0.020456,
+   "fee": -0.078757,
+   "again": -0.063029,
+   "short": -0.103409,
+   "second": -0.006756,
+   "discount": -0.032983,
+   "rented": -0.047267,
+   "small": 0.115899,
+   "late_short": -0.176468,
+   "width": 0.229649,
+   "width_risk": -0.218151,
+   "shortage": -0.531251,
+   "flash": 0.157536,
+   "constellation": 0.627903,
+   "cashJ": -0.147999,
+   "last": 0.313234,
+   "cheap": -0.212959,
+   "cheap_risk": 0.359335
+  },
+  "plan": {
+   "bias/High Card": 0.195346,
+   "freq": 0.950137,
+   "expected": 1.069672,
+   "frequency/High Card": -0.211506,
+   "late/High Card": -0.064772,
+   "bias/Pair": 0.23708,
+   "frequency/Pair": -0.11105,
+   "late/Pair": 0.123765,
+   "bias/Two Pair": 0.189519,
+   "frequency/Two Pair": 0.238086,
+   "late/Two Pair": -0.145986,
+   "bias/Three of a Kind": 0.211505,
+   "frequency/Three of a Kind": 0.460399,
+   "late/Three of a Kind": -0.207837,
+   "bias/Straight": -0.029452,
+   "frequency/Straight": 0.245805,
+   "late/Straight": 0.092792,
+   "bias/Flush": 0.083752,
+   "observed": -0.25342,
+   "made": -0.08188,
+   "playcount": 0.306281,
+   "frequency/Flush": 0.26814,
+   "late/Flush": -0.277977,
+   "bias/Full House": 0.704775,
+   "frequency/Full House": 0.893345,
+   "late/Full House": -0.540182,
+   "bias/Four of a Kind": -0.458472,
+   "frequency/Four of a Kind": -0.09635,
+   "late/Four of a Kind": 0.061487,
+   "bias/Straight Flush": -0.590781,
+   "late/Straight Flush": 0.069504,
+   "bias/Five of a Kind": -1.327404,
+   "late/Five of a Kind": 0.399031,
+   "bias/Flush House": -1.18809,
+   "late/Flush House": 0.447232,
+   "bias/Flush Five": -1.380318,
+   "late/Flush Five": 0.374188,
+   "level": 0.137854,
+   "level/Pair": -0.060487,
+   "fit": -0.00743,
+   "fit/Pair": -0.146723,
+   "level/Flush": 0.213058,
+   "fit/High Card": -0.123438,
+   "level/Two Pair": 0.205641,
+   "fit/Straight": 0.154169,
+   "compatible": 0.270925,
+   "fit/Two Pair": -0.12612,
+   "fit/Full House": 0.130693,
+   "level/High Card": -0.418155,
+   "level/Four of a Kind": 0.091889,
+   "level/Full House": 0.489765,
+   "level/Straight": 0.126959,
+   "fit/Flush": 0.254649,
+   "frequency/Straight Flush": 0.160917,
+   "pressure": -0.636501,
+   "fit/Straight Flush": 0.93449,
+   "fit/Three of a Kind": 0.62929,
+   "level/Straight Flush": -0.093422,
+   "level/Five of a Kind": -0.089575,
+   "fit/Flush House": -0.004213,
+   "level/Three of a Kind": 0.420668,
+   "level/Flush House": -0.016512,
+   "level/Flush Five": -0.090177,
+   "frequency/Five of a Kind": -0.010853,
+   "fit/Four of a Kind": 0.01204,
+   "fit/Five of a Kind": -0.079066,
+   "fit/Flush Five": -0.109371,
+   "frequency/Flush House": 0.009916,
+   "trend3": -0.657742,
+   "now3": 0.261177,
+   "repeated/Flush": -0.191343,
+   "played3": -0.138911,
+   "repeat3": -0.080382,
+   "repeated/Straight": -0.254145,
+   "near3": 0.259709,
+   "repeated/Pair": 0.014492,
+   "repeated/Two Pair": -0.099703,
+   "repeated/Full House": -0.06127,
+   "level3/High Card": 0.089098,
+   "level3/Pair": 0.129083,
+   "level3/Two Pair": -0.097072,
+   "level3/Three of a Kind": 0.066397,
+   "level3/Straight": -0.129959,
+   "level3/Flush": -0.004927,
+   "level3/Full House": 0.082088,
+   "level3/Four of a Kind": -0.089449,
+   "level3/Straight Flush": -0.082998,
+   "level3/Five of a Kind": -0.341969,
+   "level3/Flush House": -0.247823,
+   "level3/Flush Five": -0.364836,
+   "repeated/Four of a Kind": -0.035424,
+   "repeated/High Card": 0.872841,
+   "restricted/High Card": -0.051682,
+   "restricted/Pair": -0.125932,
+   "restricted/Two Pair": -0.200904,
+   "restricted/Three of a Kind": 0.566139,
+   "restricted/Straight": -0.149539,
+   "restricted/Flush": -0.209888,
+   "restricted/Full House": -0.483348,
+   "restricted/Four of a Kind": -0.290761,
+   "restricted/Straight Flush": -0.411373,
+   "restricted/Five of a Kind": -0.456116,
+   "restricted/Flush House": -0.273565,
+   "restricted/Flush Five": -0.450048,
+   "repeated/Three of a Kind": 0.083546,
+   "repeated/Straight Flush": 0.14154,
+   "support3/High Card": 0.140043,
+   "resources3": 0.000637,
+   "support3/Pair": 0.0383,
+   "reward3": 0.034493,
+   "support3/Two Pair": -0.18573,
+   "support3/Three of a Kind": -0.166118,
+   "support3/Straight": -0.160433,
+   "support3/Flush": -0.162572,
+   "support3/Full House": -0.127385,
+   "support3/Four of a Kind": -0.057484,
+   "support3/Straight Flush": -0.199127,
+   "support3/Five of a Kind": -0.490889,
+   "support3/Flush House": -0.26416,
+   "support3/Flush Five": -0.655849,
+   "repeated/Five of a Kind": 0.002737,
+   "repeated/Flush House": 0.023555,
+   "frequency/Flush Five": -2.6e-05,
+   "base_blend": 0.54
+  },
+  "offers": {
+   "seek": -0.0315365,
+   "cost": -0.023339,
+   "access": -0.0367056,
+   "refreshable": -0.029492,
+   "decline": 0.0019989,
+   "rich": 0.0013901,
+   "unprepared": -0.0341312,
+   "early": 0.0694313,
+   "seek/hit": -0.0006497,
+   "seek/impact": 0.0007577,
+   "seek/mult": -0.027164,
+   "seek/slot": 0.0552353,
+   "other": 0.1345628,
+   "offer/c_": 0.0413343,
+   "action/card": 0.029266,
+   "strong": 0.055068,
+   "spare": 0.0335934,
+   "gain/c_pluto": -0.0008688,
+   "paid": 0.0602176,
+   "buy": 0.1171115,
+   "buy/danger": 0.0020586,
+   "offer/v_": -0.0118452,
+   "action/voucher": -0.0083177,
+   "gain/v_paint_brush": -0.0020893,
+   "offer/standard": -0.0072631,
+   "action/pack": 0.0773708,
+   "gain/p_standard_jumbo_2": -0.0023995,
+   "offer/celestial": 0.0557063,
+   "gain/p_celestial_normal_1": -0.0081598,
+   "remaining": 0.0052941,
+   "seek/gap": 0.0203488,
+   "gain/c_sun": 0.0001753,
+   "offer/buffoon": 0.0215319,
+   "gain/p_buffoon_normal_1": -0.0005845,
+   "low": 0.0348489,
+   "beforeboss": 0.0712826,
+   "seek/weak": -0.0096184,
+   "seek/boss": 0.0712826,
+   "gain/c_high_priestess": -0.000937,
+   "offer/spectral": 0.02486,
+   "gain/p_spectral_normal_2": 0.0025853,
+   "candidate": -0.0168269,
+   "shelf/j_hanging_chad": -0.0012784,
+   "alternative": 0.0060452,
+   "price": -0.0168943,
+   "buffer": -0.0110941,
+   "now": -0.0086376,
+   "late": 0.0013432,
+   "prior": -0.0172898,
+   "gain2": -0.0041295,
+   "gainwin": -0.0005263,
+   "under": -0.0040665,
+   "rent_lock": -0.0084253,
+   "pillar": -0.0071045,
+   "permanent": 0.0011175,
+   "rental": 0.0022125,
+   "shelf/j_crazy": 0.0045519,
+   "gain/p_standard_normal_4": -0.0011644,
+   "nextprob": -0.0009594,
+   "seek/again": -0.0043415,
+   "shelf/j_cloud_9": 0.0013521,
+   "loss": -0.0138165,
+   "income_low": -0.0004409,
+   "funding": 0.0014386,
+   "buy/poor": 0.0270623,
+   "shelf/j_superposition": -4.44e-05,
+   "shelf/j_greedy_joker": -0.0007964,
+   "gain/p_celestial_jumbo_2": -0.0012854,
+   "gain/p_celestial_normal_2": 0.0076089,
+   "shelf/j_swashbuckler": -0.0055079,
+   "shelf/j_golden": 0.002996,
+   "poor": 0.0040778,
+   "shelf/j_droll": 0.0001067,
+   "temporary": -0.0104549,
+   "shelf/j_8_ball": -1.12e-05,
+   "shelf/j_hallucination": 0.000268,
+   "shelf/j_bull": 0.0003268,
+   "defer": 0.0041539,
+   "cashplay": 0.0001884,
+   "shelf/j_mystic_summit": 0.0007417,
+   "cross25": 0.0078324,
+   "gain/p_standard_normal_3": -0.0064457,
+   "standard_cash": 0.0038941,
+   "offer/arcana": 0.0182222,
+   "gain/p_arcana_mega_1": 0.0022243,
+   "shelf/j_delayed_grat": -0.000442,
+   "gain/p_celestial_mega_1": 0.0013192,
+   "shelf/j_green_joker": -0.0022485,
+   "growth": 0.000786,
+   "gain/p_celestial_normal_3": 0.0088843,
+   "gain/p_arcana_normal_1": 0.0047216,
+   "rent_low": -0.0005551,
+   "shelf/j_devious": -0.0035747,
+   "special": -0.0202559,
+   "gain/p_arcana_jumbo_2": 0.006011,
+   "shelf/j_ice_cream": 0.0004528,
+   "shelf/j_crafty": -0.0001648,
+   "swap": 0.0144783,
+   "sold/j_ice_cream": 0.0009556,
+   "gain/p_buffoon_normal_2": 0.0048537,
+   "gain/p_arcana_normal_4": -0.0012922,
+   "gain/c_justice": 0.0026359,
+   "gain/p_celestial_normal_4": -0.0016069,
+   "gain/p_arcana_normal_3": -0.0090214,
+   "buy/late": 0.0468331,
+   "gain/c_emperor": -0.0004717,
+   "shelf/j_shoot_the_moon": 0.0012749,
+   "sold/j_green_joker": -5.63e-05,
+   "sold/growth": 0.0002154,
+   "shelf/j_photograph": -0.0021786,
+   "gain/p_spectral_normal_1": 0.0067482,
+   "seek/rent": -0.0071372,
+   "shelf/j_gluttenous_joker": 0.0009159,
+   "gain/c_venus": 0.0022482,
+   "gain/c_death": -0.001563,
+   "gain/p_buffoon_jumbo_1": 0.0010096,
+   "gain/c_saturn": -9.56e-05,
+   "shelf/j_blue_joker": -0.0056848,
+   "sold/j_golden": 0.000488,
+   "sold/funding": 0.0019572,
+   "sold/temporary": 0.0045167,
+   "sold/rental": -0.0049943,
+   "sold/special": -0.0090213,
+   "gain/c_moon": 0.0015022,
+   "gain/p_standard_normal_1": 0.0091575,
+   "seek/fade": -0.0127814,
+   "gain/v_clearance_sale": -0.0007731,
+   "shelf/j_dusk": -2.5e-06,
+   "shelf/j_clever": -0.0008783,
+   "shelf/j_business": -0.003499,
+   "gain/p_arcana_jumbo_1": 0.0005777,
+   "shelf/j_credit_card": 0.0001593,
+   "gain/p_standard_normal_2": 0.0022557,
+   "shelf/j_faceless": -0.0002178,
+   "sold/j_crazy": -0.0004581,
+   "shelf/j_seance": -5.72e-05,
+   "shelf/j_smiley": -0.0022426,
+   "gain/v_hone": 0.0002525,
+   "expiring": -0.0014839,
+   "sold/j_business": 0.0013975,
+   "shelf/j_mr_bones": 0.0060851,
+   "sold/j_mystic_summit": 0.000576,
+   "sold/j_splash": 0.0008309,
+   "gain/p_arcana_normal_2": 0.0021148,
+   "gain/p_celestial_jumbo_1": 0.0105814,
+   "back": -0.0003813,
+   "sold/j_hanging_chad": 8.48e-05,
+   "sold/pillar": -0.0007729,
+   "shelf/j_invisible": 0.0002275,
+   "shelf/j_scholar": 0.0020791,
+   "gain/p_spectral_mega_1": 7.92e-05,
+   "sold/j_blue_joker": -5.75e-05,
+   "shelf/j_scary_face": 0.0064737,
+   "gain/c_heirophant": -5.24e-05,
+   "shelf/j_bloodstone": 0.0007334,
+   "shelf/j_blueprint": -0.0003612,
+   "shelf/j_abstract": 0.0039229,
+   "gain/c_temperance": -7.41e-05,
+   "gain/p_arcana_mega_2": 0.0007922,
+   "shelf/j_baron": 6.27e-05,
+   "sold/j_abstract": -0.0004621,
+   "shelf/j_supernova": -0.0058554,
+   "sold/j_ride_the_bus": 0.0010539,
+   "sold/j_supernova": 0.0003977,
+   "sold/j_bull": 0.0038804,
+   "sold/cashplay": 0.0076618,
+   "shelf/j_juggler": 0.0013996,
+   "shelf/j_raised_fist": -0.0019977,
+   "gain/v_grabber": 0.0002159,
+   "shelf/j_midas_mask": -6.26e-05,
+   "gain/p_standard_jumbo_1": -0.005077,
+   "shelf/j_satellite": -0.0004223,
+   "shelf/j_hit_the_road": 2e-07,
+   "shelf/j_wrathful_joker": 0.0009834,
+   "gain/c_mercury": 0.0041658,
+   "gain/c_chariot": -4e-07,
+   "shelf/j_ceremonial": 1.1e-06,
+   "shelf/j_cartomancer": -7.46e-05,
+   "gain/v_wasteful": 0.0016729,
+   "gain/c_devil": 0.0024577,
+   "shelf/j_fortune_teller": 0.0007568,
+   "sold/j_crafty": -2.39e-05,
+   "sold/j_greedy_joker": 0.0004529,
+   "shelf/j_splash": -0.0042802,
+   "sold/j_cartomancer": 0.0007239,
+   "shelf/j_constellation": -0.0009739,
+   "power": -0.002718,
+   "shelf/j_order": -0.0039575,
+   "gain/p_standard_mega_2": 0.0003648,
+   "sold/j_constellation": -8.68e-05,
+   "sold/power": -0.0004379,
+   "shelf/j_acrobat": -0.0008556,
+   "gain/c_hanged_man": 0.0002885,
+   "gain/p_buffoon_mega_1": 0.0021685,
+   "sold/j_photograph": 0.0011754,
+   "sold/j_acrobat": 0.00047,
+   "shelf/j_runner": -0.0007619,
+   "gain/c_neptune": -0.0003808,
+   "shelf/j_dna": 0.0025833,
+   "gain/c_jupiter": -6.27e-05,
+   "shelf/j_walkie_talkie": -0.000667,
+   "sold/j_steel_joker": -1.19e-05,
+   "sold/j_blueprint": -1.56e-05,
+   "shelf/j_ramen": -0.0005127,
+   "gain/c_tower": -0.00148,
+   "shelf/j_egg": 0.0006943,
+   "gain/c_uranus": 0.0017076,
+   "shelf/j_mail": -0.0060989,
+   "shelf/j_red_card": 0.0049575,
+   "shelf/j_trading": -0.0003986,
+   "shelf/j_shortcut": 0.0005108,
+   "sold/j_juggler": 0.0006994,
+   "shelf/j_lusty_joker": -0.0028518,
+   "shelf/j_hiker": -2.82e-05,
+   "shelf/j_diet_cola": 0.0001066,
+   "shelf/j_card_sharp": 6.45e-05,
+   "sold/j_shortcut": -3.62e-05,
+   "shelf/j_trousers": 0.001548,
+   "gain/v_reroll_surplus": -0.0001409,
+   "sold/j_odd_todd": -0.0006711,
+   "sold/j_rocket": -0.0016704,
+   "shelf/j_ride_the_bus": 0.0005296,
+   "gain/p_spectral_jumbo_1": -0.0010558,
+   "shelf/j_merry_andy": 2.92e-05,
+   "shelf/j_throwback": 0.0006882,
+   "shelf/j_misprint": -0.0039261,
+   "shelf/j_sly": -0.0022174,
+   "shelf/j_square": 0.0022612,
+   "shelf/j_ring_master": 1.49e-05,
+   "sold/j_square": 0.0001163,
+   "shelf/j_mad": 9.75e-05,
+   "shelf/j_smeared": -0.0001399,
+   "shelf/j_erosion": 3.96e-05,
+   "shelf/j_chaos": -0.0008204,
+   "fee_free": 0.0099291,
+   "shelf/j_odd_todd": 0.0023375,
+   "shelf/j_idol": 0.0001047,
+   "sold/j_scholar": 0.0012803,
+   "sold/j_red_card": -1.42e-05,
+   "sold/j_chaos": 0.0005605,
+   "shelf/j_banner": 0.0052937,
+   "sold/j_trousers": -5.71e-05,
+   "shelf/j_obelisk": 6.96e-05,
+   "shelf/j_drunkard": -0.0043462,
+   "shelf/j_flash": -0.0003768,
+   "shelf/j_wily": 0.0010679,
+   "shelf/j_certificate": 0.0006369,
+   "upgrade": -8.92e-05,
+   "gain/c_star": -0.0008754,
+   "shelf/j_turtle_bean": -0.0004994,
+   "sold/j_gluttenous_joker": 0.0003082,
+   "shelf/j_stencil": 0.0003404,
+   "shelf/j_mime": -0.0002104,
+   "shelf/j_even_steven": -0.0029748,
+   "gain/v_directors_cut": -0.0028648,
+   "sold/j_throwback": 6.02e-05,
+   "gain/c_fool": 0.0009328,
+   "sold/j_clever": 0.0016177,
+   "shelf/j_todo_list": 0.000751,
+   "sold/j_even_steven": -0.0013066,
+   "sold/j_mad": 0.000349,
+   "sold/j_rough_gem": -0.0002625,
+   "sold/j_banner": 0.0023366,
+   "shelf/j_riff_raff": 0.0011769,
+   "shelf/j_selzer": 0.0024207,
+   "shelf/j_joker": 0.0016293,
+   "shelf/j_gros_michel": -0.0026749,
+   "shelf/j_popcorn": 0.0003302,
+   "sold/j_popcorn": -0.0006242,
+   "sold/j_flower_pot": 0.0002081,
+   "shelf/j_arrowhead": -0.0003992,
+   "shelf/j_luchador": 0.0001661,
+   "shelf/j_to_the_moon": 0.0033674,
+   "shelf/j_half": 0.0002307,
+   "shelf/j_loyalty_card": 6.4e-06,
+   "sold/j_fortune_teller": -0.005789,
+   "shelf/j_fibonacci": -7.55e-05,
+   "shelf/j_hologram": 9.69e-05,
+   "sold/j_flash": 0.0043891,
+   "gain/c_hermit": 0.0016747,
+   "sold/j_egg": 0.0004252,
+   "sold/j_swashbuckler": 0.001028,
+   "sold/j_jolly": -0.0010046,
+   "shelf/j_burglar": 0.0025907,
+   "sold/j_burglar": 5.77e-05,
+   "shelf/j_vagabond": 1.78e-05,
+   "shelf/j_tribe": 0.000174,
+   "shelf/j_blackboard": -0.0001069,
+   "shelf/j_castle": -0.0020483,
+   "sold/j_castle": 1.54e-05,
+   "shelf/j_onyx_agate": 0.0001403,
+   "gain/c_wheel_of_fortune": 0.0003002,
+   "shelf/j_four_fingers": 2.4e-05,
+   "shelf/j_sock_and_buskin": -0.0010325,
+   "shelf/j_wee": 0.0011668,
+   "sold/j_sock_and_buskin": 0.0001513,
+   "sold/j_wee": 1.32e-05,
+   "gain/p_celestial_mega_2": 0.0025931,
+   "sold/j_card_sharp": -1.15e-05,
+   "gain/v_telescope": 0.0008066,
+   "sold/j_gros_michel": -0.0001796,
+   "sold/j_devious": -0.0004931,
+   "shelf/j_hack": 0.0002402,
+   "gain/p_standard_mega_1": 0.0003577,
+   "shelf/j_troubadour": 1.95e-05,
+   "shelf/j_space": 9.3e-05,
+   "shelf/j_bootstraps": -0.0002194,
+   "shelf/j_sixth_sense": 0.0003006,
+   "gain/c_mars": 0.0013533,
+   "shelf/j_zany": -0.0056201,
+   "shelf/j_campfire": -7.77e-05,
+   "shelf/j_oops": 0.000291,
+   "shelf/j_marble": 4.41e-05,
+   "shelf/j_matador": -3.5e-05,
+   "sold/j_joker": 0.0007694,
+   "sold/j_credit_card": -0.0008495,
+   "sold/j_half": 0.0008868,
+   "gain/c_magician": -0.0002587,
+   "shelf/j_baseball": 0.0005728,
+   "shelf/j_brainstorm": -0.0004606,
+   "sold/j_raised_fist": -0.0032389,
+   "sold/j_brainstorm": 5.24e-05,
+   "sold/j_tribe": 5.53e-05,
+   "gain/c_earth": 0.0017277,
+   "gain/c_world": 0.0002261,
+   "shelf/j_reserved_parking": -0.0001115,
+   "sold/j_walkie_talkie": 0.0006938,
+   "sold/j_sly": 1.52e-05,
+   "shelf/j_trio": 0.0001151,
+   "gain/v_overstock_norm": -0.0011752,
+   "sold/j_lusty_joker": 0.0001514,
+   "sold/j_misprint": 4.37e-05,
+   "sold/j_trading": 7.18e-05,
+   "gain/v_liquidation": 0.0008326,
+   "gain/c_empress": -0.0029266,
+   "sold/j_seeing_double": -0.0001103,
+   "shelf/j_madness": 9.38e-05,
+   "shelf/j_rough_gem": -2.22e-05,
+   "sold/j_sixth_sense": -0.0001811,
+   "sold/j_midas_mask": -4.1e-06,
+   "sold/j_invisible": 1e-05,
+   "shelf/j_family": 6.5e-06,
+   "shelf/j_astronomer": 3.36e-05,
+   "sold/j_mail": 7.65e-05,
+   "sold/j_perkeo": 4.99e-05,
+   "sold/j_trio": 2.8e-06,
+   "shelf/j_steel_joker": -0.0004426,
+   "shelf/j_burnt": -0.0007834,
+   "sold/j_wrathful_joker": -0.0003715,
+   "sold/j_shoot_the_moon": 0.0021984,
+   "negative": -9.95e-05,
+   "shelf/j_seeing_double": -8.53e-05,
+   "sold/j_space": 3.9e-06,
+   "sold/upgrade": -0.0028433,
+   "sold/j_onyx_agate": 0.0003361,
+   "shelf/j_gift": 2.05e-05,
+   "gain/c_judgement": -9.35e-05,
+   "sold/j_gift": -0.0001214,
+   "sold/j_oops": 0.0005587,
+   "sold/j_wily": 0.0001016,
+   "sold/j_stuntman": 1.4e-05,
+   "sold/j_8_ball": -0.0001071,
+   "shelf/j_jolly": 0.0003782,
+   "sold/j_bootstraps": -0.0001791,
+   "sold/j_turtle_bean": -1.35e-05,
+   "shelf/j_vampire": -0.0005412,
+   "shelf/j_rocket": 0.0012763,
+   "gain/c_strength": 0.0031792,
+   "shelf/j_flower_pot": 0.0004803,
+   "sold/j_ramen": -0.0003117,
+   "sold/j_smiley": -0.0005586,
+   "sold/j_duo": -1.91e-05,
+   "gain/v_crystal_ball": 0.0009347,
+   "sold/j_arrowhead": -7.63e-05,
+   "sold/j_order": -3.9e-06,
+   "gain/v_observatory": -0.0001474,
+   "sold/j_selzer": -0.0024917,
+   "sold/j_stencil": -0.000484,
+   "shelf/j_duo": -0.0010861,
+   "sold/j_smeared": -2.71e-05,
+   "shelf/j_ancient": 0.0001341,
+   "sold/j_obelisk": 4.04e-05,
+   "sold/j_zany": -0.0032484,
+   "sold/j_hologram": -9e-07,
+   "sold/j_riff_raff": 0.0007098,
+   "sold/j_drunkard": -7.91e-05,
+   "sold/j_runner": -0.000472,
+   "shelf/j_ticket": 4.3e-06,
+   "shelf/j_pareidolia": 2.9e-05,
+   "sold/j_mr_bones": 0.0003204,
+   "gain/v_overstock_plus": 0.000561,
+   "shelf/j_cavendish": 5e-06,
+   "shelf/j_stone": 0.000196,
+   "sold/j_vampire": -0.0001131,
+   "sold/j_burnt": 0.0005312,
+   "shelf/j_stuntman": 0.0010575,
+   "sold/j_scary_face": -0.0002082,
+   "sold/j_delayed_grat": 0.0022031,
+   "gain/v_seed_money": 0.0001878,
+   "sold/j_droll": -3.51e-05,
+   "shelf/j_glass": -2.3e-06,
+   "sold/j_satellite": 0.0001611,
+   "sold/j_to_the_moon": -0.000251,
+   "sold/j_astronomer": 0.0005387,
+   "sold/j_certificate": -0.0019061,
+   "sold/j_campfire": -1.67e-05,
+   "sold/j_erosion": -4.8e-06,
+   "sold/j_seance": -6.7e-06,
+   "sold/j_bloodstone": 0.0005016,
+   "sold/j_fibonacci": 2.28e-05,
+   "sold/j_blackboard": -1e-07,
+   "sold/j_marble": 0.000238,
+   "sold/j_faceless": -0.0003826,
+   "gain/v_reroll_glut": 0.0001041,
+   "sold/j_reserved_parking": -0.0002339,
+   "sold/j_vagabond": 5.18e-05,
+   "sold/j_cloud_9": 2.86e-05,
+   "sold/j_loyalty_card": -7.24e-05,
+   "sold/j_superposition": -0.000803,
+   "sold/j_merry_andy": 0.0007427,
+   "sold/j_caino": -2e-07,
+   "sold/j_hiker": 3.5e-06,
+   "gain/v_palette": -0.001672,
+   "sold/j_idol": -2.13e-05,
+   "shelf/j_drivers_license": 1e-07,
+   "sold/j_pareidolia": 1.1e-06,
+   "sold/j_baseball": 5.45e-05,
+   "gain/v_nacho_tong": -0.0006101,
+   "sold/j_chicot": -0.0003377,
+   "sold/j_hallucination": -0.0003373,
+   "sold/j_luchador": 1.26e-05,
+   "sold/j_four_fingers": 8e-07,
+   "sold/j_dna": 0.000167,
+   "sold/j_troubadour": 3.76e-05,
+   "sold/j_yorick": 2.3e-06,
+   "shelf/j_lucky_cat": 1.28e-05,
+   "sold/j_lucky_cat": 6.19e-05,
+   "sold/j_todo_list": 4.27e-05,
+   "sold/j_ancient": 1.11e-05,
+   "sold/j_baron": -1.53e-05,
+   "sold/j_triboulet": 4e-07,
+   "sold/j_ring_master": 4.5e-05,
+   "sold/j_matador": 3.1e-06,
+   "sold/j_mime": 2.2e-06,
+   "sold/j_hack": -2.41e-05,
+   "gain/v_retcon": 6.99e-05,
+   "sold/j_cavendish": -0.0,
+   "sold/j_glass": 7e-07
+  },
+  "returns": {
+   "legal": -0.5449092,
+   "best": 0.4054399,
+   "first": 2.2758522,
+   "third": 1.8248906,
+   "one": -0.0585032,
+   "three": -0.1927147,
+   "extra": 0.0250625,
+   "opened": -0.0934083,
+   "skill/High Card": -0.5195962,
+   "reliable/High Card": 0.2813077,
+   "grow/High Card": -0.0217895,
+   "bias/High Card": 0.2813077,
+   "freq": 0.999636,
+   "expected": 0.5437385,
+   "frequency/High Card": -0.4254482,
+   "late/High Card": 0.157322,
+   "skill/Pair": -0.745193,
+   "reliable/Pair": -0.1126349,
+   "grow/Pair": -0.1911875,
+   "bias/Pair": 0.8857499,
+   "frequency/Pair": -0.2184224,
+   "late/Pair": -0.0026971,
+   "skill/Two Pair": 0.3394872,
+   "reliable/Two Pair": -0.2158576,
+   "grow/Two Pair": -0.5009162,
+   "bias/Two Pair": 1.0208675,
+   "frequency/Two Pair": -0.6359429,
+   "late/Two Pair": -0.0687675,
+   "skill/Three of a Kind": 0.9293656,
+   "reliable/Three of a Kind": -0.3604011,
+   "grow/Three of a Kind": -0.0011848,
+   "bias/Three of a Kind": 0.8333132,
+   "frequency/Three of a Kind": 0.3422291,
+   "late/Three of a Kind": -0.0682922,
+   "skill/Straight": 0.3302555,
+   "reliable/Straight": 0.2211199,
+   "grow/Straight": -0.0115562,
+   "bias/Straight": 0.6163841,
+   "frequency/Straight": 0.4533863,
+   "late/Straight": 0.0520826,
+   "repeat": -0.2765167,
+   "earlier": -0.3736424,
+   "skill/Flush": 0.299857,
+   "reliable/Flush": -0.7442091,
+   "grow/Flush": 0.2756841,
+   "bias/Flush": 0.742147,
+   "observed": 0.519728,
+   "made": 0.0051284,
+   "playcount": 0.1186501,
+   "frequency/Flush": 0.1719021,
+   "late/Flush": -0.4808684,
+   "skill/Full House": 1.3057008,
+   "reliable/Full House": 0.0744338,
+   "grow/Full House": -0.139644,
+   "bias/Full House": 0.8526664,
+   "frequency/Full House": 0.7377868,
+   "late/Full House": -0.1512897,
+   "bias/Four of a Kind": 0.3380508,
+   "frequency/Four of a Kind": 0.4151268,
+   "late/Four of a Kind": -0.3136488,
+   "bias/Straight Flush": -0.1278183,
+   "late/Straight Flush": -0.1293654,
+   "bias/Five of a Kind": -1.8059828,
+   "late/Five of a Kind": 0.2600193,
+   "bias/Flush House": -1.5501257,
+   "late/Flush House": 0.431732,
+   "bias/Flush Five": -2.1365937,
+   "late/Flush Five": 0.2890929,
+   "solid": -0.0042115,
+   "level": 0.1407254,
+   "level/Pair": -0.1802986,
+   "fit": 0.0149616,
+   "fit/Pair": -0.0579373,
+   "level/Flush": 0.3206261,
+   "fit/High Card": 0.017919,
+   "level/Two Pair": -0.2146503,
+   "fit/Straight": 0.1390443,
+   "compatible": 0.5511563,
+   "fit/Two Pair": 0.019102,
+   "fit/Full House": 0.2590608,
+   "reliable/Straight Flush": 0.2080957,
+   "grow/Straight Flush": 0.0552876,
+   "level/High Card": -0.3096645,
+   "skill/Four of a Kind": 0.1971331,
+   "reliable/Four of a Kind": 0.1026589,
+   "grow/Four of a Kind": 0.0200485,
+   "skill/Straight Flush": 0.2255121,
+   "enabled": -0.6111054,
+   "planets": -0.1268566,
+   "source/High Card": 0.1540603,
+   "source/Pair": 0.2563612,
+   "source/Two Pair": 0.2001425,
+   "source/Three of a Kind": 0.0439864,
+   "source/Straight": -0.0737978,
+   "source/Flush": -0.0625301,
+   "source/Full House": 0.0592599,
+   "source/Four of a Kind": 0.0464962,
+   "source/Straight Flush": -0.4652852,
+   "source/Five of a Kind": 0.0027036,
+   "source/Flush House": 0.2761677,
+   "source/Flush Five": -0.665502,
+   "stick": 0.1442389,
+   "level/Four of a Kind": -0.05751,
+   "level/Full House": 0.2938218,
+   "level/Straight": -0.0722081,
+   "fit/Flush": 0.1511184,
+   "frequency/Straight Flush": 0.1909608,
+   "pressure": -0.2196332,
+   "fit/Three of a Kind": 0.274725,
+   "level/Straight Flush": 0.1278307,
+   "skill/Five of a Kind": -0.0007703,
+   "reliable/Five of a Kind": -0.0014576,
+   "grow/Five of a Kind": -8.19e-05,
+   "skill/Flush House": 0.0074656,
+   "reliable/Flush House": 0.0074077,
+   "grow/Flush House": 0.0008482,
+   "fit/Flush House": -0.024685,
+   "level/Three of a Kind": 0.1520544,
+   "level/Five of a Kind": -0.0310891,
+   "level/Flush House": 0.0136429,
+   "level/Flush Five": -0.019557,
+   "frequency/Five of a Kind": -0.002015,
+   "fit/Four of a Kind": -0.0544787,
+   "fit/Five of a Kind": -0.017014,
+   "fit/Flush Five": -0.0133329,
+   "fit/Straight Flush": 0.6348238,
+   "frequency/Flush House": -0.0007361
+  },
+  "credit": {
+   "*": [
+    17853,
+    5005
+   ],
+   "1": [
+    11100,
+    2272
+   ],
+   "1/Pair": [
+    5726,
+    1442
+   ],
+   "1/Pair/level": [
+    1282,
+    301
+   ],
+   "1/Pair/level/middle": [
+    389,
+    86
+   ],
+   "1/Pair/level/middle/0": [
+    357,
+    79
+   ],
+   "1/Pair/ahead": [
+    3675,
+    997
+   ],
+   "1/Pair/ahead/middle": [
+    2017,
+    548
+   ],
+   "1/Pair/ahead/middle/0": [
+    1825,
+    510
+   ],
+   "1/Pair/ahead/late": [
+    1243,
+    330
+   ],
+   "1/Pair/ahead/late/0": [
+    999,
+    277
+   ],
+   "1/Pair/ahead/middle/1": [
+    192,
+    38
+   ],
+   "1/Pair/ahead/late/1": [
+    244,
+    53
+   ],
+   "2": [
+    6753,
+    2733
+   ],
+   "2/Pair": [
+    3476,
+    1683
+   ],
+   "2/Pair/ahead": [
+    3056,
+    1548
+   ],
+   "2/Pair/ahead/late": [
+    1622,
+    828
+   ],
+   "2/Pair/ahead/late/1": [
+    279,
+    113
+   ],
+   "1/Pair/level/early": [
+    871,
+    213
+   ],
+   "1/Pair/level/early/0": [
+    835,
+    209
+   ],
+   "1/Pair/behind": [
+    769,
+    144
+   ],
+   "1/Pair/behind/middle": [
+    383,
+    74
+   ],
+   "1/Pair/behind/middle/1": [
+    45,
+    11
+   ],
+   "1/Pair/level/middle/1": [
+    32,
+    7
+   ],
+   "1/Pair/behind/early": [
+    260,
+    47
+   ],
+   "1/Pair/behind/early/0": [
+    245,
+    44
+   ],
+   "1/Pair/ahead/early": [
+    415,
+    119
+   ],
+   "1/Pair/ahead/early/0": [
+    402,
+    117
+   ],
+   "2/Pair/ahead/middle": [
+    1293,
+    646
+   ],
+   "2/Pair/ahead/middle/0": [
+    1146,
+    591
+   ],
+   "2/Pair/ahead/late/0": [
+    1343,
+    715
+   ],
+   "2/Pair/level": [
+    170,
+    58
+   ],
+   "2/Pair/level/late": [
+    7,
+    4
+   ],
+   "2/Pair/level/late/0": [
+    4,
+    3
+   ],
+   "2/Pair/behind": [
+    250,
+    77
+   ],
+   "2/Pair/behind/middle": [
+    153,
+    48
+   ],
+   "2/Pair/behind/middle/0": [
+    138,
+    41
+   ],
+   "1/Two Pair": [
+    3769,
+    542
+   ],
+   "1/Two Pair/level": [
+    1317,
+    183
+   ],
+   "1/Two Pair/level/early": [
+    968,
+    140
+   ],
+   "1/Two Pair/level/early/0": [
+    951,
+    137
+   ],
+   "2/Two Pair": [
+    2152,
+    633
+   ],
+   "2/Two Pair/level": [
+    146,
+    28
+   ],
+   "2/Two Pair/level/early": [
+    82,
+    17
+   ],
+   "2/Two Pair/level/early/1": [
+    5,
+    0
+   ],
+   "2/Two Pair/behind": [
+    242,
+    51
+   ],
+   "2/Two Pair/behind/early": [
+    40,
+    7
+   ],
+   "2/Two Pair/behind/early/1": [
+    1,
+    0
+   ],
+   "2/Two Pair/behind/middle": [
+    130,
+    27
+   ],
+   "2/Two Pair/behind/middle/1": [
+    5,
+    0
+   ],
+   "2/Two Pair/ahead": [
+    1764,
+    554
+   ],
+   "2/Two Pair/ahead/middle": [
+    848,
+    278
+   ],
+   "2/Two Pair/ahead/middle/1": [
+    40,
+    12
+   ],
+   "2/Two Pair/ahead/late": [
+    820,
+    247
+   ],
+   "2/Two Pair/ahead/late/1": [
+    61,
+    10
+   ],
+   "1/Two Pair/level/middle": [
+    339,
+    41
+   ],
+   "1/Two Pair/level/middle/0": [
+    325,
+    41
+   ],
+   "2/Pair/level/early": [
+    66,
+    22
+   ],
+   "2/Pair/level/early/0": [
+    60,
+    18
+   ],
+   "2/Pair/ahead/early": [
+    141,
+    74
+   ],
+   "2/Pair/ahead/early/0": [
+    130,
+    69
+   ],
+   "1/Two Pair/behind": [
+    495,
+    49
+   ],
+   "1/Two Pair/behind/middle": [
+    234,
+    20
+   ],
+   "1/Two Pair/behind/middle/0": [
+    229,
+    20
+   ],
+   "1/Two Pair/ahead": [
+    1957,
+    310
+   ],
+   "1/Two Pair/ahead/middle": [
+    1213,
+    186
+   ],
+   "1/Two Pair/ahead/middle/0": [
+    1174,
+    183
+   ],
+   "1/Pair/behind/middle/0": [
+    338,
+    63
+   ],
+   "2/Pair/behind/late": [
+    64,
+    16
+   ],
+   "2/Pair/behind/late/0": [
+    56,
+    14
+   ],
+   "1/Two Pair/ahead/early": [
+    339,
+    56
+   ],
+   "1/Two Pair/ahead/early/0": [
+    335,
+    55
+   ],
+   "2/Pair/level/early/1": [
+    6,
+    4
+   ],
+   "2/Pair/ahead/early/1": [
+    11,
+    5
+   ],
+   "2/Pair/ahead/middle/1": [
+    147,
+    55
+   ],
+   "1/Two Pair/ahead/middle/1": [
+    39,
+    3
+   ],
+   "1/Two Pair/ahead/late": [
+    405,
+    68
+   ],
+   "1/Two Pair/ahead/late/1": [
+    20,
+    2
+   ],
+   "2/Pair/behind/early": [
+    33,
+    13
+   ],
+   "2/Pair/behind/early/0": [
+    32,
+    12
+   ],
+   "2/Two Pair/ahead/middle/0": [
+    808,
+    266
+   ],
+   "2/Two Pair/ahead/late/0": [
+    759,
+    237
+   ],
+   "1/Pair/level/early/1": [
+    36,
+    4
+   ],
+   "1/Straight": [
+    465,
+    49
+   ],
+   "1/Straight/level": [
+    120,
+    10
+   ],
+   "1/Straight/level/early": [
+    93,
+    8
+   ],
+   "1/Straight/level/early/0": [
+    93,
+    8
+   ],
+   "1/Straight/ahead": [
+    278,
+    32
+   ],
+   "1/Straight/ahead/early": [
+    52,
+    6
+   ],
+   "1/Straight/ahead/early/0": [
+    49,
+    6
+   ],
+   "1/Straight/ahead/middle": [
+    150,
+    15
+   ],
+   "1/Straight/ahead/middle/0": [
+    144,
+    15
+   ],
+   "1/Straight/ahead/late": [
+    76,
+    11
+   ],
+   "1/Straight/ahead/late/0": [
+    76,
+    11
+   ],
+   "1/Flush": [
+    303,
+    41
+   ],
+   "1/Flush/ahead": [
+    161,
+    23
+   ],
+   "1/Flush/ahead/early": [
+    25,
+    4
+   ],
+   "1/Flush/ahead/early/0": [
+    24,
+    4
+   ],
+   "1/Flush/ahead/middle": [
+    88,
+    12
+   ],
+   "1/Flush/ahead/middle/0": [
+    88,
+    12
+   ],
+   "2/Flush": [
+    163,
+    50
+   ],
+   "2/Flush/ahead": [
+    125,
+    40
+   ],
+   "2/Flush/ahead/middle": [
+    68,
+    19
+   ],
+   "2/Flush/ahead/middle/0": [
+    64,
+    19
+   ],
+   "2/Flush/ahead/late": [
+    46,
+    18
+   ],
+   "2/Flush/ahead/late/0": [
+    43,
+    18
+   ],
+   "1/Two Pair/behind/late": [
+    58,
+    6
+   ],
+   "1/Two Pair/behind/late/0": [
+    52,
+    6
+   ],
+   "2/High Card": [
+    656,
+    302
+   ],
+   "2/High Card/ahead": [
+    563,
+    277
+   ],
+   "2/High Card/ahead/middle": [
+    256,
+    121
+   ],
+   "2/High Card/ahead/middle/0": [
+    203,
+    105
+   ],
+   "2/High Card/ahead/late": [
+    291,
+    150
+   ],
+   "2/High Card/ahead/late/0": [
+    195,
+    101
+   ],
+   "1/Pair/behind/late": [
+    126,
+    23
+   ],
+   "1/Pair/behind/late/0": [
+    92,
+    18
+   ],
+   "2/Pair/level/middle": [
+    97,
+    32
+   ],
+   "2/Pair/level/middle/0": [
+    84,
+    32
+   ],
+   "1/High Card": [
+    767,
+    191
+   ],
+   "1/High Card/ahead": [
+    413,
+    120
+   ],
+   "1/High Card/ahead/middle": [
+    245,
+    76
+   ],
+   "1/High Card/ahead/middle/0": [
+    192,
+    56
+   ],
+   "1/Pair/ahead/early/1": [
+    13,
+    2
+   ],
+   "2/Two Pair/level/early/0": [
+    77,
+    17
+   ],
+   "2/Straight": [
+    266,
+    59
+   ],
+   "2/Straight/ahead": [
+    207,
+    49
+   ],
+   "2/Straight/ahead/middle": [
+    108,
+    26
+   ],
+   "2/Straight/ahead/middle/0": [
+    105,
+    26
+   ],
+   "2/Straight/ahead/late": [
+    76,
+    20
+   ],
+   "2/Straight/ahead/late/0": [
+    72,
+    20
+   ],
+   "1/Two Pair/ahead/late/0": [
+    385,
+    66
+   ],
+   "1/Flush/ahead/late": [
+    48,
+    7
+   ],
+   "1/Flush/ahead/late/0": [
+    48,
+    7
+   ],
+   "1/Pair/level/late": [
+    22,
+    2
+   ],
+   "1/Pair/level/late/0": [
+    14,
+    1
+   ],
+   "2/Pair/level/middle/1": [
+    13,
+    0
+   ],
+   "2/Two Pair/behind/middle/0": [
+    125,
+    27
+   ],
+   "1/Two Pair/behind/early": [
+    203,
+    23
+   ],
+   "1/Two Pair/behind/early/0": [
+    200,
+    22
+   ],
+   "1/Pair/behind/early/1": [
+    15,
+    3
+   ],
+   "2/Pair/behind/middle/1": [
+    15,
+    7
+   ],
+   "2/Two Pair/behind/early/0": [
+    39,
+    7
+   ],
+   "1/Straight/ahead/early/1": [
+    3,
+    0
+   ],
+   "1/Flush/level": [
+    114,
+    14
+   ],
+   "1/Flush/level/middle": [
+    30,
+    4
+   ],
+   "1/Flush/level/middle/1": [
+    4,
+    1
+   ],
+   "1/Pair/behind/late/1": [
+    34,
+    5
+   ],
+   "2/Pair/level/late/1": [
+    3,
+    1
+   ],
+   "1/Two Pair/level/middle/1": [
+    14,
+    0
+   ],
+   "1/High Card/ahead/middle/1": [
+    53,
+    20
+   ],
+   "2/Two Pair/behind/late": [
+    72,
+    17
+   ],
+   "2/Two Pair/behind/late/0": [
+    65,
+    16
+   ],
+   "1/Straight/level/middle": [
+    27,
+    2
+   ],
+   "1/Straight/level/middle/0": [
+    27,
+    2
+   ],
+   "1/Straight/behind": [
+    67,
+    7
+   ],
+   "1/Straight/behind/early": [
+    36,
+    5
+   ],
+   "1/Straight/behind/early/0": [
+    36,
+    5
+   ],
+   "2/Straight/level": [
+    21,
+    2
+   ],
+   "2/Straight/level/early": [
+    13,
+    2
+   ],
+   "2/Straight/level/early/0": [
+    13,
+    2
+   ],
+   "2/Straight/ahead/early": [
+    23,
+    3
+   ],
+   "2/Straight/ahead/early/0": [
+    23,
+    3
+   ],
+   "2/Two Pair/ahead/early": [
+    96,
+    29
+   ],
+   "2/Two Pair/ahead/early/0": [
+    88,
+    27
+   ],
+   "2/High Card/behind": [
+    66,
+    17
+   ],
+   "2/High Card/behind/middle": [
+    24,
+    4
+   ],
+   "2/High Card/behind/middle/1": [
+    10,
+    2
+   ],
+   "2/High Card/ahead/late/1": [
+    96,
+    49
+   ],
+   "1/Full House": [
+    51,
+    5
+   ],
+   "1/Full House/behind": [
+    10,
+    3
+   ],
+   "1/Full House/behind/early": [
+    8,
+    2
+   ],
+   "1/Full House/behind/early/0": [
+    8,
+    2
+   ],
+   "2/Two Pair/level/middle": [
+    59,
+    9
+   ],
+   "2/Two Pair/level/middle/0": [
+    57,
+    9
+   ],
+   "1/Flush/level/early": [
+    83,
+    10
+   ],
+   "1/Flush/level/early/0": [
+    82,
+    10
+   ],
+   "1/Full House/ahead": [
+    24,
+    0
+   ],
+   "1/Full House/ahead/late": [
+    4,
+    0
+   ],
+   "1/Full House/ahead/late/0": [
+    4,
+    0
+   ],
+   "1/Flush/level/middle/0": [
+    26,
+    3
+   ],
+   "1/High Card/behind": [
+    161,
+    26
+   ],
+   "1/High Card/behind/middle": [
+    89,
+    16
+   ],
+   "1/High Card/behind/middle/0": [
+    58,
+    10
+   ],
+   "1/Full House/level": [
+    17,
+    2
+   ],
+   "1/Full House/level/middle": [
+    5,
+    0
+   ],
+   "1/Full House/level/middle/0": [
+    5,
+    0
+   ],
+   "1/Full House/ahead/middle": [
+    14,
+    0
+   ],
+   "1/Full House/ahead/middle/0": [
+    14,
+    0
+   ],
+   "2/Straight/behind": [
+    38,
+    8
+   ],
+   "2/Straight/behind/middle": [
+    16,
+    2
+   ],
+   "2/Straight/behind/middle/0": [
+    16,
+    2
+   ],
+   "2/High Card/level": [
+    27,
+    8
+   ],
+   "2/High Card/level/middle": [
+    19,
+    7
+   ],
+   "2/High Card/level/middle/1": [
+    5,
+    1
+   ],
+   "1/Full House/level/early": [
+    12,
+    2
+   ],
+   "1/Full House/level/early/0": [
+    12,
+    2
+   ],
+   "1/High Card/level": [
+    193,
+    45
+   ],
+   "1/High Card/level/early": [
+    106,
+    24
+   ],
+   "1/High Card/level/early/0": [
+    97,
+    22
+   ],
+   "1/High Card/ahead/early": [
+    48,
+    13
+   ],
+   "1/High Card/ahead/early/0": [
+    43,
+    10
+   ],
+   "2/High Card/ahead/middle/1": [
+    53,
+    16
+   ],
+   "2/Flush/level": [
+    22,
+    6
+   ],
+   "2/Flush/level/early": [
+    14,
+    4
+   ],
+   "2/Flush/level/early/0": [
+    14,
+    4
+   ],
+   "2/Straight/behind/early": [
+    6,
+    1
+   ],
+   "2/Straight/behind/early/0": [
+    6,
+    1
+   ],
+   "1/High Card/ahead/late": [
+    120,
+    31
+   ],
+   "1/High Card/ahead/late/0": [
+    91,
+    23
+   ],
+   "2/Straight/level/middle": [
+    8,
+    0
+   ],
+   "2/Straight/level/middle/0": [
+    8,
+    0
+   ],
+   "2/High Card/level/middle/0": [
+    14,
+    6
+   ],
+   "1/Straight/ahead/middle/1": [
+    6,
+    0
+   ],
+   "1/Two Pair/level/early/1": [
+    17,
+    3
+   ],
+   "2/Two Pair/ahead/early/1": [
+    8,
+    2
+   ],
+   "1/Straight/behind/middle": [
+    24,
+    2
+   ],
+   "1/Straight/behind/middle/0": [
+    24,
+    2
+   ],
+   "2/Straight/behind/late": [
+    16,
+    5
+   ],
+   "2/Straight/behind/late/0": [
+    15,
+    5
+   ],
+   "1/Flush/behind": [
+    28,
+    4
+   ],
+   "1/Flush/behind/early": [
+    15,
+    1
+   ],
+   "1/Flush/behind/early/0": [
+    15,
+    1
+   ],
+   "2/High Card/level/early": [
+    8,
+    1
+   ],
+   "2/High Card/level/early/0": [
+    8,
+    1
+   ],
+   "2/Full House": [
+    30,
+    4
+   ],
+   "2/Full House/ahead": [
+    20,
+    3
+   ],
+   "2/Full House/ahead/early": [
+    7,
+    1
+   ],
+   "2/Full House/ahead/early/0": [
+    7,
+    1
+   ],
+   "1/Flush/level/early/1": [
+    1,
+    0
+   ],
+   "2/Flush/level/middle": [
+    8,
+    2
+   ],
+   "2/Flush/level/middle/0": [
+    7,
+    1
+   ],
+   "1/Flush/behind/middle": [
+    6,
+    1
+   ],
+   "1/Flush/behind/middle/0": [
+    6,
+    1
+   ],
+   "1/High Card/level/early/1": [
+    9,
+    2
+   ],
+   "1/High Card/ahead/early/1": [
+    5,
+    3
+   ],
+   "2/Two Pair/level/late": [
+    5,
+    2
+   ],
+   "2/Two Pair/level/late/0": [
+    3,
+    2
+   ],
+   "1/High Card/level/middle": [
+    74,
+    19
+   ],
+   "1/High Card/level/middle/0": [
+    55,
+    13
+   ],
+   "2/Flush/behind": [
+    16,
+    4
+   ],
+   "2/Flush/behind/middle": [
+    9,
+    1
+   ],
+   "2/Flush/behind/middle/0": [
+    9,
+    1
+   ],
+   "2/Flush/ahead/early": [
+    11,
+    3
+   ],
+   "2/Flush/ahead/early/0": [
+    11,
+    3
+   ],
+   "1/High Card/behind/late": [
+    49,
+    7
+   ],
+   "1/High Card/behind/late/1": [
+    28,
+    6
+   ],
+   "2/High Card/behind/late": [
+    35,
+    10
+   ],
+   "2/High Card/behind/late/1": [
+    23,
+    5
+   ],
+   "2/Full House/level": [
+    7,
+    0
+   ],
+   "2/Full House/level/early": [
+    6,
+    0
+   ],
+   "2/Full House/level/early/0": [
+    6,
+    0
+   ],
+   "2/Three of a Kind": [
+    10,
+    2
+   ],
+   "2/Three of a Kind/ahead": [
+    8,
+    1
+   ],
+   "2/Three of a Kind/ahead/early": [
+    3,
+    1
+   ],
+   "2/Three of a Kind/ahead/early/0": [
+    3,
+    1
+   ],
+   "2/Three of a Kind/ahead/middle": [
+    5,
+    0
+   ],
+   "2/Three of a Kind/ahead/middle/0": [
+    5,
+    0
+   ],
+   "1/Two Pair/level/late": [
+    10,
+    2
+   ],
+   "1/Two Pair/level/late/0": [
+    10,
+    2
+   ],
+   "2/Pair/behind/early/1": [
+    1,
+    1
+   ],
+   "2/Pair/behind/late/1": [
+    8,
+    2
+   ],
+   "1/Two Pair/behind/middle/1": [
+    5,
+    0
+   ],
+   "1/High Card/ahead/late/1": [
+    29,
+    8
+   ],
+   "1/High Card/level/middle/1": [
+    19,
+    6
+   ],
+   "2/Straight/ahead/middle/1": [
+    3,
+    0
+   ],
+   "2/Straight/ahead/late/1": [
+    4,
+    0
+   ],
+   "1/High Card/behind/late/0": [
+    21,
+    1
+   ],
+   "2/Full House/level/middle": [
+    1,
+    0
+   ],
+   "2/Full House/level/middle/0": [
+    1,
+    0
+   ],
+   "1/Pair/level/late/1": [
+    8,
+    1
+   ],
+   "1/High Card/level/late": [
+    13,
+    2
+   ],
+   "1/High Card/level/late/0": [
+    11,
+    1
+   ],
+   "2/Two Pair/level/late/1": [
+    2,
+    0
+   ],
+   "2/Two Pair/behind/late/1": [
+    7,
+    1
+   ],
+   "1/High Card/behind/middle/1": [
+    31,
+    6
+   ],
+   "1/High Card/behind/early": [
+    23,
+    3
+   ],
+   "1/High Card/behind/early/1": [
+    7,
+    1
+   ],
+   "2/Full House/behind": [
+    3,
+    1
+   ],
+   "2/Full House/behind/middle": [
+    2,
+    1
+   ],
+   "2/Full House/behind/middle/0": [
+    2,
+    1
+   ],
+   "1/Three of a Kind": [
+    19,
+    2
+   ],
+   "1/Three of a Kind/level": [
+    7,
+    0
+   ],
+   "1/Three of a Kind/level/early": [
+    5,
+    0
+   ],
+   "1/Three of a Kind/level/early/0": [
+    5,
+    0
+   ],
+   "1/Two Pair/behind/early/1": [
+    3,
+    1
+   ],
+   "1/Two Pair/ahead/early/1": [
+    4,
+    1
+   ],
+   "2/Two Pair/level/middle/1": [
+    2,
+    0
+   ],
+   "2/High Card/behind/late/0": [
+    12,
+    5
+   ],
+   "1/Straight/behind/late": [
+    7,
+    0
+   ],
+   "1/Straight/behind/late/0": [
+    7,
+    0
+   ],
+   "1/High Card/behind/early/0": [
+    16,
+    2
+   ],
+   "2/High Card/behind/middle/0": [
+    14,
+    2
+   ],
+   "1/Three of a Kind/ahead": [
+    10,
+    2
+   ],
+   "1/Three of a Kind/ahead/early": [
+    6,
+    1
+   ],
+   "1/Three of a Kind/ahead/early/0": [
+    6,
+    1
+   ],
+   "2/High Card/behind/early": [
+    7,
+    3
+   ],
+   "2/High Card/behind/early/0": [
+    5,
+    2
+   ],
+   "2/High Card/ahead/early": [
+    16,
+    6
+   ],
+   "2/High Card/ahead/early/0": [
+    12,
+    6
+   ],
+   "2/Straight/behind/late/1": [
+    1,
+    0
+   ],
+   "2/Flush/ahead/late/1": [
+    3,
+    0
+   ],
+   "2/Three of a Kind/behind": [
+    1,
+    1
+   ],
+   "2/Three of a Kind/behind/late": [
+    1,
+    1
+   ],
+   "2/Three of a Kind/behind/late/0": [
+    1,
+    1
+   ],
+   "1/Flush/behind/late": [
+    7,
+    2
+   ],
+   "1/Flush/behind/late/0": [
+    7,
+    2
+   ],
+   "2/High Card/ahead/early/1": [
+    4,
+    0
+   ],
+   "1/High Card/level/late/1": [
+    2,
+    1
+   ],
+   "2/High Card/behind/early/1": [
+    2,
+    1
+   ],
+   "1/Three of a Kind/level/middle": [
+    1,
+    0
+   ],
+   "1/Three of a Kind/level/middle/0": [
+    1,
+    0
+   ],
+   "1/Three of a Kind/level/late": [
+    1,
+    0
+   ],
+   "1/Three of a Kind/level/late/0": [
+    1,
+    0
+   ],
+   "2/Full House/ahead/middle": [
+    8,
+    1
+   ],
+   "2/Full House/ahead/middle/0": [
+    8,
+    1
+   ],
+   "2/Full House/ahead/late": [
+    5,
+    1
+   ],
+   "2/Full House/ahead/late/0": [
+    5,
+    1
+   ],
+   "1/Two Pair/behind/late/1": [
+    6,
+    0
+   ],
+   "2/Flush/behind/early": [
+    4,
+    1
+   ],
+   "2/Flush/behind/early/0": [
+    4,
+    1
+   ],
+   "2/Full House/behind/early": [
+    1,
+    0
+   ],
+   "2/Full House/behind/early/0": [
+    1,
+    0
+   ],
+   "1/Full House/ahead/early": [
+    6,
+    0
+   ],
+   "1/Full House/ahead/early/0": [
+    6,
+    0
+   ],
+   "1/Flush/ahead/early/1": [
+    1,
+    0
+   ],
+   "2/Three of a Kind/level": [
+    1,
+    0
+   ],
+   "2/Three of a Kind/level/early": [
+    1,
+    0
+   ],
+   "2/Three of a Kind/level/early/0": [
+    1,
+    0
+   ],
+   "1/Full House/behind/middle": [
+    2,
+    1
+   ],
+   "1/Full House/behind/middle/0": [
+    2,
+    1
+   ],
+   "1/Three of a Kind/ahead/middle": [
+    4,
+    1
+   ],
+   "1/Three of a Kind/ahead/middle/0": [
+    4,
+    1
+   ],
+   "1/Three of a Kind/behind": [
+    2,
+    0
+   ],
+   "1/Three of a Kind/behind/middle": [
+    1,
+    0
+   ],
+   "1/Three of a Kind/behind/middle/0": [
+    1,
+    0
+   ],
+   "2/Flush/behind/late": [
+    3,
+    2
+   ],
+   "2/Flush/behind/late/0": [
+    3,
+    2
+   ],
+   "2/Flush/level/middle/1": [
+    1,
+    1
+   ],
+   "2/Flush/ahead/middle/1": [
+    4,
+    0
+   ],
+   "1/Flush/level/late": [
+    1,
+    0
+   ],
+   "1/Flush/level/late/0": [
+    1,
+    0
+   ],
+   "1/Three of a Kind/behind/early": [
+    1,
+    0
+   ],
+   "1/Three of a Kind/behind/early/0": [
+    1,
+    0
+   ]
+  },
+  "financing": {
+   "2": [
+    34740,
+    46771.07312
+   ],
+   "2/1": [
+    6311,
+    8714.25361
+   ],
+   "2/1/1": [
+    2506,
+    3757.65705
+   ],
+   "2/1/1/1": [
+    2264,
+    3502.3107
+   ],
+   "4": [
+    29824,
+    75788.52836
+   ],
+   "4/1": [
+    6311,
+    16377.4212
+   ],
+   "4/1/1": [
+    2506,
+    7364.69657
+   ],
+   "4/1/1/1": [
+    2264,
+    6869.37082
+   ],
+   "6": [
+    27547,
+    105877.77522
+   ],
+   "6/1": [
+    4932,
+    17905.33095
+   ],
+   "6/1/1": [
+    1896,
+    7753.50635
+   ],
+   "6/1/1/1": [
+    1696,
+    7172.28972
+   ],
+   "2/1/2": [
+    2644,
+    3780.02643
+   ],
+   "2/1/2/1": [
+    2379,
+    3580.02615
+   ],
+   "4/1/2": [
+    2644,
+    6960.82391
+   ],
+   "4/1/2/1": [
+    2379,
+    6595.73837
+   ],
+   "6/1/2": [
+    2132,
+    7935.34045
+   ],
+   "6/1/2/1": [
+    1918,
+    7505.43793
+   ],
+   "8": [
+    24973,
+    125946.80061
+   ],
+   "8/1": [
+    2358,
+    11003.72672
+   ],
+   "8/1/2": [
+    1110,
+    5159.47613
+   ],
+   "8/1/2/1": [
+    998,
+    4887.42086
+   ],
+   "2/1/3": [
+    1161,
+    1176.57013
+   ],
+   "2/1/3/1": [
+    806,
+    997.96595
+   ],
+   "4/1/3": [
+    1161,
+    2051.90071
+   ],
+   "4/1/3/1": [
+    806,
+    1742.60045
+   ],
+   "6/1/3": [
+    904,
+    2216.48415
+   ],
+   "6/1/3/1": [
+    618,
+    1850.87175
+   ],
+   "8/1/3": [
+    454,
+    1414.3149
+   ],
+   "8/1/3/1": [
+    310,
+    1168.70391
+   ],
+   "2/0": [
+    5814,
+    7169.14377
+   ],
+   "2/0/3": [
+    628,
+    349.6452
+   ],
+   "2/0/3/0": [
+    243,
+    33.20724
+   ],
+   "4/0": [
+    898,
+    1982.4055
+   ],
+   "4/0/3": [
+    154,
+    166.86237
+   ],
+   "4/0/3/0": [
+    45,
+    13.39651
+   ],
+   "2/0/3/1": [
+    385,
+    316.43797
+   ],
+   "2/0/1": [
+    4091,
+    5656.56558
+   ],
+   "2/0/1/1": [
+    4052,
+    5613.71711
+   ],
+   "2/2": [
+    6048,
+    9718.30607
+   ],
+   "2/2/2": [
+    3295,
+    5243.05716
+   ],
+   "2/2/2/1": [
+    3056,
+    4970.54693
+   ],
+   "4/2": [
+    6048,
+    17529.0339
+   ],
+   "4/2/2": [
+    3295,
+    9719.7619
+   ],
+   "4/2/2/1": [
+    3056,
+    9239.86937
+   ],
+   "6/2": [
+    6048,
+    26063.29834
+   ],
+   "6/2/2": [
+    3295,
+    14473.84196
+   ],
+   "6/2/2/1": [
+    3056,
+    13796.00382
+   ],
+   "8/2": [
+    6048,
+    32480.92962
+   ],
+   "8/2/2": [
+    3295,
+    18250.99903
+   ],
+   "8/2/2/1": [
+    3056,
+    17423.06814
+   ],
+   "2/3": [
+    5341,
+    8075.67645
+   ],
+   "2/3/2": [
+    2992,
+    4852.24128
+   ],
+   "2/3/2/1": [
+    2826,
+    4643.12344
+   ],
+   "4/3": [
+    5341,
+    14915.27409
+   ],
+   "4/3/2": [
+    2992,
+    8866.48963
+   ],
+   "4/3/2/1": [
+    2826,
+    8479.4384
+   ],
+   "6/3": [
+    5341,
+    22473.41644
+   ],
+   "6/3/2": [
+    2992,
+    13483.35742
+   ],
+   "6/3/2/1": [
+    2826,
+    12928.85952
+   ],
+   "8/3": [
+    5341,
+    29020.23753
+   ],
+   "8/3/2": [
+    2992,
+    17393.54014
+   ],
+   "8/3/2/1": [
+    2826,
+    16681.38736
+   ],
+   "2/2/2/0": [
+    239,
+    272.51023
+   ],
+   "4/2/2/0": [
+    239,
+    479.89253
+   ],
+   "6/2/2/0": [
+    239,
+    677.83814
+   ],
+   "8/2/2/0": [
+    239,
+    827.93089
+   ],
+   "2/3/3": [
+    2322,
+    3178.35414
+   ],
+   "2/3/3/1": [
+    2030,
+    2859.96732
+   ],
+   "4/3/3": [
+    2322,
+    5959.37705
+   ],
+   "4/3/3/1": [
+    2030,
+    5394.60961
+   ],
+   "6/3/3": [
+    2322,
+    8858.40069
+   ],
+   "6/3/3/1": [
+    2030,
+    8032.86555
+   ],
+   "8/3/3": [
+    2322,
+    11457.14834
+   ],
+   "8/3/3/1": [
+    2030,
+    10422.13836
+   ],
+   "2/1/3/0": [
+    355,
+    178.60417
+   ],
+   "4/1/3/0": [
+    355,
+    309.30026
+   ],
+   "6/1/3/0": [
+    286,
+    365.61241
+   ],
+   "8/1/3/0": [
+    144,
+    245.61099
+   ],
+   "2/5": [
+    3840,
+    4523.9055
+   ],
+   "2/5/2": [
+    1200,
+    1525.43549
+   ],
+   "2/5/2/0": [
+    39,
+    47.88448
+   ],
+   "4/5": [
+    3840,
+    8702.82743
+   ],
+   "4/5/2": [
+    1200,
+    2929.33338
+   ],
+   "4/5/2/0": [
+    39,
+    97.82058
+   ],
+   "6/5": [
+    3840,
+    13997.94453
+   ],
+   "6/5/2": [
+    1200,
+    4724.72242
+   ],
+   "6/5/2/0": [
+    39,
+    152.21633
+   ],
+   "8/5": [
+    3840,
+    19146.78008
+   ],
+   "8/5/2": [
+    1200,
+    6432.42566
+   ],
+   "8/5/2/0": [
+    39,
+    202.83818
+   ],
+   "2/4": [
+    5049,
+    7387.42952
+   ],
+   "2/4/3": [
+    2863,
+    3946.76499
+   ],
+   "2/4/3/1": [
+    2703,
+    3776.35231
+   ],
+   "4/4": [
+    5049,
+    13667.91392
+   ],
+   "4/4/3": [
+    2863,
+    7380.09726
+   ],
+   "4/4/3/1": [
+    2703,
+    7059.52251
+   ],
+   "6/4": [
+    5049,
+    20984.36627
+   ],
+   "6/4/3": [
+    2863,
+    11328.1749
+   ],
+   "6/4/3/1": [
+    2703,
+    10833.38045
+   ],
+   "8/4": [
+    5049,
+    27760.80622
+   ],
+   "8/4/3": [
+    2863,
+    14973.52759
+   ],
+   "8/4/3/1": [
+    2703,
+    14339.85551
+   ],
+   "2/5/3": [
+    2636,
+    2994.45711
+   ],
+   "2/5/3/1": [
+    2465,
+    2836.83039
+   ],
+   "4/5/3": [
+    2636,
+    5766.30374
+   ],
+   "4/5/3/1": [
+    2465,
+    5456.40288
+   ],
+   "6/5/3": [
+    2636,
+    9258.84886
+   ],
+   "6/5/3/1": [
+    2465,
+    8779.04493
+   ],
+   "8/5/3": [
+    2636,
+    12694.45442
+   ],
+   "8/5/3/1": [
+    2465,
+    12044.92986
+   ],
+   "2/2/1": [
+    1179,
+    2419.46131
+   ],
+   "2/2/1/1": [
+    1114,
+    2327.1211
+   ],
+   "4/2/1": [
+    1179,
+    4082.85371
+   ],
+   "4/2/1/1": [
+    1114,
+    3918.3073
+   ],
+   "6/2/1": [
+    1179,
+    6232.92686
+   ],
+   "6/2/1/1": [
+    1114,
+    5997.16681
+   ],
+   "8/2/1": [
+    1179,
+    7575.56866
+   ],
+   "8/2/1/1": [
+    1114,
+    7269.15849
+   ],
+   "2/2/3": [
+    1574,
+    2055.7876
+   ],
+   "2/2/3/1": [
+    1226,
+    1761.85208
+   ],
+   "4/2/3": [
+    1574,
+    3726.41828
+   ],
+   "4/2/3/1": [
+    1226,
+    3202.23471
+   ],
+   "6/2/3": [
+    1574,
+    5356.52952
+   ],
+   "6/2/3/1": [
+    1226,
+    4622.54938
+   ],
+   "8/2/3": [
+    1574,
+    6654.36193
+   ],
+   "8/2/3/1": [
+    1226,
+    5756.77725
+   ],
+   "2/5/2/1": [
+    1161,
+    1477.55101
+   ],
+   "4/5/2/1": [
+    1161,
+    2831.5128
+   ],
+   "6/5/2/1": [
+    1161,
+    4572.50609
+   ],
+   "8/5/2/1": [
+    1161,
+    6229.58748
+   ],
+   "2/6": [
+    1255,
+    824.75384
+   ],
+   "2/6/2": [
+    249,
+    190.65607
+   ],
+   "2/6/2/1": [
+    238,
+    183.76454
+   ],
+   "4/6": [
+    1255,
+    1815.15694
+   ],
+   "4/6/2": [
+    249,
+    393.82036
+   ],
+   "4/6/2/1": [
+    238,
+    380.87905
+   ],
+   "6/6": [
+    1255,
+    3105.78042
+   ],
+   "6/6/2": [
+    249,
+    668.6418
+   ],
+   "6/6/2/1": [
+    238,
+    648.89087
+   ],
+   "8/6": [
+    1255,
+    4564.71452
+   ],
+   "8/6/2": [
+    249,
+    986.25367
+   ],
+   "8/6/2/1": [
+    238,
+    951.90523
+   ],
+   "2/4/3/0": [
+    160,
+    170.41268
+   ],
+   "4/4/3/0": [
+    160,
+    320.57475
+   ],
+   "6/4/3/0": [
+    160,
+    494.79445
+   ],
+   "8/4/3/0": [
+    160,
+    633.67209
+   ],
+   "8/1/1": [
+    794,
+    4429.93569
+   ],
+   "8/1/1/1": [
+    684,
+    4030.96387
+   ],
+   "2/1/2/0": [
+    265,
+    200.00028
+   ],
+   "4/1/2/0": [
+    265,
+    365.08554
+   ],
+   "6/1/2/0": [
+    214,
+    429.90252
+   ],
+   "8/1/2/0": [
+    112,
+    272.05527
+   ],
+   "4/0/1": [
+    421,
+    1127.22517
+   ],
+   "4/0/1/1": [
+    407,
+    1102.01597
+   ],
+   "2/3/2/0": [
+    166,
+    209.11783
+   ],
+   "4/3/2/0": [
+    166,
+    387.05123
+   ],
+   "6/3/2/0": [
+    166,
+    554.4979
+   ],
+   "8/3/2/0": [
+    166,
+    712.15278
+   ],
+   "2/5/3/0": [
+    171,
+    157.62672
+   ],
+   "4/5/3/0": [
+    171,
+    309.90086
+   ],
+   "6/5/3/0": [
+    171,
+    479.80393
+   ],
+   "8/5/3/0": [
+    171,
+    649.52456
+   ],
+   "2/4/2": [
+    2140,
+    3363.09497
+   ],
+   "2/4/2/1": [
+    2053,
+    3248.04394
+   ],
+   "4/4/2": [
+    2140,
+    6166.41559
+   ],
+   "4/4/2/1": [
+    2053,
+    5944.54213
+   ],
+   "6/4/2": [
+    2140,
+    9456.01909
+   ],
+   "6/4/2/1": [
+    2053,
+    9140.68938
+   ],
+   "8/4/2": [
+    2140,
+    12521.42832
+   ],
+   "8/4/2/1": [
+    2053,
+    12097.41608
+   ],
+   "2/2/1/0": [
+    65,
+    92.34021
+   ],
+   "4/2/1/0": [
+    65,
+    164.54641
+   ],
+   "6/2/1/0": [
+    65,
+    235.76005
+   ],
+   "8/2/1/0": [
+    65,
+    306.41017
+   ],
+   "2/0/2": [
+    1095,
+    1162.93299
+   ],
+   "2/0/2/0": [
+    90,
+    29.30332
+   ],
+   "4/0/2": [
+    323,
+    688.31796
+   ],
+   "4/0/2/0": [
+    21,
+    16.89308
+   ],
+   "4/0/3/1": [
+    109,
+    153.46585
+   ],
+   "2/6/3": [
+    1004,
+    633.34419
+   ],
+   "2/6/3/1": [
+    951,
+    585.61614
+   ],
+   "4/6/3": [
+    1004,
+    1417.26324
+   ],
+   "4/6/3/1": [
+    951,
+    1342.27545
+   ],
+   "6/6/3": [
+    1004,
+    2432.3117
+   ],
+   "6/6/3/1": [
+    951,
+    2313.33035
+   ],
+   "8/6/3": [
+    1004,
+    3569.5606
+   ],
+   "8/6/3/1": [
+    951,
+    3398.06286
+   ],
+   "2/0/2/1": [
+    1005,
+    1133.62967
+   ],
+   "2/1/1/0": [
+    242,
+    255.34635
+   ],
+   "4/1/1/0": [
+    242,
+    495.32575
+   ],
+   "6/1/1/0": [
+    200,
+    581.21663
+   ],
+   "4/0/2/1": [
+    302,
+    671.42488
+   ],
+   "2/2/3/0": [
+    348,
+    293.93552
+   ],
+   "4/2/3/0": [
+    348,
+    524.18358
+   ],
+   "6/2/3/0": [
+    348,
+    733.98014
+   ],
+   "8/2/3/0": [
+    348,
+    897.58469
+   ],
+   "2/7": [
+    457,
+    225.24961
+   ],
+   "2/7/3": [
+    367,
+    179.84985
+   ],
+   "2/7/3/1": [
+    357,
+    173.50238
+   ],
+   "4/7": [
+    457,
+    504.34181
+   ],
+   "4/7/3": [
+    367,
+    394.49209
+   ],
+   "4/7/3/1": [
+    357,
+    380.89385
+   ],
+   "6/7": [
+    457,
+    839.21642
+   ],
+   "6/7/3": [
+    367,
+    658.32265
+   ],
+   "6/7/3/1": [
+    357,
+    632.54406
+   ],
+   "8/7": [
+    457,
+    1209.93145
+   ],
+   "8/7/3": [
+    367,
+    950.60856
+   ],
+   "8/7/3/1": [
+    357,
+    917.57921
+   ],
+   "8/1/1/0": [
+    110,
+    398.97182
+   ],
+   "2/6/3/0": [
+    53,
+    47.72805
+   ],
+   "4/6/3/0": [
+    53,
+    74.98778
+   ],
+   "6/6/3/0": [
+    53,
+    118.98135
+   ],
+   "8/6/3/0": [
+    53,
+    171.49773
+   ],
+   "2/3/3/0": [
+    292,
+    318.38683
+   ],
+   "4/3/3/0": [
+    292,
+    564.76744
+   ],
+   "6/3/3/0": [
+    292,
+    825.53514
+   ],
+   "8/3/3/0": [
+    292,
+    1035.00998
+   ],
+   "2/4/2/0": [
+    87,
+    115.05103
+   ],
+   "4/4/2/0": [
+    87,
+    221.87347
+   ],
+   "6/4/2/0": [
+    87,
+    315.32971
+   ],
+   "8/4/2/0": [
+    87,
+    424.01224
+   ],
+   "2/4/1": [
+    46,
+    77.56956
+   ],
+   "2/4/1/0": [
+    3,
+    6.35484
+   ],
+   "4/4/1": [
+    46,
+    121.40107
+   ],
+   "4/4/1/0": [
+    3,
+    10.97158
+   ],
+   "6/4/1": [
+    46,
+    200.17228
+   ],
+   "6/4/1/0": [
+    3,
+    18.01217
+   ],
+   "8/4/1": [
+    46,
+    265.85031
+   ],
+   "8/4/1/0": [
+    3,
+    22.56109
+   ],
+   "2/8": [
+    625,
+    132.35474
+   ],
+   "2/8/3": [
+    515,
+    101.56548
+   ],
+   "2/8/3/1": [
+    510,
+    100.12616
+   ],
+   "4/8": [
+    625,
+    294.15358
+   ],
+   "4/8/3": [
+    515,
+    225.08167
+   ],
+   "4/8/3/1": [
+    510,
+    223.64235
+   ],
+   "6/8": [
+    625,
+    508.42184
+   ],
+   "6/8/3": [
+    515,
+    384.77672
+   ],
+   "6/8/3/1": [
+    510,
+    381.06998
+   ],
+   "8/8": [
+    625,
+    759.67446
+   ],
+   "8/8/3": [
+    515,
+    580.33141
+   ],
+   "8/8/3/1": [
+    510,
+    575.93891
+   ],
+   "2/8/2": [
+    109,
+    30.03569
+   ],
+   "2/8/2/1": [
+    107,
+    30.03569
+   ],
+   "4/8/2": [
+    109,
+    65.89449
+   ],
+   "4/8/2/1": [
+    107,
+    64.31282
+   ],
+   "6/8/2": [
+    109,
+    119.02838
+   ],
+   "6/8/2/1": [
+    107,
+    117.44671
+   ],
+   "8/8/2": [
+    109,
+    171.54889
+   ],
+   "8/8/2/1": [
+    107,
+    168.38555
+   ],
+   "2/0/1/0": [
+    39,
+    42.84847
+   ],
+   "4/0/1/0": [
+    14,
+    25.20919
+   ],
+   "2/3/1": [
+    27,
+    45.08103
+   ],
+   "2/3/1/1": [
+    24,
+    39.55429
+   ],
+   "4/3/1": [
+    27,
+    89.40741
+   ],
+   "4/3/1/1": [
+    24,
+    77.75008
+   ],
+   "6/3/1": [
+    27,
+    131.65833
+   ],
+   "6/3/1/1": [
+    24,
+    113.80258
+   ],
+   "8/3/1": [
+    27,
+    169.54904
+   ],
+   "8/3/1/1": [
+    24,
+    146.92013
+   ],
+   "2/6/2/0": [
+    11,
+    6.89153
+   ],
+   "4/6/2/0": [
+    11,
+    12.9413
+   ],
+   "6/6/2/0": [
+    11,
+    19.75094
+   ],
+   "8/6/2/0": [
+    11,
+    34.34844
+   ],
+   "2/5/1": [
+    4,
+    4.01289
+   ],
+   "2/5/1/1": [
+    4,
+    4.01289
+   ],
+   "4/5/1": [
+    4,
+    7.19031
+   ],
+   "4/5/1/1": [
+    4,
+    7.19031
+   ],
+   "6/5/1": [
+    4,
+    14.37325
+   ],
+   "6/5/1/1": [
+    4,
+    14.37325
+   ],
+   "8/5/1": [
+    4,
+    19.89999
+   ],
+   "8/5/1/1": [
+    4,
+    19.89999
+   ],
+   "2/7/2": [
+    90,
+    45.39976
+   ],
+   "2/7/2/1": [
+    89,
+    45.39976
+   ],
+   "4/7/2": [
+    90,
+    109.84972
+   ],
+   "4/7/2/1": [
+    89,
+    108.4104
+   ],
+   "6/7/2": [
+    90,
+    180.89376
+   ],
+   "6/7/2/1": [
+    89,
+    178.62634
+   ],
+   "8/7/2": [
+    90,
+    259.32288
+   ],
+   "8/7/2/1": [
+    89,
+    254.70614
+   ],
+   "2/4/1/1": [
+    43,
+    71.21472
+   ],
+   "4/4/1/1": [
+    43,
+    110.42948
+   ],
+   "6/4/1/1": [
+    43,
+    182.16011
+   ],
+   "8/4/1/1": [
+    43,
+    243.28922
+   ],
+   "2/8/2/0": [
+    2,
+    0.0
+   ],
+   "4/8/2/0": [
+    2,
+    1.58167
+   ],
+   "6/8/2/0": [
+    2,
+    1.58167
+   ],
+   "8/8/2/0": [
+    2,
+    3.16334
+   ],
+   "2/7/3/0": [
+    10,
+    6.34747
+   ],
+   "4/7/3/0": [
+    10,
+    13.59823
+   ],
+   "6/7/3/0": [
+    10,
+    25.77859
+   ],
+   "8/7/3/0": [
+    10,
+    33.02936
+   ],
+   "2/3/1/0": [
+    3,
+    5.52674
+   ],
+   "4/3/1/0": [
+    3,
+    11.65733
+   ],
+   "6/3/1/0": [
+    3,
+    17.85574
+   ],
+   "8/3/1/0": [
+    3,
+    22.62891
+   ],
+   "2/8/3/0": [
+    5,
+    1.43932
+   ],
+   "4/8/3/0": [
+    5,
+    1.43932
+   ],
+   "6/8/3/0": [
+    5,
+    3.70674
+   ],
+   "8/8/3/0": [
+    5,
+    4.39249
+   ],
+   "2/7/2/0": [
+    1,
+    0.0
+   ],
+   "4/7/2/0": [
+    1,
+    1.43932
+   ],
+   "6/7/2/0": [
+    1,
+    2.26742
+   ],
+   "8/7/2/0": [
+    1,
+    4.61674
+   ],
+   "2/6/1": [
+    2,
+    0.75357
+   ],
+   "2/6/1/1": [
+    2,
+    0.75357
+   ],
+   "4/6/1": [
+    2,
+    4.07334
+   ],
+   "4/6/1/1": [
+    2,
+    4.07334
+   ],
+   "6/6/1": [
+    2,
+    4.82691
+   ],
+   "6/6/1/1": [
+    2,
+    4.82691
+   ],
+   "8/6/1": [
+    2,
+    8.90026
+   ],
+   "8/6/1/1": [
+    2,
+    8.90026
+   ],
+   "2/8/1": [
+    1,
+    0.75357
+   ],
+   "2/8/1/1": [
+    1,
+    0.75357
+   ],
+   "4/8/1": [
+    1,
+    3.17742
+   ],
+   "4/8/1/1": [
+    1,
+    3.17742
+   ],
+   "6/8/1": [
+    1,
+    4.61674
+   ],
+   "6/8/1/1": [
+    1,
+    4.61674
+   ],
+   "8/8/1": [
+    1,
+    7.79416
+   ],
+   "8/8/1/1": [
+    1,
+    7.79416
+   ]
+  }
+ },
+ "_study": false,
+ "_policy_noise": 0,
+ "_midgame": true
+}

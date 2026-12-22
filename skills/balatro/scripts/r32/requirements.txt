@@ -1,0 +1,3 @@
+# Optional neural inference and offline reproduction. Python 3.11+.
+numpy>=2.0
+torch>=2.6

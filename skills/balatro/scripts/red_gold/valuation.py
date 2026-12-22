@@ -10,6 +10,7 @@ from collections import Counter
 from math import log
 
 import outlook
+import midgame
 import state_value
 from development import from_shop
 from engine import area, mod
@@ -382,6 +383,7 @@ def swap(panel, s, c, boost=False):
         # cover this blind can invest more in leveling and cash generation.
         if rating > 2 and now > 0 and a <= 4:
             value -= min(value * 0.50 if value > 0 else 0, 7.0 * now)
+        value += midgame.gain(w, s, current, immediate, goal, ahead, soon, future, later)
         identity = equity(state, row, w, turns) - eq
         value += identity * (0.66 if danger else 0.92)
         if i is not None:

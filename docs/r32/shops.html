@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>R32 · Balatro is all you need</title>
+<style>
+:root{--ink:#122e2b;--paper:#f6f3ec;--muted:#506660;--line:#d6dbd1;--lime:#d8f486;--teal:#105949;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft Yahei",Arial,sans-serif;--mono:"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);margin:0;font:16px/1.45 var(--sans);font-variant-numeric:tabular-nums}
+main,header,footer{width:min(100% - 40px,970px);margin:auto}
+header,footer,.top,.controls,.model,.out,.micro,.between,.nav,.tools{display:flex;align-items:center;gap:12px}
+header,footer,.top,.controls,.between{justify-content:space-between}
+header{padding:22px 0 19px;border-bottom:1px solid var(--line)}
+strong,b{font-weight:720}
+button,input,select{font:inherit;color:inherit;border:1px solid #bbc6ba;background:#fffdf7;border-radius:9px;padding:9px 13px;min-height:42px}
+button,select{cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #d38109;outline-offset:3px}
+button:hover,.quick button.current{border-color:var(--teal);background:#dfebdf}
+button:active{transform:translateY(1px)}
+a{color:var(--teal);text-underline-offset:3px}
+#lang{font-size:14px;padding:6px 14px;min-height:34px;background:none}
+.logo{display:inline-grid;place-items:center;width:36px;height:36px;background:var(--ink);color:var(--lime);font:700 21px Georgia,serif;border-radius:8px;transform:rotate(-7deg);margin-right:12px}
+.brand{font-size:17px;letter-spacing:-.4px}
+.eyebrow,.micro{font:600 12px/1.45 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.controls{padding:20px 0;font-size:14px;flex-wrap:wrap}
+.tools{gap:8px}
+.nav{gap:6px}
+.nav button{min-width:42px}
+.nav select{font:600 14px var(--mono)}
+.board{background:var(--ink);color:white;border-radius:21px;padding:28px 34px 30px;position:relative;overflow:hidden}
+.board:before{content:"";position:absolute;border:1px dashed #53726b;border-radius:16px;inset:8px;pointer-events:none}
+.top{color:#d2e1d8;flex-wrap:wrap}
+.top .eyebrow{color:var(--lime)}
+.cash{font-size:24px;font-weight:720;white-space:nowrap}
+.cash small{font:500 13px var(--sans);margin-right:10px;color:#c7d8d1}
+h1{font-size:clamp(28px,4vw,46px);line-height:1.13;letter-spacing:-1.45px;margin:18px 0 10px}
+:lang(zh-CN) h1{letter-spacing:-.03em}
+p{margin:0}
+#facts{font-size:15px;margin:13px 0 5px;color:#ecf5da} .board p{color:#d0e1da;font-size:15px}
+.options{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(205px,100%),1fr));gap:14px;margin:24px 0 0}
+.option{border:2px solid transparent;background:#faf8f0;color:var(--ink);border-radius:13px;text-align:left;padding:16px 19px;min-height:102px;transition:background .13s}
+.option:hover{background:#eef7d7;border-color:var(--lime)}
+.option.active{background:var(--lime);border-color:#f5ffd2}
+.option b{font-size:21px;line-height:1.2}
+.option .between{gap:4px}
+.option .arrow{font-size:23px}
+.option small{display:block;margin-top:8px;color:#405449;font-size:14px}
+.branch{padding:20px 0 0}
+.branch h2{font-size:21px;letter-spacing:-.4px;margin:0 0 12px}
+.record{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.route{padding:16px 20px;background:#fffdf8;border:1px solid var(--line);border-radius:12px}
+.route.picked{border-color:#24775e;box-shadow:inset 0 0 0 1px #24775e}
+.route b{font-size:18px}
+.route .model{gap:5px;flex-wrap:wrap;margin:7px 0 5px;min-height:23px}
+.badge{font:700 12px var(--mono);padding:4px 7px;border-radius:4px;color:#114937;background:#e1efe5}
+.mine{background:#f6e4bf;color:#694315;font:600 12px var(--sans)}
+.out{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0 9px}
+.out i{height:11px;border-radius:3px;background:#dde1db}
+.out i.hit{background:#28725f}
+.details,.note,.hint,footer{font-size:14px;color:var(--muted)}
+.details{margin-block:4px}
+.hint{margin-top:14px}
+.note{background:#eeebe2;border-radius:12px;padding:17px 21px;margin:18px 0 20px}
+.note b{color:var(--ink)}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 12px}
+.quick button{font-size:14px;min-height:37px;padding:7px 11px;background:none}
+footer{border-top:1px solid var(--line);padding:17px 0 30px;align-items:baseline;flex-wrap:wrap;font-size:13px}
+footer a{font-weight:600}
+@media(max-width:680px){header,footer,main{width:calc(100% - 28px)}header{padding:15px 0}.brand{font-size:15px}.logo{margin-right:8px;width:29px;height:31px;font-size:17px}.board{padding:20px 21px 23px;border-radius:16px}.board:before{inset:6px;border-radius:12px}.controls{gap:10px;padding:13px 0}.controls,.controls select{font-size:13px}.tools{flex-wrap:wrap}.brand{white-space:nowrap}.top{gap:5px}.cash{font-size:20px}.cash small{margin-right:6px}.options{grid-template-columns:1fr;gap:10px;margin-top:17px}.option{min-height:68px;padding:10px 14px}.option b{font-size:18px}.option small{margin-top:3px;font-size:13px}h1{margin-top:12px;letter-spacing:-.8px}.board p{font-size:14px}.eyebrow{font-size:11px}.nav{width:100%}.nav select{flex:1}.record{grid-template-columns:1fr}.route{padding:13px 16px}.out{margin-top:9px}.branch{padding-top:14px}.quick{margin:15px 0;gap:6px}.quick button{font-size:13px}.tools select{max-width:100%}.note{padding:14px 16px}footer{gap:6px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><strong class="brand"><span class="logo" aria-hidden="true">B</span>Balatro is all you need</strong><button id="lang">简体中文</button></header>
+<main>
+<div class="controls">
+<div class="tools"><label id="label" for="filter"></label><select id="filter"></select></div>
+<div class="nav"><button id="prev">←</button><select id="cases"></select><button id="next">→</button></div>
+</div>
+<section class="board">
+<div class="top"><span id="stage" class="eyebrow"></span><div class="cash"><small id="cashLabel"></small><span id="cash"></span></div></div>
+<h1 id="headline"></h1><p id="facts"></p><p id="prompt"></p>
+<div class="options" id="options"></div>
+</section>
+<section class="branch" id="branch" aria-live="polite" hidden>
+<h2 id="question"></h2>
+<div class="record" id="routes"></div>
+<p id="hint" class="hint"></p>
+</section>
+<div id="quick" class="quick"></div>
+<div class="note" id="method"></div>
+</main>
+<footer><span id="about"></span><a href="https://github.com/DarcyCharcy/Balatro-is-all-you-need/releases/tag/v0.3.0" rel="noreferrer">GitHub ↗</a></footer>
+<script id="cases-data" type="application/json">[
+{"ante":3,"round":8,"cash":20,"offer":"p_celestial_mega","left":1,"right":1,"plans":[["reroll",15,15,4,0.40786192],["buy",12,12,4,0.41093735],["next_round",20,20,4,0.39909145]],"jokers":["j_walkie_talkie","j_ride_the_bus","j_banner"],"blind":"bl_flint","goal":6400},
+{"ante":4,"round":9,"cash":24,"offer":"v_grabber","left":0,"right":1,"plans":[["buy",14,14,4,0.35217341],["reroll",19,9,4,0.37735068]],"jokers":["j_walkie_talkie","j_ride_the_bus","j_banner"],"blind":"small","goal":9000},
+{"ante":4,"round":11,"cash":19,"offer":"p_arcana_normal","left":0,"right":0,"plans":[["buy",15,15,4,0.42789361],["next_round",19,19,3,0.41802918]],"jokers":["j_walkie_talkie","j_ride_the_bus","j_greedy_joker","j_banner"],"blind":"bl_psychic","goal":18000},
+{"ante":5,"round":12,"cash":25,"offer":"p_arcana_normal","left":1,"right":0,"plans":[["reroll",20,10,3,0.36800163],["buy",21,11,4,0.35193788],["next_round",25,25,4,0.35132642]],"jokers":["j_walkie_talkie","j_ride_the_bus","j_greedy_joker","j_banner"],"blind":"small","goal":25000},
+{"ante":5,"round":13,"cash":14,"offer":null,"left":1,"right":1,"plans":[["next_round",14,14,2,0.29387135],["reroll",9,5,3,0.31732841]],"jokers":["j_walkie_talkie","j_ride_the_bus","j_greedy_joker","j_banner"],"blind":"big","goal":37500},
+{"ante":5,"round":14,"cash":14,"offer":"p_celestial_normal","left":1,"right":0,"plans":[["reroll",9,5,1,0.1584033],["buy",10,5,1,0.15748045],["next_round",14,14,1,0.15218884]],"jokers":["j_walkie_talkie","j_greedy_joker","j_gros_michel","j_abstract","j_banner"],"blind":"bl_goad","goal":50000},
+{"ante":6,"round":15,"cash":11,"offer":null,"left":0,"right":0,"plans":[["reroll",6,3,0,0.11884064],["next_round",11,11,0,0.08031715]],"jokers":["j_walkie_talkie","j_greedy_joker","j_gros_michel","j_abstract","j_banner"],"blind":"small","goal":60000},
+{"ante":4,"round":6,"cash":18,"offer":"j_splash","left":0,"right":1,"plans":[["buy",16,16,4,0.38661985],["next_round",18,18,4,0.38952859]],"jokers":["j_gros_michel","j_scary_face","j_astronomer","j_acrobat"],"blind":"small","goal":9000},
+{"ante":5,"round":10,"cash":14,"offer":"v_telescope","left":1,"right":1,"plans":[["buy",7,2,0,0.07446546],["reroll",9,7,0,0.11761308]],"jokers":["j_scary_face","j_abstract","j_swashbuckler","j_pareidolia","j_acrobat"],"blind":"big","goal":37500},
+{"ante":3,"round":7,"cash":8,"offer":"p_spectral_normal","left":0,"right":0,"plans":[["buy",4,0,3,0.30561906],["reroll",3,3,1,0.30253645]],"jokers":["j_lusty_joker","j_blue_joker","j_juggler"],"blind":"big","goal":4800},
+{"ante":3,"round":6,"cash":35,"offer":"p_arcana_mega","left":0,"right":1,"plans":[["buy",27,5,4,0.41639857],["reroll",30,12,4,0.42510252]],"jokers":["j_odd_todd","j_blue_joker"],"blind":"small","goal":3200},
+{"ante":4,"round":9,"cash":25,"offer":"j_juggler","left":1,"right":2,"plans":[["buy",21,21,4,0.42952498],["next_round",25,25,4,0.46567305],["reroll",20,20,4,0.47374303]],"jokers":["j_abstract","j_swashbuckler","j_odd_todd","j_blue_joker"],"blind":"small","goal":9000},
+{"ante":4,"round":10,"cash":23,"offer":"c_high_priestess","left":1,"right":1,"plans":[["reroll",18,12,4,0.3447957],["buy",20,10,4,0.35051754]],"jokers":["j_abstract","j_swashbuckler","j_odd_todd","j_juggler"],"blind":"big","goal":13500},
+{"ante":4,"round":11,"cash":25,"offer":null,"left":0,"right":1,"plans":[["next_round",25,25,4,0.4475177],["reroll",20,16,3,0.45944511]],"jokers":["j_abstract","j_swashbuckler","j_odd_todd","j_juggler","j_stuntman"],"blind":"bl_water","goal":18000},
+{"ante":5,"round":12,"cash":30,"offer":"j_photograph","left":0,"right":0,"plans":[["buy",27,18,4,0.351037],["reroll",27,21,2,0.2747141]],"jokers":["j_abstract","j_swashbuckler","j_odd_todd","j_juggler","j_stuntman"],"blind":"small","goal":25000},
+{"ante":5,"round":13,"cash":22,"offer":"p_arcana_normal","left":1,"right":0,"plans":[["reroll",19,15,4,0.29625079],["buy",18,18,4,0.29284607],["next_round",22,22,4,0.27868556]],"jokers":["j_abstract","j_hanging_chad","j_odd_todd","j_stuntman","j_photograph"],"blind":"big","goal":37500},
+{"ante":5,"round":14,"cash":46,"offer":"p_buffoon_normal","left":1,"right":1,"plans":[["reroll",43,6,3,0.25311805],["buy",42,6,3,0.26849546]],"jokers":["j_abstract","j_hanging_chad","j_wrathful_joker","j_stuntman","j_photograph"],"blind":"bl_wall","goal":100000},
+{"ante":6,"round":15,"cash":13,"offer":null,"left":1,"right":1,"plans":[["next_round",13,13,2,0.22133747],["reroll",10,10,2,0.24194422]],"jokers":["j_hanging_chad","j_wrathful_joker","j_stuntman","j_selzer","j_photograph"],"blind":"small","goal":60000},
+{"ante":6,"round":16,"cash":13,"offer":null,"left":1,"right":1,"plans":[["next_round",13,13,1,0.13537912],["reroll",10,10,1,0.16230921]],"jokers":["j_hanging_chad","j_wrathful_joker","j_stuntman","j_selzer","j_photograph"],"blind":"big","goal":90000},
+{"ante":5,"round":13,"cash":74,"offer":"v_wasteful","left":0,"right":1,"plans":[["buy",64,59,4,0.72717181],["reroll",69,59,4,0.76409663],["next_round",74,74,4,0.76172126]],"jokers":["j_supernova","j_burnt","j_gift","j_crafty","j_hologram"],"blind":"big","goal":37500},
+{"ante":5,"round":14,"cash":64,"offer":null,"left":0,"right":0,"plans":[["reroll",59,46,4,0.71808247],["next_round",64,64,4,0.71355539]],"jokers":["j_supernova","j_burnt","j_gift","j_crafty","j_hologram"],"blind":"bl_head","goal":50000},
+{"ante":6,"round":15,"cash":49,"offer":null,"left":1,"right":1,"plans":[["reroll",44,44,4,0.66194025],["next_round",49,49,4,0.66909557]],"jokers":["j_supernova","j_burnt","j_gift","j_crafty","j_hologram"],"blind":"small","goal":60000},
+{"ante":6,"round":16,"cash":110,"offer":null,"left":0,"right":0,"plans":[["next_round",110,110,4,0.74092563],["reroll",105,105,4,0.72849232]],"jokers":["j_supernova","j_abstract","j_burnt","j_crafty","j_hologram"],"blind":"big","goal":90000},
+{"ante":6,"round":17,"cash":121,"offer":"p_celestial_normal","left":0,"right":0,"plans":[["buy",117,99,4,0.68059314],["reroll",116,99,4,0.66532164]],"jokers":["j_supernova","j_abstract","j_burnt","j_crafty","j_hologram"],"blind":"bl_mark","goal":120000},
+{"ante":3,"round":5,"cash":29,"offer":"p_buffoon_mega","left":1,"right":1,"plans":[["buy",21,21,4,0.45114671],["reroll",24,22,4,0.48024713]],"jokers":["j_scholar"],"blind":"small","goal":3200},
+{"ante":4,"round":8,"cash":26,"offer":"p_buffoon_normal","left":1,"right":2,"plans":[["buy",22,22,4,0.45575314],["next_round",26,26,2,0.46860146],["reroll",21,21,2,0.47863575]],"jokers":["j_scholar","j_green_joker","j_shortcut","j_ice_cream"],"blind":"small","goal":9000},
+{"ante":4,"round":9,"cash":23,"offer":"p_buffoon_normal","left":1,"right":1,"plans":[["buy",19,19,4,0.42624609],["next_round",23,23,4,0.43321039],["reroll",18,18,1,0.4281962]],"jokers":["j_scholar","j_green_joker","j_shortcut","j_ice_cream"],"blind":"big","goal":13500},
+{"ante":4,"round":10,"cash":22,"offer":"p_buffoon_jumbo","left":0,"right":0,"plans":[["buy",16,19,4,0.36852557],["reroll",17,14,4,0.3639148]],"jokers":["j_scholar","j_green_joker","j_droll","j_shortcut","j_ice_cream"],"blind":"bl_fish","goal":18000},
+{"ante":5,"round":11,"cash":18,"offer":"j_swashbuckler","left":0,"right":0,"plans":[["buy",15,15,4,0.37474762],["next_round",18,18,4,0.33879517]],"jokers":["j_scholar","j_green_joker","j_droll","j_odd_todd","j_card_sharp"],"blind":"small","goal":25000},
+{"ante":5,"round":12,"cash":10,"offer":"p_buffoon_jumbo","left":1,"right":0,"plans":[["buy",4,4,4,0.38955865],["next_round",10,10,4,0.37826549]],"jokers":["j_scholar","j_green_joker","j_odd_todd","j_card_sharp","j_seeing_double"],"blind":"big","goal":37500},
+{"ante":5,"round":13,"cash":5,"offer":"p_celestial_normal","left":0,"right":0,"plans":[["buy",1,1,3,0.24744442],["next_round",5,5,3,0.24110784]],"jokers":["j_scholar","j_green_joker","j_odd_todd","j_card_sharp","j_seeing_double"],"blind":"bl_flint","goal":50000},
+{"ante":3,"round":5,"cash":24,"offer":"c_judgement","left":0,"right":1,"plans":[["buy",21,20,4,0.48776576],["next_round",24,24,4,0.4945501]],"jokers":["j_four_fingers","j_clever"],"blind":"small","goal":3200},
+{"ante":3,"round":6,"cash":30,"offer":"p_spectral_normal","left":0,"right":1,"plans":[["buy",26,12,4,0.48233926],["reroll",25,12,4,0.49137951]],"jokers":["j_raised_fist","j_clever"],"blind":"big","goal":4800},
+{"ante":3,"round":7,"cash":30,"offer":"c_justice","left":1,"right":1,"plans":[["reroll",25,17,4,0.42577038],["buy",27,14,3,0.44380719]],"jokers":["j_raised_fist","j_clever","j_constellation"],"blind":"bl_club","goal":6400},
+{"ante":4,"round":8,"cash":24,"offer":"p_standard_jumbo","left":0,"right":1,"plans":[["buy",18,18,3,0.43968669],["next_round",24,24,3,0.44085307]],"jokers":["j_raised_fist","j_mystic_summit","j_clever","j_constellation"],"blind":"small","goal":9000},
+{"ante":4,"round":10,"cash":20,"offer":"p_arcana_normal","left":0,"right":0,"plans":[["buy",16,12,1,0.29139545],["reroll",15,8,1,0.28047446]],"jokers":["j_raised_fist","j_mystic_summit","j_clever","j_constellation"],"blind":"bl_plant","goal":18000},
+{"ante":5,"round":11,"cash":16,"offer":"p_buffoon_jumbo","left":0,"right":0,"plans":[["buy",10,4,0,0.12195745],["reroll",11,1,0,0.11644288]],"jokers":["j_mystic_summit","j_clever","j_constellation"],"blind":"small","goal":25000},
+{"ante":3,"round":6,"cash":29,"offer":"p_celestial_normal","left":0,"right":1,"plans":[["buy",25,25,4,0.51211721],["reroll",26,26,4,0.52369451]],"jokers":["j_wrathful_joker","j_jolly","j_burglar"],"blind":"small","goal":3200},
+{"ante":3,"round":7,"cash":32,"offer":"p_celestial_normal","left":1,"right":1,"plans":[["buy",28,19,4,0.49847921],["reroll",29,14,4,0.5100359]],"jokers":["j_wrathful_joker","j_jolly","j_burglar"],"blind":"big","goal":4800},
+{"ante":3,"round":8,"cash":20,"offer":null,"left":0,"right":0,"plans":[["next_round",20,20,4,0.56024798],["reroll",17,9,4,0.53162012]],"jokers":["j_wrathful_joker","j_jolly","j_supernova","j_burglar"],"blind":"bl_mark","goal":6400},
+{"ante":4,"round":9,"cash":38,"offer":null,"left":1,"right":1,"plans":[["reroll",35,30,4,0.56133791],["next_round",38,38,4,0.56158052]],"jokers":["j_jolly","j_supernova","j_burglar","j_odd_todd","j_wee"],"blind":"small","goal":9000},
+{"ante":4,"round":10,"cash":26,"offer":null,"left":0,"right":1,"plans":[["next_round",26,26,4,0.52161993],["reroll",23,20,4,0.53367588]],"jokers":["j_jolly","j_supernova","j_red_card","j_burglar","j_odd_todd"],"blind":"big","goal":13500},
+{"ante":4,"round":11,"cash":27,"offer":"c_justice","left":0,"right":1,"plans":[["buy",24,24,4,0.45595329],["reroll",24,24,4,0.46304184],["next_round",27,27,3,0.44787874]],"jokers":["j_jolly","j_supernova","j_red_card","j_burglar","j_odd_todd"],"blind":"bl_plant","goal":18000},
+{"ante":5,"round":12,"cash":28,"offer":null,"left":1,"right":1,"plans":[["reroll",25,25,4,0.46018958],["next_round",28,28,4,0.46242457]],"jokers":["j_jolly","j_supernova","j_red_card","j_burglar","j_odd_todd"],"blind":"small","goal":25000},
+{"ante":5,"round":13,"cash":21,"offer":null,"left":0,"right":1,"plans":[["next_round",21,21,4,0.4802667],["reroll",18,18,4,0.48410701]],"jokers":["j_jolly","j_red_card","j_burglar","j_odd_todd","j_card_sharp"],"blind":"big","goal":37500},
+{"ante":5,"round":14,"cash":23,"offer":"p_standard_normal","left":1,"right":1,"plans":[["buy",19,16,4,0.44027658],["reroll",20,16,4,0.44345029]],"jokers":["j_jolly","j_red_card","j_burglar","j_odd_todd","j_card_sharp"],"blind":"bl_wheel","goal":50000},
+{"ante":3,"round":7,"cash":46,"offer":"c_moon","left":0,"right":0,"plans":[["buy",43,34,4,0.56462865],["reroll",41,37,4,0.55780668],["next_round",46,46,4,0.55563767]],"jokers":["j_swashbuckler","j_rocket","j_ice_cream","j_certificate","j_banner"],"blind":"bl_wall","goal":12800},
+{"ante":4,"round":8,"cash":64,"offer":null,"left":1,"right":0,"plans":[["reroll",59,54,4,0.66711292],["next_round",64,64,4,0.66002735]],"jokers":["j_swashbuckler","j_jolly","j_rocket","j_certificate","j_banner"],"blind":"small","goal":9000},
+{"ante":4,"round":9,"cash":63,"offer":"p_buffoon_normal","left":1,"right":1,"plans":[["reroll",58,46,4,0.43223404],["buy",59,41,1,0.44572744]],"jokers":["j_swashbuckler","j_jolly","j_certificate","j_banner","j_burnt"],"blind":"bl_eye","goal":18000},
+{"ante":5,"round":10,"cash":57,"offer":null,"left":1,"right":0,"plans":[["reroll",52,31,4,0.5772014],["next_round",57,57,4,0.57240773]],"jokers":["j_swashbuckler","j_misprint","j_gros_michel","j_burnt","j_acrobat"],"blind":"small","goal":25000},
+{"ante":5,"round":11,"cash":27,"offer":null,"left":0,"right":1,"plans":[["next_round",27,27,4,0.58508923],["reroll",22,22,4,0.59007207]],"jokers":["j_swashbuckler","j_misprint","j_burnt","j_acrobat","j_cloud_9"],"blind":"big","goal":37500},
+{"ante":5,"round":12,"cash":34,"offer":null,"left":1,"right":1,"plans":[["reroll",29,26,3,0.51721436],["next_round",34,34,3,0.52012991]],"jokers":["j_swashbuckler","j_misprint","j_burnt","j_acrobat","j_cloud_9"],"blind":"bl_arm","goal":50000},
+{"ante":6,"round":13,"cash":44,"offer":"c_high_priestess","left":0,"right":0,"plans":[["buy",41,23,2,0.44712589],["reroll",39,23,2,0.43875792]],"jokers":["j_swashbuckler","j_misprint","j_burnt","j_acrobat","j_cloud_9"],"blind":"small","goal":60000},
+{"ante":6,"round":14,"cash":30,"offer":null,"left":1,"right":1,"plans":[["reroll",25,25,1,0.49640981],["next_round",30,30,1,0.500826]],"jokers":["j_swashbuckler","j_misprint","j_burnt","j_duo","j_cloud_9"],"blind":"big","goal":90000},
+{"ante":6,"round":15,"cash":51,"offer":"j_fortune_teller","left":1,"right":1,"plans":[["reroll",43,13,0,0.34167907],["buy",48,21,0,0.53355991]],"jokers":["j_swashbuckler","j_misprint","j_burnt","j_duo","j_cloud_9"],"blind":"bl_water","goal":120000},
+{"ante":3,"round":5,"cash":9,"offer":"p_arcana_normal","left":0,"right":0,"plans":[["next_round",9,9,4,0.54148119],["buy",5,5,4,0.54046016]],"jokers":["j_riff_raff","j_crazy","j_blueprint","j_swashbuckler","j_faceless"],"blind":"small","goal":3200},
+{"ante":4,"round":8,"cash":31,"offer":null,"left":0,"right":0,"plans":[["next_round",31,31,4,0.51788073],["reroll",26,26,4,0.50663326]],"jokers":["j_riff_raff","j_blueprint","j_swashbuckler","j_golden","j_hack"],"blind":"small","goal":9000},
+{"ante":4,"round":9,"cash":25,"offer":null,"left":0,"right":1,"plans":[["next_round",25,25,4,0.43337538],["reroll",20,20,2,0.44985498]],"jokers":["j_riff_raff","j_blueprint","j_swashbuckler","j_golden","j_hack"],"blind":"big","goal":13500},
+{"ante":4,"round":10,"cash":30,"offer":"p_standard_normal","left":2,"right":2,"plans":[["buy",26,21,3,0.42917648],["reroll",25,21,3,0.4243704],["next_round",30,30,4,0.43116984]],"jokers":["j_riff_raff","j_swashbuckler","j_blueprint","j_abstract","j_hack"],"blind":"bl_goad","goal":18000},
+{"ante":5,"round":11,"cash":50,"offer":"p_buffoon_normal","left":1,"right":0,"plans":[["reroll",45,11,2,0.39686122],["buy",46,11,2,0.3947825]],"jokers":["j_riff_raff","j_swashbuckler","j_blueprint","j_abstract","j_hack"],"blind":"small","goal":25000},
+{"ante":5,"round":12,"cash":8,"offer":"p_arcana_jumbo","left":0,"right":1,"plans":[["buy",2,7,1,0.11185667],["reroll",3,3,0,0.11781078],["next_round",8,8,0,0.0849146]],"jokers":["j_riff_raff","j_swashbuckler","j_blueprint","j_gros_michel","j_hack"],"blind":"big","goal":37500},
+{"ante":5,"round":13,"cash":6,"offer":"p_arcana_normal","left":0,"right":1,"plans":[["buy",2,2,0,0.0899939],["reroll",1,1,0,0.10620474]],"jokers":["j_riff_raff","j_swashbuckler","j_blueprint","j_gros_michel","j_banner"],"blind":"bl_wall","goal":100000},
+{"ante":3,"round":5,"cash":30,"offer":"p_arcana_normal","left":0,"right":1,"plans":[["buy",26,20,0,0.44213127],["reroll",25,17,4,0.44685041]],"jokers":["j_business","j_vampire","j_seeing_double","j_acrobat"],"blind":"small","goal":3200},
+{"ante":4,"round":9,"cash":51,"offer":"p_arcana_normal","left":1,"right":1,"plans":[["reroll",46,23,2,0.35375231],["buy",47,21,2,0.37332644]],"jokers":["j_raised_fist","j_mystic_summit","j_ice_cream","j_seeing_double"],"blind":"bl_fish","goal":18000},
+{"ante":5,"round":10,"cash":19,"offer":null,"left":0,"right":0,"plans":[["reroll",13,13,1,0.16927583],["next_round",19,19,1,0.12221506]],"jokers":["j_raised_fist","j_mystic_summit","j_supernova","j_ice_cream","j_seeing_double"],"blind":"small","goal":25000},
+{"ante":5,"round":11,"cash":15,"offer":"p_arcana_mega","left":0,"right":0,"plans":[["buy",7,3,0,0.13032657],["reroll",10,2,0,0.11328723]],"jokers":["j_raised_fist","j_mystic_summit","j_supernova","j_ice_cream","j_seeing_double"],"blind":"big","goal":37500},
+{"ante":3,"round":6,"cash":30,"offer":"p_celestial_normal","left":0,"right":1,"plans":[["buy",26,21,1,0.47202777],["reroll",25,21,1,0.47326376]],"jokers":["j_scholar","j_credit_card","j_8_ball"],"blind":"small","goal":3200},
+{"ante":3,"round":7,"cash":21,"offer":"j_gift","left":1,"right":0,"plans":[["reroll",16,10,0,0.38002016],["buy",15,7,0,0.37299737]],"jokers":["j_scholar","j_credit_card","j_8_ball"],"blind":"big","goal":4800},
+{"ante":4,"round":9,"cash":26,"offer":"p_buffoon_normal","left":0,"right":1,"plans":[["buy",22,24,4,0.36114903],["reroll",21,19,3,0.38878588]],"jokers":["j_mad","j_trousers","j_droll","j_swashbuckler","j_wee"],"blind":"big","goal":13500},
+{"ante":4,"round":10,"cash":26,"offer":"p_arcana_jumbo","left":0,"right":1,"plans":[["buy",20,20,3,0.40183708],["reroll",21,21,2,0.42199189],["next_round",26,26,2,0.39188649]],"jokers":["j_trousers","j_droll","j_swashbuckler","j_raised_fist","j_wee"],"blind":"bl_wheel","goal":18000},
+{"ante":5,"round":11,"cash":33,"offer":"p_arcana_normal","left":0,"right":1,"plans":[["buy",29,22,2,0.3002987],["reroll",28,22,2,0.30378926]],"jokers":["j_trousers","j_droll","j_swashbuckler","j_raised_fist","j_wee"],"blind":"small","goal":25000},
+{"ante":5,"round":12,"cash":16,"offer":"p_buffoon_normal","left":0,"right":1,"plans":[["buy",12,7,1,0.15322822],["reroll",11,7,1,0.16299833]],"jokers":["j_trousers","j_droll","j_swashbuckler","j_raised_fist","j_wee"],"blind":"big","goal":37500},
+{"ante":5,"round":13,"cash":13,"offer":null,"left":0,"right":0,"plans":[["reroll",7,7,0,0.11473369],["next_round",13,13,0,0.10282347]],"jokers":["j_trousers","j_droll","j_swashbuckler","j_raised_fist","j_wee"],"blind":"bl_hook","goal":50000},
+{"ante":3,"round":5,"cash":26,"offer":"p_arcana_normal","left":1,"right":1,"plans":[["buy",22,26,4,0.5394804],["next_round",26,26,4,0.55219668]],"jokers":["j_swashbuckler","j_raised_fist","j_bloodstone"],"blind":"small","goal":3200},
+{"ante":3,"round":6,"cash":29,"offer":null,"left":0,"right":1,"plans":[["next_round",29,29,4,0.63663108],["reroll",24,24,4,0.64139172]],"jokers":["j_swashbuckler","j_raised_fist","j_bloodstone","j_astronomer","j_stuntman"],"blind":"big","goal":4800},
+{"ante":3,"round":7,"cash":34,"offer":"c_wheel_of_fortune","left":0,"right":1,"plans":[["buy",31,31,4,0.64711604],["next_round",34,34,4,0.64998444]],"jokers":["j_swashbuckler","j_raised_fist","j_bloodstone","j_astronomer","j_stuntman"],"blind":"bl_wheel","goal":6400},
+{"ante":4,"round":8,"cash":33,"offer":null,"left":0,"right":0,"plans":[["next_round",33,33,4,0.76134044],["reroll",28,28,4,0.73893395]],"jokers":["j_swashbuckler","j_raised_fist","j_astronomer","j_stuntman","j_seeing_double"],"blind":"small","goal":9000},
+{"ante":4,"round":9,"cash":37,"offer":null,"left":0,"right":0,"plans":[["next_round",37,37,4,0.80256657],["reroll",32,31,4,0.79143889]],"jokers":["j_swashbuckler","j_astronomer","j_stuntman","j_seeing_double"],"blind":"big","goal":13500},
+{"ante":4,"round":10,"cash":44,"offer":null,"left":0,"right":0,"plans":[["next_round",44,44,4,0.79082779],["reroll",39,36,4,0.77902555]],"jokers":["j_swashbuckler","j_half","j_astronomer","j_stuntman","j_seeing_double"],"blind":"bl_plant","goal":18000},
+{"ante":5,"round":11,"cash":65,"offer":"c_mars","left":1,"right":1,"plans":[["buy",65,65,4,0.79251028],["next_round",65,65,4,0.79621389]],"jokers":["j_swashbuckler","j_half","j_astronomer","j_stuntman","j_seeing_double"],"blind":"small","goal":25000},
+{"ante":5,"round":12,"cash":72,"offer":null,"left":0,"right":0,"plans":[["next_round",72,72,4,0.79672855],["reroll",67,67,4,0.78911295]],"jokers":["j_swashbuckler","j_half","j_astronomer","j_stuntman","j_seeing_double"],"blind":"big","goal":37500},
+{"ante":5,"round":13,"cash":76,"offer":null,"left":0,"right":0,"plans":[["next_round",76,76,4,0.79469144],["reroll",71,69,3,0.78623401]],"jokers":["j_swashbuckler","j_half","j_astronomer","j_stuntman","j_seeing_double"],"blind":"bl_goad","goal":50000},
+{"ante":3,"round":6,"cash":20,"offer":"c_mercury","left":1,"right":1,"plans":[["buy",17,17,4,0.6759296],["next_round",20,20,4,0.68291391]],"jokers":["j_green_joker","j_madness"],"blind":"small","goal":3200},
+{"ante":4,"round":9,"cash":28,"offer":"p_buffoon_jumbo","left":0,"right":1,"plans":[["buy",22,24,4,0.76296032],["next_round",28,28,4,0.77287454]],"jokers":["j_green_joker","j_mail","j_madness"],"blind":"small","goal":9000},
+{"ante":4,"round":11,"cash":27,"offer":"p_celestial_normal","left":1,"right":1,"plans":[["buy",23,23,4,0.80030474],["next_round",27,27,4,0.81571343]],"jokers":["j_green_joker","j_zany","j_mail","j_madness"],"blind":"bl_mouth","goal":18000},
+{"ante":5,"round":13,"cash":26,"offer":"p_arcana_normal","left":1,"right":1,"plans":[["buy",22,36,4,0.81818959],["next_round",26,26,4,0.8429211]],"jokers":["j_green_joker","j_mail","j_madness"],"blind":"big","goal":37500},
+{"ante":5,"round":14,"cash":36,"offer":null,"left":0,"right":0,"plans":[["next_round",36,36,4,0.86028724],["reroll",31,28,4,0.85171554]],"jokers":["j_green_joker","j_mail","j_photograph","j_madness"],"blind":"bl_house","goal":50000},
+{"ante":6,"round":15,"cash":49,"offer":"p_standard_normal","left":1,"right":1,"plans":[["buy",45,40,4,0.72794202],["reroll",44,40,4,0.76003322]],"jokers":["j_green_joker","j_mail","j_madness"],"blind":"small","goal":60000},
+{"ante":6,"round":16,"cash":77,"offer":"p_standard_normal","left":0,"right":1,"plans":[["buy",73,58,4,0.67031431],["reroll",72,58,4,0.68400186]],"jokers":["j_green_joker","j_mail","j_madness"],"blind":"big","goal":90000},
+{"ante":6,"round":17,"cash":61,"offer":"p_standard_normal","left":0,"right":1,"plans":[["buy",57,52,4,0.78023787],["reroll",56,52,4,0.79133002]],"jokers":["j_green_joker","j_trousers","j_scary_face","j_mail","j_madness"],"blind":"bl_manacle","goal":120000},
+{"ante":3,"round":4,"cash":26,"offer":"p_celestial_jumbo","left":1,"right":1,"plans":[["buy",20,20,4,0.54389108],["next_round",26,26,4,0.55986511]],"jokers":["j_swashbuckler","j_fortune_teller","j_red_card","j_chaos","j_seeing_double"],"blind":"small","goal":3200},
+{"ante":3,"round":5,"cash":43,"offer":null,"left":1,"right":1,"plans":[["reroll",38,38,4,0.56568021],["next_round",43,43,4,0.57793207]],"jokers":["j_swashbuckler","j_fortune_teller","j_red_card","j_chaos","j_seeing_double"],"blind":"bl_head","goal":6400},
+{"ante":4,"round":6,"cash":44,"offer":null,"left":1,"right":1,"plans":[["reroll",39,31,4,0.52927251],["next_round",44,44,4,0.52967247]],"jokers":["j_swashbuckler","j_fortune_teller","j_red_card","j_hanging_chad","j_green_joker"],"blind":"small","goal":9000},
+{"ante":4,"round":7,"cash":25,"offer":null,"left":0,"right":1,"plans":[["next_round",25,25,4,0.45540933],["reroll",20,14,4,0.46654608]],"jokers":["j_swashbuckler","j_red_card","j_hanging_chad","j_green_joker","j_popcorn"],"blind":"big","goal":13500},
+{"ante":5,"round":11,"cash":25,"offer":"p_celestial_mega","left":0,"right":0,"plans":[["buy",17,12,4,0.33376922],["reroll",20,15,4,0.29501614]],"jokers":["j_swashbuckler","j_red_card","j_hanging_chad","j_green_joker","j_duo"],"blind":"bl_wall","goal":100000},
+{"ante":6,"round":13,"cash":11,"offer":"p_standard_normal","left":1,"right":1,"plans":[["buy",7,7,3,0.47740483],["next_round",11,11,4,0.4774986]],"jokers":["j_swashbuckler","j_red_card","j_hanging_chad","j_green_joker","j_duo"],"blind":"big","goal":90000},
+{"ante":4,"round":9,"cash":10,"offer":"c_pluto","left":1,"right":0,"plans":[["buy",7,7,4,0.56578194],["next_round",10,10,4,0.5642617]],"jokers":["j_green_joker","j_scary_face","j_half","j_blackboard"],"blind":"small","goal":9000},
+{"ante":5,"round":13,"cash":5,"offer":"p_standard_normal","left":1,"right":1,"plans":[["buy",1,1,4,0.5327039],["next_round",5,5,4,0.53324362]],"jokers":["j_green_joker","j_scary_face","j_half","j_blackboard","j_seeing_double"],"blind":"big","goal":37500},
+{"ante":6,"round":16,"cash":9,"offer":"p_arcana_normal","left":0,"right":0,"plans":[["buy",5,5,4,0.41949639],["next_round",9,9,4,0.40072627]],"jokers":["j_green_joker","j_scary_face","j_half","j_blackboard","j_seeing_double"],"blind":"big","goal":90000},
+{"ante":6,"round":17,"cash":11,"offer":null,"left":1,"right":0,"plans":[["reroll",6,6,4,0.27927587],["next_round",11,11,4,0.27435537]],"jokers":["j_green_joker","j_scary_face","j_half","j_blackboard","j_seeing_double"],"blind":"bl_pillar","goal":120000},
+{"ante":3,"round":5,"cash":23,"offer":"p_celestial_jumbo","left":1,"right":1,"plans":[["buy",19,19,4,0.73125516],["next_round",23,23,4,0.74451956]],"jokers":["j_crazy","j_clever","j_gros_michel","j_blackboard","j_caino"],"blind":"big","goal":4800},
+{"ante":4,"round":6,"cash":62,"offer":"j_acrobat","left":0,"right":0,"plans":[["buy",62,62,4,0.70536789],["reroll",57,57,4,0.67949965],["next_round",62,62,4,0.6790465]],"jokers":["j_crazy","j_clever","j_gros_michel","j_blackboard","j_caino"],"blind":"small","goal":9000},
+{"ante":4,"round":7,"cash":67,"offer":"p_celestial_normal","left":0,"right":1,"plans":[["buy",64,42,3,0.54172729],["reroll",62,42,3,0.55202994]],"jokers":["j_clever","j_blackboard","j_caino","j_acrobat"],"blind":"big","goal":13500},
+{"ante":4,"round":8,"cash":47,"offer":"p_celestial_jumbo","left":0,"right":1,"plans":[["buy",43,28,2,0.56058351],["reroll",42,28,2,0.56416303]],"jokers":["j_clever","j_ride_the_bus","j_caino","j_acrobat"],"blind":"bl_wheel","goal":18000},
+{"ante":5,"round":9,"cash":32,"offer":null,"left":0,"right":1,"plans":[["next_round",32,32,1,0.56667025],["reroll",27,27,1,0.57489138]],"jokers":["j_clever","j_ride_the_bus","j_abstract","j_fortune_teller","j_caino"],"blind":"small","goal":25000},
+{"ante":5,"round":10,"cash":34,"offer":"p_celestial_normal","left":1,"right":2,"plans":[["reroll",29,20,0,0.38291247],["buy",31,18,0,0.38338115],["next_round",34,34,0,0.39383409]],"jokers":["j_clever","j_ride_the_bus","j_abstract","j_fortune_teller","j_caino"],"blind":"big","goal":37500},
+{"ante":3,"round":6,"cash":25,"offer":null,"left":0,"right":0,"plans":[["next_round",25,25,4,0.51979891],["reroll",20,20,4,0.51785481]],"jokers":["j_mystic_summit","j_gros_michel","j_devious"],"blind":"big","goal":4800},
+{"ante":3,"round":7,"cash":35,"offer":"p_arcana_normal","left":0,"right":1,"plans":[["buy",31,22,4,0.49351643],["reroll",30,20,4,0.49575539]],"jokers":["j_mystic_summit","j_gros_michel","j_devious"],"blind":"bl_eye","goal":6400},
+{"ante":4,"round":8,"cash":31,"offer":"p_standard_normal","left":0,"right":1,"plans":[["buy",27,22,4,0.45095591],["reroll",26,22,4,0.45735141]],"jokers":["j_mystic_summit","j_gros_michel","j_devious"],"blind":"small","goal":9000},
+{"ante":4,"round":9,"cash":24,"offer":"p_standard_normal","left":1,"right":0,"plans":[["reroll",19,15,3,0.40498223],["buy",20,15,3,0.39975598]],"jokers":["j_mystic_summit","j_gros_michel","j_scholar","j_devious"],"blind":"big","goal":13500},
+{"ante":4,"round":10,"cash":23,"offer":"p_arcana_normal","left":0,"right":1,"plans":[["buy",19,19,2,0.42054494],["reroll",18,18,3,0.42727049],["next_round",23,23,4,0.40863097]],"jokers":["j_mystic_summit","j_gros_michel","j_scholar","j_devious","j_chaos"],"blind":"bl_head","goal":18000},
+{"ante":5,"round":11,"cash":19,"offer":null,"left":0,"right":0,"plans":[["reroll",13,13,1,0.18478872],["next_round",19,19,1,0.13485653]],"jokers":["j_mystic_summit","j_gros_michel","j_supernova","j_devious","j_chaos"],"blind":"small","goal":25000},
+{"ante":5,"round":12,"cash":8,"offer":"p_arcana_normal","left":1,"right":1,"plans":[["buy",4,3,0,0.08359624],["reroll",3,3,0,0.10388422]],"jokers":["j_mystic_summit","j_gros_michel","j_supernova","j_devious","j_chaos"],"blind":"big","goal":37500},
+{"ante":3,"round":6,"cash":29,"offer":"p_arcana_normal","left":0,"right":1,"plans":[["buy",25,25,4,0.45473567],["reroll",24,25,4,0.47415891]],"jokers":["j_onyx_agate","j_rocket","j_photograph"],"blind":"small","goal":3200},
+{"ante":3,"round":7,"cash":30,"offer":null,"left":0,"right":0,"plans":[["next_round",30,30,4,0.56008951],["reroll",25,42,4,0.55803286]],"jokers":["j_onyx_agate","j_lusty_joker","j_rocket","j_photograph","j_blackboard"],"blind":"big","goal":4800},
+{"ante":3,"round":8,"cash":47,"offer":"c_mars","left":1,"right":1,"plans":[["reroll",42,41,4,0.53696457],["buy",44,38,4,0.54196308],["next_round",47,47,4,0.53111104]],"jokers":["j_onyx_agate","j_lusty_joker","j_rocket","j_photograph","j_blackboard"],"blind":"bl_flint","goal":6400},
+{"ante":4,"round":9,"cash":40,"offer":"j_scary_face","left":1,"right":2,"plans":[["buy",38,38,4,0.76976221],["next_round",40,40,4,0.78495697],["reroll",35,35,4,0.78747959]],"jokers":["j_onyx_agate","j_lusty_joker","j_hanging_chad","j_photograph","j_blackboard"],"blind":"small","goal":9000},
+{"ante":4,"round":10,"cash":77,"offer":null,"left":0,"right":1,"plans":[["next_round",77,77,4,0.77310606],["reroll",72,67,4,0.77955728]],"jokers":["j_onyx_agate","j_hanging_chad","j_scary_face","j_photograph","j_blackboard"],"blind":"bl_arm","goal":18000},
+{"ante":5,"round":11,"cash":114,"offer":null,"left":0,"right":1,"plans":[["next_round",114,114,4,0.76603296],["reroll",109,103,4,0.7771952]],"jokers":["j_onyx_agate","j_hanging_chad","j_scary_face","j_photograph","j_blackboard"],"blind":"small","goal":25000},
+{"ante":5,"round":12,"cash":119,"offer":null,"left":0,"right":1,"plans":[["next_round",119,119,4,0.74142245],["reroll",114,108,4,0.75386319]],"jokers":["j_onyx_agate","j_hanging_chad","j_scary_face","j_photograph","j_blackboard"],"blind":"big","goal":37500},
+{"ante":5,"round":13,"cash":116,"offer":null,"left":0,"right":1,"plans":[["next_round",116,116,4,0.83378524],["reroll",111,108,4,0.84586078]],"jokers":["j_onyx_agate","j_hanging_chad","j_scary_face","j_photograph","j_blackboard"],"blind":"bl_goad","goal":50000},
+{"ante":6,"round":14,"cash":115,"offer":null,"left":0,"right":1,"plans":[["next_round",115,115,4,0.8031571],["reroll",110,110,4,0.80904158]],"jokers":["j_onyx_agate","j_hanging_chad","j_photograph","j_blackboard","j_hologram"],"blind":"small","goal":60000},
+{"ante":4,"round":8,"cash":19,"offer":"p_standard_normal","left":0,"right":0,"plans":[["buy",15,15,4,0.46906154],["next_round",19,19,4,0.45921943]],"jokers":["j_joker","j_bootstraps","j_supernova","j_blackboard"],"blind":"small","goal":9000},
+{"ante":4,"round":10,"cash":19,"offer":"p_arcana_normal","left":0,"right":0,"plans":[["buy",15,15,4,0.31593404],["reroll",14,1,3,0.30240534]],"jokers":["j_joker","j_bootstraps","j_supernova","j_blackboard"],"blind":"bl_mouth","goal":18000},
+{"ante":5,"round":11,"cash":20,"offer":null,"left":0,"right":0,"plans":[["reroll",15,15,4,0.30228568],["next_round",20,20,4,0.26806847]],"jokers":["j_joker","j_bootstraps","j_supernova","j_blackboard"],"blind":"small","goal":25000},
+{"ante":5,"round":12,"cash":15,"offer":"p_arcana_jumbo","left":0,"right":0,"plans":[["buy",9,3,3,0.17132638],["reroll",10,9,2,0.15597759]],"jokers":["j_joker","j_bootstraps","j_supernova","j_blackboard"],"blind":"big","goal":37500},
+{"ante":3,"round":8,"cash":12,"offer":"c_uranus","left":1,"right":1,"plans":[["buy",9,9,0,0.48299663],["next_round",12,12,4,0.48795371]],"jokers":["j_supernova","j_hanging_chad","j_abstract","j_chaos","j_banner"],"blind":"bl_needle","goal":3200},
+{"ante":3,"round":4,"cash":58,"offer":null,"left":1,"right":0,"plans":[["reroll",53,45,4,0.63427942],["next_round",58,58,4,0.63092201]],"jokers":["j_mystic_summit","j_supernova","j_steel_joker"],"blind":"small","goal":3200},
+{"ante":3,"round":5,"cash":91,"offer":"p_standard_normal","left":0,"right":1,"plans":[["buy",87,62,4,0.5627401],["reroll",86,62,4,0.56918124]],"jokers":["j_mystic_summit","j_supernova","j_reserved_parking","j_steel_joker"],"blind":"bl_mouth","goal":6400},
+{"ante":4,"round":6,"cash":56,"offer":null,"left":1,"right":0,"plans":[["reroll",51,35,4,0.58095936],["next_round",56,56,4,0.57677427]],"jokers":["j_mystic_summit","j_supernova","j_ride_the_bus","j_square","j_steel_joker"],"blind":"small","goal":9000},
+{"ante":4,"round":7,"cash":37,"offer":null,"left":1,"right":1,"plans":[["reroll",32,32,3,0.51484642],["next_round",37,37,3,0.51658442]],"jokers":["j_mystic_summit","j_supernova","j_ride_the_bus","j_square","j_steel_joker"],"blind":"bl_plant","goal":18000},
+{"ante":5,"round":8,"cash":54,"offer":null,"left":1,"right":0,"plans":[["reroll",49,36,2,0.55534659],["next_round",54,54,2,0.54764802]],"jokers":["j_mystic_summit","j_supernova","j_ride_the_bus","j_square","j_steel_joker"],"blind":"small","goal":25000},
+{"ante":5,"round":9,"cash":30,"offer":null,"left":1,"right":1,"plans":[["reroll",25,25,1,0.47876292],["next_round",30,30,1,0.48556122]],"jokers":["j_mystic_summit","j_supernova","j_ride_the_bus","j_square","j_steel_joker"],"blind":"big","goal":37500},
+{"ante":5,"round":10,"cash":25,"offer":null,"left":0,"right":0,"plans":[["reroll",20,14,0,0.4143488],["next_round",25,25,0,0.39275367]],"jokers":["j_supernova","j_ride_the_bus","j_popcorn","j_square","j_steel_joker"],"blind":"bl_fish","goal":50000},
+{"ante":3,"round":7,"cash":22,"offer":"p_buffoon_jumbo","left":1,"right":1,"plans":[["buy",18,15,4,0.49400142],["next_round",22,22,4,0.50721199]],"jokers":["j_jolly","j_green_joker","j_drivers_license"],"blind":"bl_wheel","goal":6400},
+{"ante":4,"round":8,"cash":21,"offer":"c_emperor","left":0,"right":0,"plans":[["buy",19,16,4,0.46741663],["next_round",21,21,2,0.46468539]],"jokers":["j_jolly","j_green_joker","j_raised_fist","j_drivers_license"],"blind":"small","goal":9000},
+{"ante":4,"round":9,"cash":16,"offer":"p_standard_normal","left":0,"right":0,"plans":[["buy",13,10,4,0.35972684],["next_round",16,16,4,0.35714893]],"jokers":["j_jolly","j_green_joker","j_raised_fist","j_square","j_drivers_license"],"blind":"big","goal":13500},
+{"ante":5,"round":11,"cash":14,"offer":"p_arcana_normal","left":0,"right":0,"plans":[["buy",11,11,2,0.31325163],["next_round",14,14,4,0.29359087]],"jokers":["j_jolly","j_green_joker","j_raised_fist","j_square","j_perkeo"],"blind":"small","goal":25000},
+{"ante":5,"round":12,"cash":13,"offer":"p_celestial_normal","left":1,"right":1,"plans":[["buy",10,10,1,0.13262938],["reroll",8,14,4,0.15842973],["next_round",13,13,1,0.12542162]],"jokers":["j_jolly","j_green_joker","j_raised_fist","j_square","j_perkeo"],"blind":"big","goal":37500},
+{"ante":5,"round":13,"cash":19,"offer":"j_swashbuckler","left":1,"right":1,"plans":[["reroll",13,6,0,0.07933345],["buy",23,10,0,0.28380969]],"jokers":["j_jolly","j_green_joker","j_raised_fist","j_square","j_perkeo"],"blind":"bl_pillar","goal":50000},
+{"ante":3,"round":5,"cash":25,"offer":null,"left":0,"right":0,"plans":[["next_round",25,25,4,0.52207736],["reroll",20,17,4,0.52163189]],"jokers":["j_fibonacci","j_wrathful_joker","j_ice_cream","j_banner"],"blind":"small","goal":3200},
+{"ante":3,"round":6,"cash":23,"offer":null,"left":0,"right":0,"plans":[["next_round",23,23,4,0.46114476],["reroll",18,18,4,0.45007329]],"jokers":["j_wrathful_joker","j_ice_cream","j_banner"],"blind":"big","goal":4800},
+{"ante":3,"round":7,"cash":28,"offer":"p_celestial_mega","left":0,"right":1,"plans":[["buy",20,10,4,0.40709716],["reroll",23,18,4,0.43072393]],"jokers":["j_wrathful_joker","j_ice_cream","j_banner","j_odd_todd"],"blind":"bl_manacle","goal":6400},
+{"ante":4,"round":8,"cash":17,"offer":"p_standard_mega","left":1,"right":1,"plans":[["buy",9,9,4,0.48070627],["next_round",17,17,4,0.49158888]],"jokers":["j_wrathful_joker","j_popcorn","j_supernova","j_ice_cream","j_odd_todd"],"blind":"small","goal":9000},
+{"ante":4,"round":9,"cash":18,"offer":"p_standard_normal","left":0,"right":0,"plans":[["buy",14,14,4,0.39114577],["next_round",18,18,4,0.38683036]],"jokers":["j_wrathful_joker","j_popcorn","j_supernova","j_ice_cream","j_odd_todd"],"blind":"big","goal":13500},
+{"ante":4,"round":10,"cash":15,"offer":"p_arcana_jumbo","left":1,"right":0,"plans":[["buy",9,5,3,0.25784965],["reroll",10,9,3,0.25682454]],"jokers":["j_wrathful_joker","j_popcorn","j_supernova","j_ice_cream","j_odd_todd"],"blind":"bl_club","goal":18000},
+{"ante":5,"round":12,"cash":11,"offer":"p_arcana_normal","left":0,"right":0,"plans":[["reroll",6,1,1,0.10845758],["buy",7,2,0,0.10168984]],"jokers":["j_supernova","j_odd_todd","j_stencil"],"blind":"big","goal":37500},
+{"ante":5,"round":13,"cash":5,"offer":"p_celestial_normal","left":0,"right":0,"plans":[["buy",1,1,0,0.18847975],["next_round",5,5,0,0.18575194]],"jokers":["j_supernova","j_popcorn","j_odd_todd","j_stencil"],"blind":"bl_house","goal":50000},
+{"ante":3,"round":7,"cash":19,"offer":"j_burnt","left":0,"right":0,"plans":[["buy",6,6,3,0.5155942],["next_round",19,19,2,0.49744112]],"jokers":["j_gluttenous_joker","j_joker","j_business","j_turtle_bean","j_seeing_double"],"blind":"bl_tooth","goal":6400},
+{"ante":3,"round":6,"cash":41,"offer":"p_buffoon_normal","left":0,"right":1,"plans":[["buy",37,25,4,0.57268438],["reroll",36,25,4,0.58152626]],"jokers":["j_mad","j_ride_the_bus","j_wrathful_joker","j_clever","j_burglar"],"blind":"small","goal":3200},
+{"ante":3,"round":7,"cash":26,"offer":"j_jolly","left":0,"right":0,"plans":[["buy",25,25,4,0.51074722],["next_round",26,26,3,0.50783138]],"jokers":["j_mad","j_ride_the_bus","j_wrathful_joker","j_clever","j_burglar"],"blind":"big","goal":4800},
+{"ante":3,"round":8,"cash":55,"offer":"c_world","left":0,"right":0,"plans":[["buy",52,28,4,0.54668331],["reroll",50,37,2,0.53856566],["next_round",55,55,4,0.54141863]],"jokers":["j_mad","j_ride_the_bus","j_jolly","j_clever","j_burglar"],"blind":"bl_window","goal":6400},
+{"ante":4,"round":9,"cash":27,"offer":"p_buffoon_normal","left":1,"right":2,"plans":[["buy",23,23,4,0.45854675],["next_round",27,27,4,0.47137979],["reroll",22,22,4,0.48018916]],"jokers":["j_ride_the_bus","j_jolly","j_supernova","j_clever","j_burglar"],"blind":"small","goal":9000},
+{"ante":4,"round":11,"cash":31,"offer":"p_buffoon_normal","left":1,"right":1,"plans":[["buy",27,28,4,0.57026404],["next_round",31,31,4,0.5713173]],"jokers":["j_jolly","j_supernova","j_clever","j_burglar","j_hologram"],"blind":"bl_needle","goal":9000},
+{"ante":5,"round":12,"cash":29,"offer":null,"left":0,"right":1,"plans":[["next_round",29,29,4,0.54883319],["reroll",24,24,4,0.56308969]],"jokers":["j_burglar","j_hologram","j_supernova","j_clever","j_brainstorm"],"blind":"small","goal":25000},
+{"ante":5,"round":13,"cash":26,"offer":"p_arcana_jumbo","left":0,"right":0,"plans":[["buy",20,20,4,0.59543428],["next_round",26,26,4,0.5746562]],"jokers":["j_burglar","j_hologram","j_supernova","j_clever","j_brainstorm"],"blind":"big","goal":37500},
+{"ante":5,"round":14,"cash":25,"offer":"p_celestial_jumbo","left":0,"right":0,"plans":[["buy",19,19,4,0.5569064],["next_round",25,25,4,0.52387671]],"jokers":["j_burglar","j_hologram","j_supernova","j_clever","j_brainstorm"],"blind":"bl_wheel","goal":50000},
+{"ante":6,"round":15,"cash":41,"offer":null,"left":0,"right":1,"plans":[["next_round",41,41,4,0.6852692],["reroll",36,36,4,0.68564334]],"jokers":["j_burglar","j_hologram","j_supernova","j_clever","j_brainstorm"],"blind":"small","goal":60000},
+{"ante":3,"round":5,"cash":44,"offer":"c_jupiter","left":2,"right":1,"plans":[["buy",41,38,4,0.63637083],["reroll",41,41,4,0.65744797],["next_round",44,44,4,0.65634113]],"jokers":["j_even_steven","j_supernova","j_riff_raff","j_wee","j_ice_cream"],"blind":"small","goal":3200},
+{"ante":3,"round":6,"cash":38,"offer":"j_red_card","left":0,"right":0,"plans":[["buy",36,36,4,0.66332096],["reroll",35,29,4,0.64863581],["next_round",38,38,4,0.64599045]],"jokers":["j_even_steven","j_supernova","j_riff_raff","j_wee","j_ice_cream"],"blind":"big","goal":4800},
+{"ante":3,"round":7,"cash":34,"offer":"c_moon","left":0,"right":2,"plans":[["buy",31,31,4,0.58014207],["reroll",31,31,4,0.5812072],["next_round",34,34,4,0.58336259]],"jokers":["j_even_steven","j_supernova","j_red_card","j_wee","j_ice_cream"],"blind":"bl_arm","goal":6400},
+{"ante":4,"round":8,"cash":43,"offer":null,"left":1,"right":0,"plans":[["reroll",40,31,4,0.56580266],["next_round",43,43,4,0.5640599]],"jokers":["j_even_steven","j_supernova","j_red_card","j_wee","j_ice_cream"],"blind":"small","goal":9000},
+{"ante":4,"round":9,"cash":71,"offer":"p_standard_normal","left":0,"right":0,"plans":[["buy",67,37,4,0.47304585],["reroll",68,37,4,0.47278012]],"jokers":["j_even_steven","j_supernova","j_red_card","j_wee","j_ice_cream"],"blind":"bl_plant","goal":18000},
+{"ante":5,"round":10,"cash":35,"offer":null,"left":1,"right":0,"plans":[["reroll",32,28,3,0.51727974],["next_round",35,35,4,0.51385327]],"jokers":["j_supernova","j_red_card","j_egg","j_fortune_teller","j_wee"],"blind":"small","goal":25000},
+{"ante":5,"round":11,"cash":29,"offer":"p_celestial_normal","left":0,"right":1,"plans":[["buy",25,15,2,0.29189248],["reroll",26,15,2,0.29558876]],"jokers":["j_supernova","j_red_card","j_egg","j_fortune_teller","j_wee"],"blind":"big","goal":37500},
+{"ante":5,"round":12,"cash":22,"offer":"p_celestial_normal","left":0,"right":0,"plans":[["buy",18,7,1,0.22896506],["reroll",19,7,1,0.22432179]],"jokers":["j_supernova","j_red_card","j_egg","j_fortune_teller","j_wee"],"blind":"bl_psychic","goal":50000},
+{"ante":6,"round":13,"cash":13,"offer":"p_standard_normal","left":1,"right":1,"plans":[["buy",9,9,0,0.17512565],["reroll",10,6,0,0.18226739]],"jokers":["j_supernova","j_red_card","j_egg","j_fortune_teller","j_wee"],"blind":"small","goal":60000},
+{"ante":4,"round":8,"cash":23,"offer":"p_arcana_jumbo","left":1,"right":0,"plans":[["buy",17,30,4,0.54299902],["next_round",23,23,4,0.54191766]],"jokers":["j_walkie_talkie","j_troubadour","j_selzer","j_splash","j_ancient"],"blind":"small","goal":9000},
+{"ante":4,"round":9,"cash":42,"offer":null,"left":1,"right":0,"plans":[["reroll",37,34,3,0.5454872],["next_round",42,42,4,0.53850513]],"jokers":["j_walkie_talkie","j_troubadour","j_selzer","j_splash","j_ancient"],"blind":"big","goal":13500},
+{"ante":4,"round":10,"cash":35,"offer":null,"left":0,"right":1,"plans":[["next_round",35,35,2,0.50853372],["reroll",30,30,2,0.51197298]],"jokers":["j_walkie_talkie","j_troubadour","j_selzer","j_splash","j_ancient"],"blind":"bl_eye","goal":18000},
+{"ante":5,"round":11,"cash":36,"offer":null,"left":0,"right":1,"plans":[["next_round",36,36,1,0.6357279],["reroll",31,31,1,0.64161182]],"jokers":["j_onyx_agate","j_selzer","j_splash","j_ancient","j_photograph"],"blind":"small","goal":25000},
+{"ante":5,"round":12,"cash":36,"offer":null,"left":0,"right":1,"plans":[["next_round",36,36,0,0.63930517],["reroll",31,31,0,0.64900116]],"jokers":["j_onyx_agate","j_selzer","j_splash","j_ancient","j_photograph"],"blind":"bl_house","goal":50000},
+{"ante":3,"round":7,"cash":27,"offer":"p_arcana_normal","left":2,"right":1,"plans":[["buy",23,23,4,0.47037218],["reroll",22,22,4,0.48897052],["next_round",27,27,4,0.48244761]],"jokers":["j_shoot_the_moon","j_popcorn","j_ice_cream"],"blind":"big","goal":4800},
+{"ante":3,"round":8,"cash":29,"offer":"p_standard_normal","left":1,"right":0,"plans":[["reroll",24,21,4,0.43796996],["buy",25,17,4,0.40937409]],"jokers":["j_shoot_the_moon","j_gluttenous_joker","j_blueprint","j_ice_cream"],"blind":"bl_wall","goal":12800},
+{"ante":4,"round":9,"cash":24,"offer":null,"left":0,"right":0,"plans":[["next_round",24,24,4,0.44576269],["reroll",19,16,4,0.44227177]],"jokers":["j_shoot_the_moon","j_gluttenous_joker","j_blueprint","j_ice_cream"],"blind":"small","goal":9000},
+{"ante":4,"round":10,"cash":31,"offer":"p_celestial_normal","left":0,"right":1,"plans":[["buy",27,16,4,0.38406936],["reroll",26,16,4,0.38973097]],"jokers":["j_shoot_the_moon","j_gluttenous_joker","j_blueprint","j_ice_cream"],"blind":"big","goal":13500},
+{"ante":4,"round":11,"cash":21,"offer":"p_arcana_normal","left":0,"right":0,"plans":[["buy",17,6,3,0.20283648],["reroll",16,1,4,0.19542157]],"jokers":["j_shoot_the_moon","j_gluttenous_joker","j_blueprint","j_ice_cream","j_photograph"],"blind":"bl_flint","goal":18000},
+{"ante":5,"round":12,"cash":15,"offer":"j_wrathful_joker","left":0,"right":0,"plans":[["buy",12,12,2,0.44399854],["next_round",15,15,4,0.32999183]],"jokers":["j_shoot_the_moon","j_gluttenous_joker","j_blueprint","j_selzer","j_photograph"],"blind":"small","goal":25000},
+{"ante":6,"round":14,"cash":43,"offer":"p_celestial_jumbo","left":0,"right":1,"plans":[["buy",37,20,0,0.38094175],["reroll",38,20,0,0.38548711]],"jokers":["j_gluttenous_joker","j_wrathful_joker","j_blueprint","j_selzer","j_ice_cream","j_photograph"],"blind":"small","goal":60000},
+{"ante":4,"round":9,"cash":28,"offer":"p_standard_normal","left":1,"right":2,"plans":[["buy",24,24,3,0.4970608],["next_round",28,28,3,0.50976748],["reroll",23,23,3,0.52052505]],"jokers":["j_abstract","j_riff_raff","j_square","j_delayed_grat","j_stuntman"],"blind":"small","goal":9000},
+{"ante":4,"round":10,"cash":30,"offer":"p_standard_normal","left":1,"right":1,"plans":[["reroll",25,12,2,0.38012502],["buy",26,12,2,0.3863009]],"jokers":["j_abstract","j_riff_raff","j_square","j_delayed_grat","j_stuntman"],"blind":"bl_mark","goal":18000},
+{"ante":5,"round":11,"cash":39,"offer":"p_celestial_normal","left":1,"right":1,"plans":[["reroll",33,20,1,0.28877843],["buy",35,16,1,0.29664873]],"jokers":["j_abstract","j_green_joker","j_riff_raff","j_square","j_stuntman"],"blind":"small","goal":25000},
+{"ante":5,"round":12,"cash":21,"offer":"p_arcana_jumbo","left":0,"right":0,"plans":[["buy",15,3,0,0.09442976],["reroll",16,1,0,0.0926704]],"jokers":["j_abstract","j_green_joker","j_riff_raff","j_square"],"blind":"big","goal":37500},
+{"ante":3,"round":6,"cash":54,"offer":null,"left":0,"right":0,"plans":[["next_round",54,54,4,0.64623637],["reroll",49,49,4,0.64205674]],"jokers":["j_joker","j_gros_michel","j_odd_todd","j_riff_raff","j_golden"],"blind":"small","goal":3200},
+{"ante":3,"round":7,"cash":58,"offer":"p_arcana_normal","left":0,"right":1,"plans":[["buy",54,43,4,0.50345737],["reroll",53,43,4,0.51411645]],"jokers":["j_joker","j_odd_todd","j_riff_raff","j_golden","j_photograph"],"blind":"big","goal":4800},
+{"ante":3,"round":8,"cash":55,"offer":null,"left":1,"right":1,"plans":[["reroll",50,39,4,0.55451022],["next_round",55,55,4,0.56498308]],"jokers":["j_joker","j_abstract","j_odd_todd","j_riff_raff","j_golden"],"blind":"bl_arm","goal":6400},
+{"ante":4,"round":9,"cash":46,"offer":"p_buffoon_normal","left":0,"right":1,"plans":[["buy",42,37,4,0.53898215],["reroll",41,37,4,0.54447312]],"jokers":["j_abstract","j_odd_todd","j_riff_raff","j_golden","j_card_sharp"],"blind":"small","goal":9000},
+{"ante":4,"round":10,"cash":53,"offer":"p_celestial_normal","left":0,"right":1,"plans":[["buy",49,38,4,0.58225393],["reroll",48,38,4,0.58393952]],"jokers":["j_half","j_hanging_chad","j_odd_todd","j_golden","j_card_sharp"],"blind":"big","goal":13500},
+{"ante":4,"round":11,"cash":55,"offer":null,"left":1,"right":1,"plans":[["reroll",50,34,4,0.47510084],["next_round",55,55,2,0.49018361]],"jokers":["j_half","j_hanging_chad","j_swashbuckler","j_odd_todd","j_card_sharp"],"blind":"bl_fish","goal":18000},
+{"ante":5,"round":12,"cash":66,"offer":null,"left":1,"right":1,"plans":[["reroll",60,33,3,0.42564714],["next_round",66,66,1,0.43657775]],"jokers":["j_half","j_hanging_chad","j_swashbuckler","j_odd_todd","j_card_sharp"],"blind":"small","goal":25000},
+{"ante":5,"round":13,"cash":29,"offer":"p_buffoon_jumbo","left":0,"right":1,"plans":[["buy",23,18,2,0.23059292],["reroll",24,18,2,0.23443484]],"jokers":["j_half","j_hanging_chad","j_swashbuckler","j_odd_todd","j_arrowhead"],"blind":"big","goal":37500},
+{"ante":5,"round":14,"cash":28,"offer":"p_arcana_normal","left":1,"right":1,"plans":[["reroll",23,6,1,0.10068052],["buy",24,8,1,0.11627223]],"jokers":["j_hanging_chad","j_swashbuckler","j_odd_todd","j_arrowhead"],"blind":"bl_psychic","goal":50000},
+{"ante":3,"round":4,"cash":37,"offer":"v_observatory","left":1,"right":1,"plans":[["buy",27,27,4,0.79624372],["next_round",37,37,4,0.81154996],["reroll",32,30,4,0.79204994]],"jokers":["j_greedy_joker","j_fortune_teller","j_reserved_parking","j_superposition","j_card_sharp"],"blind":"small","goal":3200},
+{"ante":4,"round":5,"cash":85,"offer":"c_tower","left":0,"right":0,"plans":[["buy",82,82,4,0.687247],["next_round",85,85,4,0.67119893],["reroll",80,80,4,0.6643205]],"jokers":["j_greedy_joker","j_fortune_teller","j_reserved_parking","j_superposition","j_card_sharp"],"blind":"small","goal":9000},
+{"ante":4,"round":6,"cash":93,"offer":null,"left":0,"right":1,"plans":[["next_round",93,93,4,0.59683439],["reroll",88,76,4,0.59768198]],"jokers":["j_greedy_joker","j_fortune_teller","j_reserved_parking","j_superposition","j_card_sharp"],"blind":"big","goal":13500},
+{"ante":4,"round":7,"cash":90,"offer":null,"left":0,"right":0,"plans":[["next_round",90,90,4,0.84475111],["reroll",85,85,4,0.81536459]],"jokers":["j_fortune_teller","j_bootstraps","j_card_sharp","j_baseball","j_astronomer"],"blind":"bl_plant","goal":18000},
+{"ante":5,"round":8,"cash":83,"offer":null,"left":0,"right":0,"plans":[["next_round",83,83,4,0.86320611],["reroll",80,80,4,0.83789363]],"jokers":["j_fortune_teller","j_bootstraps","j_card_sharp","j_baseball","j_arrowhead"],"blind":"small","goal":25000},
+{"ante":5,"round":9,"cash":76,"offer":"c_strength","left":0,"right":0,"plans":[["buy",73,73,4,0.8657224],["next_round",76,76,4,0.86112044],["reroll",73,73,4,0.84044594]],"jokers":["j_fortune_teller","j_bootstraps","j_card_sharp","j_baseball","j_arrowhead"],"blind":"big","goal":37500},
+{"ante":5,"round":10,"cash":73,"offer":"c_saturn","left":1,"right":1,"plans":[["buy",70,70,4,0.89170774],["next_round",73,73,4,0.89604857],["reroll",70,67,4,0.87361045]],"jokers":["j_fortune_teller","j_bootstraps","j_card_sharp","j_baseball","j_arrowhead"],"blind":"bl_club","goal":50000},
+{"ante":6,"round":11,"cash":103,"offer":"c_chariot","left":1,"right":1,"plans":[["buy",100,100,4,0.87627927],["next_round",103,103,4,0.88091848]],"jokers":["j_fortune_teller","j_bootstraps","j_card_sharp","j_baseball","j_arrowhead"],"blind":"small","goal":60000},
+{"ante":6,"round":12,"cash":92,"offer":null,"left":0,"right":0,"plans":[["reroll",89,86,4,0.76222586],["next_round",92,92,4,0.75216037]],"jokers":["j_fortune_teller","j_red_card","j_card_sharp","j_baseball","j_arrowhead"],"blind":"big","goal":90000},
+{"ante":3,"round":6,"cash":36,"offer":"c_earth","left":1,"right":1,"plans":[["buy",33,33,4,0.77406414],["next_round",36,36,4,0.78217712],["reroll",31,31,4,0.77212211]],"jokers":["j_mystic_summit","j_popcorn","j_mail","j_cloud_9","j_madness"],"blind":"big","goal":4800},
+{"ante":4,"round":7,"cash":27,"offer":null,"left":0,"right":0,"plans":[["next_round",27,27,4,0.79114551],["reroll",24,20,4,0.79106144]],"jokers":["j_mystic_summit","j_popcorn","j_mail","j_cloud_9","j_madness"],"blind":"small","goal":9000},
+{"ante":4,"round":8,"cash":26,"offer":null,"left":0,"right":0,"plans":[["next_round",26,26,4,0.79632014],["reroll",23,23,4,0.79217677]],"jokers":["j_mystic_summit","j_popcorn","j_green_joker","j_mail","j_madness"],"blind":"big","goal":13500},
+{"ante":4,"round":9,"cash":51,"offer":"p_arcana_normal","left":0,"right":1,"plans":[["buy",47,30,4,0.78745701],["reroll",48,35,4,0.79051597]],"jokers":["j_popcorn","j_green_joker","j_mail","j_madness"],"blind":"bl_arm","goal":18000},
+{"ante":5,"round":10,"cash":41,"offer":"v_directors_cut","left":1,"right":1,"plans":[["buy",31,28,4,0.68566755],["reroll",38,28,4,0.71455996]],"jokers":["j_green_joker","j_mail","j_cloud_9","j_blue_joker","j_madness"],"blind":"small","goal":25000},
+{"ante":5,"round":11,"cash":54,"offer":null,"left":1,"right":1,"plans":[["reroll",51,51,4,0.78965697],["next_round",54,54,4,0.80261084]],"jokers":["j_green_joker","j_mail","j_cloud_9","j_blue_joker","j_madness"],"blind":"big","goal":37500},
+{"ante":5,"round":12,"cash":63,"offer":null,"left":1,"right":1,"plans":[["reroll",60,53,4,0.81811844],["next_round",63,63,4,0.83393564]],"jokers":["j_green_joker","j_mail","j_cloud_9","j_blue_joker","j_madness"],"blind":"bl_goad","goal":50000},
+{"ante":6,"round":13,"cash":57,"offer":"p_standard_jumbo","left":0,"right":0,"plans":[["buy",51,45,4,0.8277553],["reroll",54,45,4,0.82482451]],"jokers":["j_green_joker","j_mail","j_cloud_9","j_blue_joker","j_madness"],"blind":"small","goal":60000},
+{"ante":6,"round":14,"cash":102,"offer":null,"left":1,"right":1,"plans":[["reroll",99,95,4,0.83107912],["next_round",102,102,4,0.85820547]],"jokers":["j_green_joker","j_mail","j_cloud_9","j_blue_joker","j_madness"],"blind":"bl_plant","goal":120000},
+{"ante":3,"round":5,"cash":36,"offer":"p_arcana_normal","left":0,"right":1,"plans":[["buy",32,25,4,0.54838682],["reroll",31,20,4,0.55236672]],"jokers":["j_burglar","j_raised_fist"],"blind":"small","goal":3200},
+{"ante":3,"round":6,"cash":24,"offer":"p_arcana_normal","left":1,"right":1,"plans":[["buy",20,24,4,0.55044122],["next_round",24,24,4,0.56307822]],"jokers":["j_burglar","j_raised_fist","j_egg"],"blind":"big","goal":4800},
+{"ante":3,"round":7,"cash":41,"offer":"p_celestial_jumbo","left":0,"right":1,"plans":[["buy",35,26,4,0.49183604],["reroll",36,26,4,0.49585105]],"jokers":["j_burglar","j_raised_fist","j_egg","j_even_steven"],"blind":"bl_wall","goal":12800},
+{"ante":4,"round":8,"cash":29,"offer":null,"left":1,"right":1,"plans":[["next_round",29,29,4,0.50725429],["reroll",24,24,4,0.52548417]],"jokers":["j_burglar","j_raised_fist","j_egg","j_even_steven","j_constellation"],"blind":"small","goal":9000},
+{"ante":4,"round":9,"cash":36,"offer":"p_buffoon_normal","left":0,"right":1,"plans":[["buy",32,38,4,0.46336078],["reroll",31,38,4,0.4679072]],"jokers":["j_burglar","j_raised_fist","j_egg","j_even_steven","j_constellation"],"blind":"big","goal":13500},
+{"ante":5,"round":10,"cash":68,"offer":null,"left":1,"right":0,"plans":[["reroll",63,57,4,0.56108597],["next_round",68,68,4,0.55700966]],"jokers":["j_burglar","j_raised_fist","j_blue_joker","j_credit_card","j_constellation"],"blind":"small","goal":25000},
+{"ante":5,"round":11,"cash":65,"offer":"c_star","left":1,"right":1,"plans":[["reroll",59,44,4,0.44452384],["buy",62,41,4,0.45972119],["next_round",65,65,4,0.43802189]],"jokers":["j_burglar","j_raised_fist","j_blue_joker","j_credit_card","j_constellation"],"blind":"big","goal":37500},
+{"ante":5,"round":12,"cash":64,"offer":null,"left":0,"right":0,"plans":[["reroll",59,53,3,0.79279515],["next_round",64,64,3,0.77379055]],"jokers":["j_burglar","j_raised_fist","j_stuntman","j_egg","j_constellation"],"blind":"bl_arm","goal":50000},
+{"ante":6,"round":13,"cash":62,"offer":null,"left":0,"right":0,"plans":[["reroll",57,45,2,0.58447935],["next_round",62,62,2,0.57748091]],"jokers":["j_burglar","j_raised_fist","j_stuntman","j_egg","j_constellation"],"blind":"small","goal":60000},
+{"ante":3,"round":6,"cash":28,"offer":"c_sun","left":0,"right":1,"plans":[["buy",25,25,4,0.46833107],["reroll",23,20,2,0.47817383],["next_round",28,28,3,0.47144283]],"jokers":["j_walkie_talkie","j_raised_fist","j_flower_pot"],"blind":"small","goal":3200},
+{"ante":3,"round":7,"cash":30,"offer":"p_arcana_normal","left":0,"right":1,"plans":[["buy",26,36,4,0.47346424],["reroll",25,36,4,0.48252668]],"jokers":["j_walkie_talkie","j_raised_fist","j_flower_pot"],"blind":"big","goal":4800},
+{"ante":3,"round":8,"cash":41,"offer":"p_arcana_jumbo","left":0,"right":0,"plans":[["buy",35,19,3,0.44299109],["reroll",36,19,3,0.44122282]],"jokers":["j_walkie_talkie","j_raised_fist","j_odd_todd","j_flower_pot"],"blind":"bl_wall","goal":12800},
+{"ante":4,"round":9,"cash":31,"offer":"p_arcana_jumbo","left":0,"right":1,"plans":[["buy",25,23,2,0.40040737],["reroll",26,20,2,0.40361492]],"jokers":["j_walkie_talkie","j_half","j_odd_todd","j_flower_pot"],"blind":"small","goal":9000},
+{"ante":4,"round":10,"cash":41,"offer":"p_standard_normal","left":0,"right":1,"plans":[["buy",37,24,1,0.44131986],["reroll",36,24,1,0.44824699]],"jokers":["j_walkie_talkie","j_half","j_fortune_teller","j_odd_todd","j_flower_pot"],"blind":"big","goal":13500},
+{"ante":4,"round":11,"cash":26,"offer":"c_chariot","left":1,"right":1,"plans":[["reroll",19,19,0,0.33289817],["buy",23,16,0,0.33486981],["next_round",26,26,0,0.31075124]],"jokers":["j_fortune_teller","j_even_steven","j_odd_todd","j_clever","j_flower_pot"],"blind":"bl_tooth","goal":18000},
+{"ante":3,"round":5,"cash":44,"offer":"v_hone","left":1,"right":1,"plans":[["buy",34,34,4,0.66190909],["next_round",44,44,4,0.6757661],["reroll",39,30,4,0.66817774]],"jokers":["j_shoot_the_moon","j_green_joker","j_blue_joker","j_blue_joker","j_blackboard"],"blind":"small","goal":3200},
+{"ante":3,"round":6,"cash":34,"offer":"c_venus","left":1,"right":1,"plans":[["buy",31,31,4,0.65065043],["next_round",34,34,4,0.6689876],["reroll",29,29,4,0.65444332]],"jokers":["j_green_joker","j_swashbuckler","j_blue_joker","j_blue_joker","j_blackboard"],"blind":"big","goal":4800},
+{"ante":3,"round":7,"cash":39,"offer":null,"left":0,"right":0,"plans":[["next_round",39,39,4,0.66661058],["reroll",34,31,4,0.65388285]],"jokers":["j_green_joker","j_swashbuckler","j_blue_joker","j_blue_joker","j_blackboard"],"blind":"bl_pillar","goal":6400},
+{"ante":4,"round":8,"cash":49,"offer":null,"left":0,"right":0,"plans":[["next_round",49,49,4,0.63328558],["reroll",44,44,4,0.62978669]],"jokers":["j_green_joker","j_swashbuckler","j_blue_joker","j_blue_joker","j_blackboard"],"blind":"small","goal":9000},
+{"ante":4,"round":9,"cash":90,"offer":null,"left":1,"right":1,"plans":[["reroll",85,85,4,0.56216074],["next_round",90,90,4,0.56289889]],"jokers":["j_green_joker","j_swashbuckler","j_blue_joker","j_blue_joker","j_blackboard"],"blind":"bl_mark","goal":18000},
+{"ante":5,"round":10,"cash":77,"offer":"p_celestial_normal","left":0,"right":0,"plans":[["buy",73,62,4,0.46986096],["reroll",72,62,4,0.46874975]],"jokers":["j_green_joker","j_swashbuckler","j_blue_joker","j_blue_joker","j_blackboard"],"blind":"small","goal":25000},
+{"ante":5,"round":11,"cash":60,"offer":null,"left":1,"right":1,"plans":[["reroll",55,49,4,0.51269708],["next_round",60,60,4,0.51782574]],"jokers":["j_green_joker","j_swashbuckler","j_blue_joker","j_blue_joker","j_blackboard"],"blind":"big","goal":37500},
+{"ante":5,"round":12,"cash":36,"offer":"c_chariot","left":0,"right":0,"plans":[["buy",33,33,4,0.5155246],["reroll",31,31,4,0.48852539]],"jokers":["j_blackboard","j_green_joker","j_blue_joker","j_blue_joker","j_brainstorm"],"blind":"bl_goad","goal":50000},
+{"ante":6,"round":13,"cash":43,"offer":null,"left":0,"right":0,"plans":[["reroll",38,35,4,0.56277287],["next_round",43,43,4,0.55197727]],"jokers":["j_blackboard","j_green_joker","j_brainstorm","j_blue_joker","j_blue_joker"],"blind":"small","goal":60000},
+{"ante":4,"round":7,"cash":28,"offer":null,"left":1,"right":0,"plans":[["reroll",23,23,4,0.44196372],["next_round",28,28,4,0.42643102]],"jokers":["j_mystic_summit","j_popcorn","j_wee","j_odd_todd"],"blind":"small","goal":9000},
+{"ante":4,"round":8,"cash":26,"offer":"j_zany","left":0,"right":0,"plans":[["buy",22,18,4,0.33566561],["reroll",21,12,4,0.32416714]],"jokers":["j_mystic_summit","j_popcorn","j_wee","j_odd_todd"],"blind":"big","goal":13500},
+{"ante":4,"round":9,"cash":25,"offer":"p_arcana_jumbo","left":0,"right":0,"plans":[["buy",19,14,4,0.24628848],["reroll",20,6,4,0.21525942]],"jokers":["j_mystic_summit","j_zany","j_wee","j_odd_todd"],"blind":"bl_house","goal":18000},
+{"ante":5,"round":10,"cash":32,"offer":"p_celestial_jumbo","left":0,"right":0,"plans":[["buy",26,16,4,0.22041503],["reroll",27,16,4,0.21872062]],"jokers":["j_wee","j_mystic_summit","j_zany","j_ice_cream","j_brainstorm"],"blind":"small","goal":25000},
+{"ante":5,"round":11,"cash":21,"offer":"p_celestial_jumbo","left":0,"right":0,"plans":[["buy",15,6,4,0.1347864],["reroll",16,6,4,0.13283802]],"jokers":["j_wee","j_mystic_summit","j_stuntman","j_ice_cream","j_brainstorm"],"blind":"big","goal":37500},
+{"ante":5,"round":12,"cash":7,"offer":"p_arcana_normal","left":0,"right":1,"plans":[["buy",3,3,3,0.08380762],["reroll",2,2,3,0.10133929],["next_round",7,7,3,0.09128406]],"jokers":["j_wee","j_mystic_summit","j_onyx_agate","j_stuntman","j_brainstorm"],"blind":"bl_goad","goal":50000},
+{"ante":6,"round":14,"cash":33,"offer":"p_celestial_jumbo","left":1,"right":0,"plans":[["reroll",28,4,1,0.14260211],["buy",27,4,1,0.14075534]],"jokers":["j_onyx_agate","j_mystic_summit","j_stuntman","j_ramen"],"blind":"big","goal":90000},
+{"ante":6,"round":15,"cash":8,"offer":"p_arcana_normal","left":0,"right":0,"plans":[["reroll",3,0,0,0.13040345],["buy",4,3,0,0.10285981]],"jokers":["j_mystic_summit","j_abstract","j_misprint","j_ramen"],"blind":"bl_tooth","goal":120000},
+{"ante":3,"round":6,"cash":27,"offer":"p_celestial_normal","left":1,"right":0,"plans":[["reroll",22,15,4,0.45683411],["buy",23,23,4,0.43812508],["next_round",27,27,4,0.440115]],"jokers":["j_even_steven","j_todo_list","j_odd_todd","j_hologram"],"blind":"small","goal":3200},
+{"ante":3,"round":8,"cash":58,"offer":null,"left":0,"right":0,"plans":[["reroll",53,44,4,0.57361072],["next_round",58,58,4,0.56453431]],"jokers":["j_even_steven","j_mystic_summit","j_odd_todd","j_square","j_hologram"],"blind":"bl_mark","goal":6400},
+{"ante":4,"round":9,"cash":54,"offer":"v_hone","left":2,"right":1,"plans":[["buy",44,39,4,0.48049393],["reroll",49,39,4,0.51805322],["next_round",54,54,4,0.51312641]],"jokers":["j_even_steven","j_mystic_summit","j_odd_todd","j_square","j_hologram"],"blind":"small","goal":9000},
+{"ante":4,"round":10,"cash":47,"offer":"p_celestial_normal","left":0,"right":1,"plans":[["buy",43,32,4,0.43810543],["reroll",42,32,4,0.44613873]],"jokers":["j_even_steven","j_mystic_summit","j_odd_todd","j_square","j_hologram"],"blind":"big","goal":13500},
+{"ante":4,"round":11,"cash":32,"offer":null,"left":1,"right":0,"plans":[["reroll",27,27,3,0.45428898],["next_round",32,32,3,0.44774866]],"jokers":["j_even_steven","j_mystic_summit","j_odd_todd","j_square","j_hologram"],"blind":"bl_needle","goal":9000},
+{"ante":5,"round":12,"cash":33,"offer":"p_buffoon_normal","left":0,"right":0,"plans":[["buy",29,23,2,0.23712392],["reroll",28,23,2,0.23712256]],"jokers":["j_even_steven","j_mystic_summit","j_odd_todd","j_square","j_hologram"],"blind":"small","goal":25000},
+{"ante":5,"round":13,"cash":26,"offer":"p_celestial_normal","left":0,"right":0,"plans":[["buy",22,13,1,0.20036642],["reroll",21,10,1,0.19848557],["next_round",26,26,1,0.17404295]],"jokers":["j_even_steven","j_mystic_summit","j_abstract","j_square","j_hologram"],"blind":"big","goal":37500},
+{"ante":5,"round":14,"cash":16,"offer":"p_arcana_jumbo","left":0,"right":0,"plans":[["buy",10,4,0,0.2121054],["reroll",11,2,2,0.19544328]],"jokers":["j_even_steven","j_mystic_summit","j_abstract","j_square","j_hologram"],"blind":"bl_plant","goal":50000},
+{"ante":3,"round":5,"cash":45,"offer":"p_celestial_jumbo","left":0,"right":1,"plans":[["buy",41,28,4,0.58844206],["reroll",40,32,4,0.59209841]],"jokers":["j_joker","j_burglar","j_turtle_bean","j_trio"],"blind":"small","goal":3200},
+{"ante":3,"round":6,"cash":30,"offer":null,"left":1,"right":1,"plans":[["reroll",25,24,4,0.53680636],["next_round",30,30,4,0.54513161]],"jokers":["j_joker","j_burglar","j_astronomer","j_juggler","j_trio"],"blind":"big","goal":4800},
+{"ante":4,"round":8,"cash":29,"offer":null,"left":0,"right":1,"plans":[["next_round",29,29,4,0.51828716],["reroll",24,21,1,0.52776659]],"jokers":["j_red_card","j_popcorn","j_burglar","j_juggler","j_trio"],"blind":"small","goal":9000},
+{"ante":4,"round":10,"cash":40,"offer":"p_standard_normal","left":0,"right":0,"plans":[["buy",37,20,2,0.43799555],["reroll",35,20,2,0.42862451]],"jokers":["j_red_card","j_supernova","j_burglar","j_juggler","j_trio"],"blind":"bl_eye","goal":18000},
+{"ante":5,"round":11,"cash":27,"offer":null,"left":0,"right":1,"plans":[["next_round",27,27,1,0.46779963],["reroll",22,22,1,0.47874066]],"jokers":["j_red_card","j_supernova","j_burglar","j_trio"],"blind":"small","goal":25000},
+{"ante":5,"round":12,"cash":30,"offer":null,"left":1,"right":1,"plans":[["reroll",25,21,0,0.43032179],["next_round",30,30,0,0.44137348]],"jokers":["j_red_card","j_supernova","j_burglar","j_trio"],"blind":"big","goal":37500},
+{"ante":3,"round":6,"cash":28,"offer":"p_arcana_normal","left":2,"right":1,"plans":[["buy",24,24,4,0.51893194],["reroll",23,20,4,0.53561578],["next_round",28,28,4,0.5281012]],"jokers":["j_scholar","j_gluttenous_joker","j_greedy_joker","j_ice_cream"],"blind":"small","goal":3200},
+{"ante":3,"round":7,"cash":34,"offer":"p_celestial_jumbo","left":0,"right":1,"plans":[["buy",28,16,4,0.44816298],["reroll",29,25,3,0.45032378]],"jokers":["j_scholar","j_gluttenous_joker","j_greedy_joker","j_ice_cream"],"blind":"bl_head","goal":6400},
+{"ante":4,"round":8,"cash":43,"offer":"p_buffoon_normal","left":0,"right":1,"plans":[["buy",39,23,4,0.46362011],["reroll",38,23,4,0.47267539]],"jokers":["j_scholar","j_gluttenous_joker","j_greedy_joker","j_swashbuckler","j_ice_cream"],"blind":"small","goal":9000},
+{"ante":4,"round":10,"cash":21,"offer":"p_celestial_jumbo","left":2,"right":2,"plans":[["reroll",15,1,2,0.22003829],["next_round",21,21,0,0.2187175],["buy",15,5,0,0.23067036]],"jokers":["j_scholar","j_greedy_joker","j_swashbuckler","j_bootstraps","j_ice_cream"],"blind":"bl_needle","goal":9000},
+{"ante":3,"round":5,"cash":40,"offer":null,"left":1,"right":0,"plans":[["reroll",36,25,4,0.57972131],["next_round",40,40,4,0.57669869]],"jokers":["j_raised_fist","j_popcorn","j_rough_gem","j_business"],"blind":"small","goal":3200},
+{"ante":3,"round":6,"cash":34,"offer":"p_celestial_normal","left":0,"right":1,"plans":[["buy",30,23,4,0.53791284],["reroll",31,27,4,0.55031151]],"jokers":["j_raised_fist","j_popcorn","j_rough_gem","j_business","j_riff_raff"],"blind":"big","goal":4800},
+{"ante":3,"round":7,"cash":40,"offer":"p_buffoon_normal","left":0,"right":1,"plans":[["buy",36,30,4,0.53141821],["reroll",37,30,4,0.53789175]],"jokers":["j_raised_fist","j_popcorn","j_smiley","j_riff_raff","j_photograph"],"blind":"bl_tooth","goal":6400},
+{"ante":4,"round":9,"cash":22,"offer":"p_arcana_normal","left":1,"right":1,"plans":[["buy",18,18,4,0.67894664],["next_round",22,22,4,0.69170192]],"jokers":["j_raised_fist","j_smiley","j_hanging_chad","j_stuntman","j_chaos"],"blind":"big","goal":13500},
+{"ante":4,"round":10,"cash":36,"offer":null,"left":0,"right":0,"plans":[["next_round",36,36,4,0.69171362],["reroll",33,36,4,0.67450828]],"jokers":["j_raised_fist","j_smiley","j_hanging_chad","j_stuntman","j_chaos"],"blind":"bl_manacle","goal":18000},
+{"ante":5,"round":11,"cash":33,"offer":null,"left":1,"right":1,"plans":[["reroll",30,30,4,0.59707081],["next_round",33,33,4,0.59963023]],"jokers":["j_raised_fist","j_smiley","j_hanging_chad","j_stuntman","j_chaos"],"blind":"small","goal":25000},
+{"ante":5,"round":12,"cash":24,"offer":null,"left":0,"right":1,"plans":[["next_round",24,24,3,0.59663777],["reroll",21,21,3,0.60334924]],"jokers":["j_raised_fist","j_smiley","j_hanging_chad","j_stuntman","j_chaos"],"blind":"big","goal":37500},
+{"ante":5,"round":13,"cash":32,"offer":"p_arcana_normal","left":1,"right":1,"plans":[["reroll",29,6,2,0.09745794],["buy",28,9,2,0.10393652]],"jokers":["j_raised_fist","j_smiley","j_hanging_chad","j_chaos"],"blind":"bl_plant","goal":50000},
+{"ante":6,"round":14,"cash":13,"offer":"p_buffoon_normal","left":1,"right":1,"plans":[["buy",9,5,1,0.15693824],["reroll",10,5,1,0.16251106]],"jokers":["j_raised_fist","j_hanging_chad","j_scholar","j_walkie_talkie","j_blackboard"],"blind":"small","goal":60000},
+{"ante":3,"round":5,"cash":28,"offer":null,"left":1,"right":0,"plans":[["reroll",23,15,4,0.50696661],["next_round",28,28,4,0.49977832]],"jokers":["j_erosion","j_joker","j_abstract"],"blind":"small","goal":3200},
+{"ante":3,"round":6,"cash":25,"offer":null,"left":0,"right":0,"plans":[["next_round",25,25,4,0.50516391],["reroll",20,16,4,0.50285371]],"jokers":["j_erosion","j_joker","j_abstract","j_ice_cream"],"blind":"bl_manacle","goal":6400},
+{"ante":4,"round":7,"cash":51,"offer":"v_seed_money","left":0,"right":0,"plans":[["reroll",46,20,4,0.58444836],["buy",41,25,4,0.55731112]],"jokers":["j_erosion","j_joker","j_abstract","j_ice_cream"],"blind":"small","goal":9000},
+{"ante":4,"round":9,"cash":31,"offer":"p_standard_jumbo","left":0,"right":1,"plans":[["buy",25,19,4,0.42215489],["reroll",26,17,4,0.42476172]],"jokers":["j_erosion","j_joker","j_ice_cream","j_gros_michel","j_matador"],"blind":"bl_plant","goal":18000},
+{"ante":5,"round":10,"cash":41,"offer":"c_chariot","left":0,"right":0,"plans":[["buy",38,28,3,0.28662963],["reroll",34,31,3,0.26117975]],"jokers":["j_joker","j_ice_cream","j_gros_michel","j_matador","j_scary_face"],"blind":"small","goal":25000},
+{"ante":5,"round":11,"cash":53,"offer":"p_standard_normal","left":1,"right":0,"plans":[["reroll",48,20,2,0.45080197],["buy",49,20,2,0.44876678]],"jokers":["j_ice_cream","j_gros_michel","j_matador","j_mystic_summit","j_stuntman"],"blind":"bl_head","goal":50000},
+{"ante":6,"round":12,"cash":26,"offer":null,"left":0,"right":0,"plans":[["reroll",21,17,1,0.22852814],["next_round",26,26,1,0.20121602]],"jokers":["j_ice_cream","j_matador","j_mystic_summit","j_half","j_stuntman"],"blind":"small","goal":60000},
+{"ante":6,"round":13,"cash":10,"offer":"p_spectral_normal","left":1,"right":1,"plans":[["buy",6,5,0,0.1004378],["reroll",5,5,0,0.125735],["next_round",10,10,0,0.08298511]],"jokers":["j_ice_cream","j_matador","j_mystic_summit","j_half","j_stuntman"],"blind":"big","goal":90000},
+{"ante":3,"round":5,"cash":24,"offer":"c_judgement","left":0,"right":1,"plans":[["buy",21,21,4,0.57261132],["next_round",24,24,4,0.5777208]],"jokers":["j_green_joker","j_gros_michel","j_hanging_chad","j_credit_card"],"blind":"small","goal":3200},
+{"ante":3,"round":6,"cash":26,"offer":"c_mercury","left":1,"right":1,"plans":[["buy",23,23,4,0.5189747],["next_round",26,26,4,0.5307661]],"jokers":["j_green_joker","j_gros_michel","j_hanging_chad","j_credit_card","j_luchador"],"blind":"big","goal":4800},
+{"ante":3,"round":7,"cash":32,"offer":"c_tower","left":1,"right":1,"plans":[["reroll",27,22,4,0.43713023],["buy",29,19,4,0.457698]],"jokers":["j_green_joker","j_hanging_chad","j_credit_card","j_luchador"],"blind":"bl_goad","goal":6400},
+{"ante":4,"round":8,"cash":26,"offer":"c_devil","left":0,"right":2,"plans":[["buy",23,23,4,0.47577413],["next_round",26,26,4,0.47544915],["reroll",21,21,4,0.48802591]],"jokers":["j_green_joker","j_hanging_chad","j_credit_card","j_luchador","j_ice_cream"],"blind":"small","goal":9000},
+{"ante":4,"round":9,"cash":28,"offer":"p_arcana_normal","left":2,"right":0,"plans":[["reroll",23,20,3,0.44842274],["buy",24,24,4,0.41567398],["next_round",28,28,4,0.43050143]],"jokers":["j_green_joker","j_hanging_chad","j_credit_card","j_luchador","j_ice_cream"],"blind":"big","goal":13500},
+{"ante":4,"round":10,"cash":28,"offer":"p_standard_normal","left":0,"right":1,"plans":[["buy",24,19,2,0.36810549],["reroll",23,19,2,0.38759828]],"jokers":["j_green_joker","j_hanging_chad","j_credit_card","j_luchador","j_ice_cream"],"blind":"bl_arm","goal":18000},
+{"ante":5,"round":11,"cash":27,"offer":"p_arcana_normal","left":0,"right":1,"plans":[["buy",23,18,1,0.25502788],["reroll",22,18,1,0.26870767]],"jokers":["j_green_joker","j_hanging_chad","j_credit_card","j_ice_cream","j_splash"],"blind":"small","goal":25000},
+{"ante":5,"round":12,"cash":18,"offer":"c_emperor","left":0,"right":0,"plans":[["buy",15,4,0,0.0996452],["reroll",13,1,0,0.09563764]],"jokers":["j_green_joker","j_hanging_chad","j_credit_card","j_ice_cream","j_splash"],"blind":"big","goal":37500},
+{"ante":3,"round":6,"cash":28,"offer":"p_arcana_normal","left":1,"right":1,"plans":[["buy",24,19,0,0.44849822],["next_round",28,28,0,0.46145113]],"jokers":["j_supernova","j_smiley","j_ice_cream","j_chaos","j_mail"],"blind":"big","goal":4800}
+]</script>
+<script>
+"use strict";
+const rows=JSON.parse(document.getElementById("cases-data").textContent);
+const $=id=>document.getElementById(id);
+let zh=navigator.language.toLowerCase().startsWith('zh'), number=58, group=0, picked=-1, ids=[];
+const t=(en,cn)=>zh?cn:en;
+const fmt=n=>String(n).padStart(3,'0');
+function word(key){return ({next_round:t('Leave','离店'),buy:t('Buy or swap','购买或换购'),reroll:t('Reroll','刷新商店')})[key]}
+const names={"j_walkie_talkie":["Walkie Talkie","对讲机"],"j_ride_the_bus":["Ride the Bus","搭乘巴士"],"j_banner":["Banner","旗帜"],"bl_flint":["The Flint","燧石"],"p_celestial_mega":["Mega Celestial Pack","超级天体包"],"small":["Small Blind","小盲注"],"v_grabber":["Grabber","抓手"],"j_greedy_joker":["Greedy Joker","贪婪小丑"],"bl_psychic":["The Psychic","灵媒"],"p_arcana_normal":["Arcana Pack","秘术包"],"big":["Big Blind","大盲注"],"j_gros_michel":["Gros Michel","大麦克香蕉"],"j_abstract":["Abstract Joker","抽象小丑"],"bl_goad":["The Goad","挑衅"],"p_celestial_normal":["Celestial Pack","天体包"],"j_scary_face":["Scary Face","恐怖面孔"],"j_astronomer":["Astronomer","天文学家"],"j_acrobat":["Acrobat","杂技演员"],"j_splash":["Splash","飞溅"],"j_swashbuckler":["Swashbuckler","侠盗"],"j_pareidolia":["Pareidolia","幻视"],"v_telescope":["Telescope","望远镜"],"j_lusty_joker":["Lusty Joker","色欲小丑"],"j_blue_joker":["Blue Joker","蓝色小丑"],"j_juggler":["Juggler","杂耍师"],"p_spectral_normal":["Spectral Pack","幻灵包"],"j_odd_todd":["Odd Todd","奇数托德"],"p_arcana_mega":["Mega Arcana Pack","超级秘术包"],"c_high_priestess":["The High Priestess","女祭司"],"j_stuntman":["Stuntman","特技演员"],"bl_water":["The Water","水"],"j_photograph":["Photograph","照片"],"j_hanging_chad":["Hanging Chad","未断选票"],"j_wrathful_joker":["Wrathful Joker","愤怒小丑"],"bl_wall":["The Wall","围墙"],"p_buffoon_normal":["Buffoon Pack","小丑包"],"j_selzer":["Seltzer","苏打水"],"j_supernova":["Supernova","超新星"],"j_burnt":["Burnt Joker","烧焦小丑"],"j_gift":["Gift Card","礼品卡"],"j_crafty":["Crafty Joker","精明小丑"],"j_hologram":["Hologram","全息影像"],"v_wasteful":["Wasteful","常弃常新"],"bl_head":["The Head","头部"],"bl_mark":["The Mark","标记"],"j_scholar":["Scholar","学者"],"p_buffoon_mega":["Mega Buffoon Pack","超级小丑包"],"j_green_joker":["Green Joker","绿色小丑"],"j_shortcut":["Shortcut","捷径"],"j_ice_cream":["Ice Cream","冰淇淋"],"j_droll":["Droll Joker","滑稽小丑"],"bl_fish":["The Fish","鱼"],"p_buffoon_jumbo":["Jumbo Buffoon Pack","巨型小丑包"],"j_card_sharp":["Card Sharp","老千小丑"],"j_seeing_double":["Seeing Double","重影"],"j_four_fingers":["Four Fingers","四指"],"j_clever":["Clever Joker","聪敏小丑"],"c_judgement":["Judgement","审判"],"j_raised_fist":["Raised Fist","致胜之拳"],"j_constellation":["Constellation","星座"],"bl_club":["The Club","梅花"],"c_justice":["Justice","正义"],"j_mystic_summit":["Mystic Summit","神秘之峰"],"p_standard_jumbo":["Jumbo Standard Pack","巨型标准包"],"bl_plant":["The Plant","植物"],"j_jolly":["Jolly Joker","开心小丑"],"j_burglar":["Burglar","窃贼"],"j_wee":["Wee Joker","小小丑"],"j_red_card":["Red Card","红牌"],"bl_wheel":["The Wheel","车轮"],"p_standard_normal":["Standard Pack","标准包"],"j_rocket":["Rocket","火箭"],"j_certificate":["Certificate","证书"],"c_moon":["The Moon","月亮"],"bl_eye":["The Eye","眼睛"],"j_misprint":["Misprint","印错小丑"],"j_cloud_9":["Cloud 9","9霄云外"],"bl_arm":["The Arm","手臂"],"j_duo":["The Duo","二重奏"],"j_fortune_teller":["Fortune Teller","占卜师"],"j_riff_raff":["Riff-Raff","乌合之众"],"j_crazy":["Crazy Joker","狂野小丑"],"j_blueprint":["Blueprint","蓝图"],"j_faceless":["Faceless Joker","无面小丑"],"j_golden":["Golden Joker","黄金小丑"],"j_hack":["Hack","烂脱口秀演员"],"p_arcana_jumbo":["Jumbo Arcana Pack","巨型秘术包"],"j_business":["Business Card","名片"],"j_vampire":["Vampire","吸血鬼"],"j_credit_card":["Credit Card","信用卡"],"j_8_ball":["8 Ball","八号球"],"j_mad":["Mad Joker","疯狂小丑"],"j_trousers":["Spare Trousers","备用裤子"],"bl_hook":["The Hook","钩子"],"j_bloodstone":["Bloodstone","血石"],"c_wheel_of_fortune":["The Wheel of Fortune","命运之轮"],"j_half":["Half Joker","半张小丑"],"c_mars":["Mars","火星"],"j_madness":["Madness","疯狂"],"c_mercury":["Mercury","水星"],"j_mail":["Mail-In Rebate","邮件回扣"],"j_zany":["Zany Joker","古怪小丑"],"bl_mouth":["The Mouth","嘴巴"],"bl_house":["The House","房屋"],"bl_manacle":["The Manacle","镣铐"],"j_chaos":["Chaos the Clown","混沌小丑"],"p_celestial_jumbo":["Jumbo Celestial Pack","巨型天体包"],"j_popcorn":["Popcorn","爆米花"],"j_blackboard":["Blackboard","黑板"],"c_pluto":["Pluto","冥王星"],"bl_pillar":["The Pillar","支柱"],"j_caino":["Canio","卡尼奥"],"j_devious":["Devious Joker","阴险小丑"],"j_onyx_agate":["Onyx Agate","缟玛瑙"],"j_joker":["Joker","小丑"],"j_bootstraps":["Bootstraps","提靴带"],"bl_needle":["The Needle","针"],"c_uranus":["Uranus","天王星"],"j_steel_joker":["Steel Joker","钢铁小丑"],"j_reserved_parking":["Reserved Parking","私人车位"],"j_square":["Square Joker","方形小丑"],"j_drivers_license":["Driver's License","驾驶执照"],"c_emperor":["The Emperor","皇帝"],"j_perkeo":["Perkeo","帕奇欧"],"j_fibonacci":["Fibonacci","斐波那契"],"p_standard_mega":["Mega Standard Pack","超级标准包"],"j_stencil":["Joker Stencil","模具小丑"],"j_gluttenous_joker":["Gluttonous Joker","暴食小丑"],"j_turtle_bean":["Turtle Bean","黑龟豆"],"bl_tooth":["The Tooth","牙齿"],"bl_window":["The Window","窗口"],"c_world":["The World","世界"],"j_brainstorm":["Brainstorm","头脑风暴"],"j_even_steven":["Even Steven","偶数史蒂文"],"c_jupiter":["Jupiter","木星"],"j_egg":["Egg","鸡蛋"],"j_troubadour":["Troubadour","游吟诗人"],"j_ancient":["Ancient Joker","古老小丑"],"j_shoot_the_moon":["Shoot the Moon","射月"],"j_delayed_grat":["Delayed Gratification","延迟满足"],"j_arrowhead":["Arrowhead","箭头"],"j_superposition":["Superposition","叠加态"],"v_observatory":["Observatory","天文台"],"c_tower":["The Tower","塔"],"j_baseball":["Baseball Card","棒球卡"],"c_strength":["Strength","力量"],"c_saturn":["Saturn","土星"],"c_chariot":["The Chariot","战车"],"c_earth":["Earth","地球"],"v_directors_cut":["Director's Cut","导演剪辑版"],"c_star":["The Star","星星"],"j_flower_pot":["Flower Pot","花盆"],"c_sun":["The Sun","太阳"],"v_hone":["Hone","打磨"],"c_venus":["Venus","金星"],"j_ramen":["Ramen","拉面"],"j_todo_list":["To Do List","待办清单"],"j_trio":["The Trio","三重奏"],"j_rough_gem":["Rough Gem","璞玉"],"j_smiley":["Smiley Face","微笑表情"],"j_erosion":["Erosion","侵蚀"],"v_seed_money":["Seed Money","种子基金"],"j_matador":["Matador","斗牛士"],"j_luchador":["Luchador","摔跤手"],"c_devil":["The Devil","恶魔"]};
+function offerName(x){return names[x][zh?1:0]}
+function elem(tag,text,cls){
+ const item=document.createElement(tag); if(text!==null)item.textContent=text; if(cls)item.className=cls; return item
+}
+function line(a,b){const div=elem('div',null,'between');div.append(a,b);return div}
+function switchCase(n){number=n;picked=-1;draw()}
+function draw(){
+ document.documentElement.lang=zh?'zh-CN':'en';
+ $('lang').textContent=t('简体中文','English');
+ $('label').textContent=t('Show','查看');
+ const filters=[r=>true,r=>r.left!==r.right,r=>new Set(r.plans.map(p=>Number(p[3]===4))).size>1,r=>r.cash===25];
+ const categories=[t('All shops','全部商店'),t('Models disagree','两版选择不同'),t('Four-blind outcome differs','能否通过四盲有差别'),t('Exactly $25','$25 余额')];
+ $('filter').replaceChildren(...categories.map((text,i)=>new Option(text+' · '+rows.filter(filters[i]).length,i)));
+ $('filter').value=group;
+ ids=rows.map((r,i)=>i+1).filter(n=>filters[group](rows[n-1]));
+ if(!ids.includes(number)){number=ids[0];picked=-1}
+ $('cases').replaceChildren(...ids.map(n=>new Option(t('Shop ','商店 ')+fmt(n),n)));$('cases').value=number;
+ $('cases').setAttribute('aria-label',t('Shop number','商店编号'));
+ $('prev').setAttribute('aria-label',t('Previous case','上一例'));$('next').setAttribute('aria-label',t('Next case','下一例'));
+ const r=rows[number-1];
+ $('stage').textContent=t('ANTE '+r.ante+'  /  ROUND '+r.round,'第 '+r.ante+' 底注  /  第 '+r.round+' 回合');
+ $('cashLabel').textContent=t('Balance','持有现金');$('cash').textContent='$'+r.cash;
+ const has=r.plans.find(v=>v[0]==='reroll');
+ $('headline').textContent=has?t('Would you pay $'+(r.cash-has[1])+' to reroll?','你会花 $'+(r.cash-has[1])+' 刷新吗？'):t('Buy now or walk away?','现在买，还是直接离开？');
+ $('facts').textContent=t('Next up · ','下一盲 · ')+offerName(r.blind)+'  '+r.goal.toLocaleString('en-US')+t(' points   /   Jokers · ',' 分   /   小丑 · ')+(r.jokers.map(offerName).join(t(', ','、'))||t('None','无'));
+ $('prompt').textContent=t('Pick an action to reveal the recorded routes.','先选一个动作，再看两版 AI 选了什么、各过了几盲。');
+ $('options').replaceChildren();
+ r.plans.forEach(([action,cash],i)=>{
+ const button=elem('button',null,'option'+(i===picked?' active':''));
+ button.setAttribute('aria-pressed',String(i===picked));
+ button.append(line(elem('b',action==='buy'?offerName(r.offer):word(action)),elem('span','↗','arrow')));
+ const label=action==='buy'?t('Buy or swap · ','购买或换购 · '):'';
+ button.append(elem('small',label+t('$'+cash+' after this action','操作后剩 $'+cash)));
+ button.onclick=()=>{picked=i; draw();$('options').children[i].focus({preventScroll:true})};$('options').append(button);
+ });
+ $('branch').hidden=picked<0;
+ $('routes').replaceChildren();
+ if(picked>=0){
+ $('question').textContent=t('How far did each route get?','每条路线接下来过了几盲？');
+ r.plans.forEach(([action,now,exit,passed,score],i)=>{
+ const div=elem('div',null,'route'+(picked===i?' picked':''));
+ div.append(line(elem('b',word(action)),elem('b',passed+' / 4')));
+ const model=elem('div',null,'model');
+ if(i===picked)model.append(elem('span',t('Your pick','你的选择'),'badge mine'));
+ if(i===r.left)model.append(elem('span','R31','badge'));
+ if(i===r.right)model.append(elem('span','R32','badge'));
+ div.append(model);
+ const blocks=elem('div',null,'out');blocks.setAttribute('aria-hidden','true');
+ for(let k=0;k<4;k++)blocks.append(elem('i',null,k<passed?'hit':''));div.append(blocks);
+ div.append(elem('p',t('Left with $'+exit+' · R32 score '+score.toFixed(4),'离店剩 $'+exit+' · R32 评分 '+score.toFixed(4)),'details'));
+ $('routes').append(div);
+ });
+ $('hint').textContent=t('R26 played on after each first action. Each bar tracks one recorded route for up to four blinds. A score ranks options within a shop.','每条路线的第一步不同，随后都由 R26 接手。每条只观察一次，最多跟踪四盲。模型评分用于同店排序。');
+ }
+ $('method').replaceChildren(elem('b',t('About these cases. ','数据说明　')),document.createTextNode(t('286 held-out shop decisions from 46 runs. R31 and R32 disagreed 119 times. The separate 100-seed test measured full runs on Red Deck, Gold Stake. R32 won 14, R25 won 17.','286 个验证商店来自 46 局，R31 与 R32 有 119 次选择不同。另用 100 个新种子测红牌金注整局胜率，R32 赢了 14 局，R25 赢了 17 局。')));
+ $('quick').replaceChildren();
+ [[58,t('$25 dilemma','$25 的选择')],[63,t('Arcana Pack','秘术包')],[206,t('Director’s Cut','导演剪辑版')]].forEach(([n,title])=>{
+  const btn=elem('button','#'+fmt(n)+'  '+title,number===n?'current':'');
+  btn.onclick=()=>{group=0;switchCase(n)};$('quick').append(btn)
+ });
+ $('about').textContent=t('R32   /   v0.3.0   ·   Offline replay   ·   Red Deck, Gold Stake','R32   /   v0.3.0   ·   离线复盘   ·   红牌金注');
+}
+$('prev').onclick=()=>switchCase(ids[(ids.indexOf(number)+ids.length-1)%ids.length]);
+$('next').onclick=()=>switchCase(ids[(ids.indexOf(number)+1)%ids.length]);
+$('filter').onchange=e=>{group=Number(e.target.value);picked=-1;draw()};
+$('cases').onchange=e=>switchCase(Number(e.target.value));
+$('lang').onclick=()=>{zh=!zh;draw()};
+draw();
+</script>
+</body>
+</html>

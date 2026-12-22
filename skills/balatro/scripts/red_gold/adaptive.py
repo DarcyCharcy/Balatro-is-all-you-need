@@ -17,6 +17,7 @@ import portfolio
 import state_value
 import financing
 import response
+import midgame
 
 SCHEMA = 1
 SEED_GROUPS = ("R12", "R13", "R14", "R15")
@@ -610,6 +611,7 @@ class Decisions:
             mod(j).get("perishable") in ((1, 2) if typ == "SMALL" else (1,)) for j in js
         )
         f = roundstats(s, p, js)
+        f.update(midgame.features(self.w, s, self.panel, js, p))
         f.update(
             deferred=float(latent),
             small=float(typ == "SMALL"),
@@ -721,6 +723,8 @@ class Decisions:
         js = area(s, "jokers")
         a = s["ante_num"]
         f = roundstats(s, p, js)
+        stage = midgame.features(self.w, s, self.panel, js, p)
+        f.update(stage)
         roll_x = roll_features(s, refills)
         hit = logistic(dot(self.net["roll"], roll_x))
         effect = None
@@ -840,6 +844,9 @@ class Decisions:
                 score = max(score, 2.4 if left >= 4 else 0.8)
             if terminal_shop:
                 score -= 42 * closing.lost_strength(s, left, self.panel, keep)
+            if stage and fee > 0:
+                extra = 1.35 * stage["spare_cash"] + 1.80 * stage["low_margin"]
+                score += self.w["gate_search"] * extra / (1 + 0.65 * refills)
             utilities["reroll"] = score
             # A refresh replaces the displayed cards. Buying first can preserve
             # a good offer and the option to search again. Discount this option:

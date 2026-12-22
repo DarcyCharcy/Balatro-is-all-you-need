@@ -1,0 +1,23 @@
+{
+  "series": "R32",
+  "generation": 1,
+  "config": [
+    0.65,
+    0.2,
+    0.15,
+    0.01,
+    0.004
+  ],
+  "sha256": {
+    "cases.json.gz": "9249c3ae13186615d6487788597495458fe5819609dd5d47947c1e998ce5cb17",
+    "checkpoint/duel.pt": "40b5a19c445b82f915e594e05f17b0432537d7e6350b831bb6330bb40a7955f7",
+    "checkpoint/ensemble.pt": "0f54a8e77427b7e4d386d41179564c6aa8e585ba5e4a31a2accf4b3d65f1c01a",
+    "checkpoint/joint.json": "bf4f9c10848e76561143ab649dcad7ef5a1d293f9ed9acec54f9d66d1e97a3f5",
+    "checkpoint/r25.json": "026e631fa0b38be029603779285237e1eb35bc943401cfec9c4bec36c24e5a0d",
+    "checkpoint/tiny64.pt": "87fd73bdcaafee0e712297755b5c26451e9f94ba713b5c1953d027db6f6d4659",
+    "checkpoint/tree.npz": "ce190e56c33a85fda0067191c429d525d2ac1f9fa93544f0bc4ad0ee0ecb87bd",
+    "checkpoint/vocab.json": "1c639e32860b89d91e17f8d31cf4b08ad6704ed7c17c6dfc2dbd77535b0a3c8f",
+    "example.json": "725f9b094e0c5911dfd053347f8464377badeb0a2ec772d24f3248c22a7f1fb6",
+    "table.json.gz": "411576292fbb11467ff43167c6f36da1e1ec5b2fecc1164b710b4f0c4fad45f9"
+  }
+}

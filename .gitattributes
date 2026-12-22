@@ -1,2 +1,10 @@
 skills/balatro/scripts/red_gold/r22.json text eol=lf
 research/preview/*.patch text eol=lf
+*.pt binary
+*.npz binary
+*.json.gz binary
+research/r32/models/*.json text eol=lf
+research/r32/results/*.json text eol=lf
+research/r32/results/*.csv text eol=lf
+skills/balatro/scripts/r32/*.json text eol=lf
+skills/balatro/scripts/r32/checkpoint/*.json text eol=lf
