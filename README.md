@@ -1,10 +1,22 @@
 # Balatro is all you need
 
-[简体中文](README_CN.md) · [Installable skill](skills/balatro/SKILL.md) · [R32 shop model](skills/balatro/references/r32.md) · [Changelog](CHANGELOG.md) · [Releases](https://github.com/DarcyCharcy/Balatro-is-all-you-need/releases) · [MIT](LICENSE)
+[简体中文](README_CN.md) · [Installable skill](skills/balatro/SKILL.md) · [R40 shop model](skills/balatro/references/r40.md) · [R32 shop model](skills/balatro/references/r32.md) · [Changelog](CHANGELOG.md) · [Releases](https://github.com/DarcyCharcy/Balatro-is-all-you-need/releases) · [MIT](LICENSE)
 
 A Codex skill for **playing and coaching Balatro from the screen**. Show it a hand, ask what clears the blind, or let it play through a supported desktop connection. The agent reads the game. Small Python tools check the math.
 
-## R32 · You have $25. Would you reroll?
+## R40 · 75 wins in 500 Red Deck, Gold Stake runs
+
+[![R40 won 75 of 500 starts. R32 won 57. Each square is one matched start. Download the offline results.](docs/r40/cover.svg)](https://github.com/DarcyCharcy/Balatro-is-all-you-need/releases/download/v0.4.0/r40-results.html)
+
+At Ante 3 you have **$24**. Would you spend $10 on Hieroglyph for an extra Ante if it meant playing one fewer hand per round? R40 bought it in group 91 and won. R25 and R32 left the shop and both lost at Ante 6. In group 345, R40 bought the same voucher and lost. Both references won.
+
+**[Download the interactive report](https://github.com/DarcyCharcy/Balatro-is-all-you-need/releases/download/v0.4.0/r40-results.html)** and open it in a browser. Filter 500 matched starts by outcome, inspect the first different action or play eight selected shops before revealing the choices.
+
+Each frozen controller played all 500 starts in an isolated macOS Steam setup. R40 won **75/500 (15.0%)**, R32 won **57/500 (11.4%)** and R25 won **56/500 (11.2%)**. Against R32, R40 won 39 starts that R32 lost and lost 21 that R32 won. The difference was **+3.6 percentage points** with a 95% paired interval of +0.6 to +6.6 points. A full run includes later decisions and random events. An individual purchase cannot explain the entire difference.
+
+[Get v0.4.0](https://github.com/DarcyCharcy/Balatro-is-all-you-need/releases/tag/v0.4.0) · [Standalone skill ZIP](https://github.com/DarcyCharcy/Balatro-is-all-you-need/releases/download/v0.4.0/balatro-v0.4.0.zip) · [Run the R40 model](skills/balatro/references/r40.md) · [Reproduce the experiment](research/r40/README.md) · [1,500 outcomes](research/r40/results/games.csv)
+
+## Earlier release · R32 · You have $25. Would you reroll?
 
 [![R31 leaves with $25. R32 rerolls and leaves with $20. Compare both routes.](docs/r32/cover.svg)](https://github.com/DarcyCharcy/Balatro-is-all-you-need/releases/download/v0.3.0/r32-shops.html)
 
@@ -29,11 +41,11 @@ Paste this into Codex to install the standalone skill from GitHub.
 $skill-installer install https://github.com/DarcyCharcy/Balatro-is-all-you-need/tree/main/skills/balatro
 ```
 
-Start a new turn and mention `$balatro`. If it is missing from the skill picker, restart Codex. To pin this release, replace `main` with `v0.3.0`. A manual installation only needs the [balatro folder](skills/balatro) under `$CODEX_HOME/skills/`, normally `~/.codex/skills/`. Keep any existing personal version separate.
+Start a new turn and mention `$balatro`. If it is missing from the skill picker, restart Codex. To pin this release, replace `main` with `v0.4.0`. A manual installation only needs the [balatro folder](skills/balatro) under `$CODEX_HOME/skills/`, normally `~/.codex/skills/`. Keep any existing personal version separate.
 
 **Compare a shop decision**
 
-> $balatro Show me R32 shop 58. Let me choose first. Then show both recorded routes and explain what the scores mean.
+> $balatro Show me R40 shop 91. Let me choose first. Then compare the outcome with group 345 and explain why the same voucher is interesting.
 
 **Coach from an image**
 
@@ -53,6 +65,8 @@ Start a new turn and mention `$balatro`. If it is missing from the skill picker,
 |---|---|
 | Read a hand or explain a shop | A vision-capable Codex session and an image or permitted game view |
 | Compare plays, retriggers and Joker order | Python 3.9+ with the standard library |
+| Inspect R40 shops and full runs | Python 3.9+ or the downloadable HTML report |
+| Recompute R40 scores | Python 3.11+, NumPy, PyTorch and a C++17 compiler on macOS or Linux |
 | Inspect R32 shop cases | Python 3.9+ or the downloadable HTML replay |
 | Recompute R32 scores | Python 3.11+, NumPy and PyTorch. A new visible shop also needs the C++17 helper |
 | Run the optional R22 decisions offline | Python 3.9+ and a C++17 compiler on macOS or Linux |
@@ -61,6 +75,19 @@ Start a new turn and mention `$balatro`. If it is missing from the skill picker,
 | Review wins, losses and progression | Optional local SQLite log, recorded on request |
 
 The skill has no game mod, save editor, network client or bundled game assets. It does not install a background service. Live input depends on the host. The experimental Mac adapter sends one gesture to the game process at a time. Some background drags may be ignored. The agent must observe the actual order before scoring a move.
+
+## Inspect the R40 decisions
+
+From the full repository root, these commands use only Python 3.9+ and its standard library.
+
+```sh
+python3 skills/balatro/scripts/r40/shops.py case 91 --prompt en
+python3 skills/balatro/scripts/r40/shops.py case 91
+python3 skills/balatro/scripts/r40/shops.py case 345
+python3 research/r40/verify.py --shops
+```
+
+R40 compares purchases, swaps, rerolls and leaving during Antes 2–7. It changes at most one decision per shop. Follow the [inference guide](skills/balatro/references/r40.md) to keep the group 91 board fixed and change the balance from $24 to $11. The [research directory](research/r40/README.md) covers the full experiment and reproduction steps.
 
 ## Inspect the R32 decisions
 

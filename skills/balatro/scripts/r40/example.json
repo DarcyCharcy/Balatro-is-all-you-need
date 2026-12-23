@@ -1,0 +1,686 @@
+{
+  "money": 24,
+  "ante_num": 3,
+  "round_num": 6,
+  "state": "SHOP",
+  "used_vouchers": {},
+  "round": {
+    "reroll_cost": 5
+  },
+  "blinds": {
+    "big": {
+      "type": "BIG",
+      "name": "Big Blind",
+      "score": 4800,
+      "status": "DEFEATED"
+    },
+    "small": {
+      "type": "SMALL",
+      "name": "Small Blind",
+      "score": 3200,
+      "status": "DEFEATED"
+    },
+    "boss": {
+      "type": "BOSS",
+      "name": "The Goad",
+      "score": 6400,
+      "status": "UPCOMING"
+    }
+  },
+  "hands": {
+    "Flush Five": {
+      "order": 1,
+      "chips": 160,
+      "mult": 16,
+      "level": 1,
+      "played": 0,
+      "played_this_round": 0
+    },
+    "Flush House": {
+      "order": 2,
+      "chips": 140,
+      "mult": 14,
+      "level": 1,
+      "played": 0,
+      "played_this_round": 0
+    },
+    "Five of a Kind": {
+      "order": 3,
+      "chips": 120,
+      "mult": 12,
+      "level": 1,
+      "played": 0,
+      "played_this_round": 0
+    },
+    "Straight Flush": {
+      "order": 4,
+      "chips": 100,
+      "mult": 8,
+      "level": 1,
+      "played": 0,
+      "played_this_round": 0
+    },
+    "Four of a Kind": {
+      "order": 5,
+      "chips": 60,
+      "mult": 7,
+      "level": 1,
+      "played": 0,
+      "played_this_round": 0
+    },
+    "Full House": {
+      "order": 6,
+      "chips": 40,
+      "mult": 4,
+      "level": 1,
+      "played": 3,
+      "played_this_round": 0
+    },
+    "Flush": {
+      "order": 7,
+      "chips": 35,
+      "mult": 4,
+      "level": 1,
+      "played": 2,
+      "played_this_round": 0
+    },
+    "Straight": {
+      "order": 8,
+      "chips": 30,
+      "mult": 4,
+      "level": 1,
+      "played": 0,
+      "played_this_round": 0
+    },
+    "Three of a Kind": {
+      "order": 9,
+      "chips": 30,
+      "mult": 3,
+      "level": 1,
+      "played": 0,
+      "played_this_round": 0
+    },
+    "Two Pair": {
+      "order": 10,
+      "chips": 20,
+      "mult": 2,
+      "level": 1,
+      "played": 3,
+      "played_this_round": 0
+    },
+    "Pair": {
+      "order": 11,
+      "chips": 10,
+      "mult": 2,
+      "level": 1,
+      "played": 3,
+      "played_this_round": 2
+    },
+    "High Card": {
+      "order": 12,
+      "chips": 5,
+      "mult": 1,
+      "level": 1,
+      "played": 0,
+      "played_this_round": 0
+    }
+  },
+  "pillar_marks": [
+    2,
+    11,
+    15,
+    17,
+    26,
+    28,
+    30,
+    39,
+    50
+  ],
+  "jokers": {
+    "limit": 5,
+    "cards": [
+      {
+        "key": "j_half",
+        "set": "JOKER",
+        "rarity": 1,
+        "cost": {
+          "buy": 5,
+          "sell": 2
+        },
+        "modifier": {
+          "perishable": 4,
+          "enhancement": "HAND SIZE MULT"
+        }
+      },
+      {
+        "key": "j_blue_joker",
+        "set": "JOKER",
+        "rarity": 1,
+        "cost": {
+          "buy": 0,
+          "sell": 3
+        },
+        "modifier": {
+          "edition": "FOIL"
+        },
+        "value": {
+          "effect": "Current 104"
+        }
+      },
+      {
+        "key": "j_golden",
+        "set": "JOKER",
+        "rarity": 1,
+        "cost": {
+          "buy": 6,
+          "sell": 3
+        },
+        "modifier": {
+          "perishable": 4,
+          "enhancement": "BONUS DOLLARS"
+        }
+      },
+      {
+        "key": "j_egg",
+        "set": "JOKER",
+        "rarity": 1,
+        "cost": {
+          "buy": 4,
+          "sell": 2
+        }
+      },
+      {
+        "key": "j_photograph",
+        "set": "JOKER",
+        "rarity": 1,
+        "cost": {
+          "buy": 5,
+          "sell": 2
+        },
+        "modifier": {
+          "eternal": true
+        }
+      }
+    ]
+  },
+  "consumables": {
+    "limit": 2,
+    "cards": []
+  },
+  "shop": {
+    "limit": 2,
+    "cards": [
+      {
+        "key": "c_hanged_man",
+        "set": "TAROT",
+        "cost": {
+          "buy": 3,
+          "sell": 1
+        },
+        "modifier": {
+          "enhancement": "CARD REMOVAL"
+        }
+      }
+    ]
+  },
+  "packs": {
+    "limit": 2,
+    "cards": [
+      {
+        "key": "p_standard_jumbo_1",
+        "set": "BOOSTER",
+        "cost": {
+          "buy": 6,
+          "sell": 3
+        },
+        "value": {
+          "effect": "Choose 1 of up to 5"
+        }
+      },
+      {
+        "key": "p_arcana_jumbo_1",
+        "set": "BOOSTER",
+        "cost": {
+          "buy": 6,
+          "sell": 3
+        },
+        "value": {
+          "effect": "Choose 1 of up to 5"
+        }
+      }
+    ]
+  },
+  "vouchers": {
+    "limit": 1,
+    "cards": [
+      {
+        "key": "v_hieroglyph",
+        "set": "VOUCHER",
+        "cost": {
+          "buy": 10,
+          "sell": 5
+        }
+      }
+    ]
+  },
+  "composition": [
+    {
+      "key": "S_2",
+      "value": {
+        "rank": "2",
+        "suit": "S"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "S_3",
+      "value": {
+        "rank": "3",
+        "suit": "S"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "S_4",
+      "value": {
+        "rank": "4",
+        "suit": "S"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "S_5",
+      "value": {
+        "rank": "5",
+        "suit": "S"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "S_6",
+      "value": {
+        "rank": "6",
+        "suit": "S"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "S_7",
+      "value": {
+        "rank": "7",
+        "suit": "S"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "S_8",
+      "value": {
+        "rank": "8",
+        "suit": "S"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "S_9",
+      "value": {
+        "rank": "9",
+        "suit": "S"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "S_T",
+      "value": {
+        "rank": "T",
+        "suit": "S"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "S_J",
+      "value": {
+        "rank": "J",
+        "suit": "S"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "S_Q",
+      "value": {
+        "rank": "Q",
+        "suit": "S"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "S_K",
+      "value": {
+        "rank": "K",
+        "suit": "S"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "S_A",
+      "value": {
+        "rank": "A",
+        "suit": "S"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "H_2",
+      "value": {
+        "rank": "2",
+        "suit": "H"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "H_3",
+      "value": {
+        "rank": "3",
+        "suit": "H"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "H_4",
+      "value": {
+        "rank": "4",
+        "suit": "H"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "H_5",
+      "value": {
+        "rank": "5",
+        "suit": "H"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "H_6",
+      "value": {
+        "rank": "6",
+        "suit": "H"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "H_7",
+      "value": {
+        "rank": "7",
+        "suit": "H"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "H_8",
+      "value": {
+        "rank": "8",
+        "suit": "H"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "H_9",
+      "value": {
+        "rank": "9",
+        "suit": "H"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "H_T",
+      "value": {
+        "rank": "T",
+        "suit": "H"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "H_J",
+      "value": {
+        "rank": "J",
+        "suit": "H"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "H_Q",
+      "value": {
+        "rank": "Q",
+        "suit": "H"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "H_K",
+      "value": {
+        "rank": "K",
+        "suit": "H"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "H_A",
+      "value": {
+        "rank": "A",
+        "suit": "H"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "D_2",
+      "value": {
+        "rank": "2",
+        "suit": "D"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "D_3",
+      "value": {
+        "rank": "3",
+        "suit": "D"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "D_4",
+      "value": {
+        "rank": "4",
+        "suit": "D"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "D_5",
+      "value": {
+        "rank": "5",
+        "suit": "D"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "D_6",
+      "value": {
+        "rank": "6",
+        "suit": "D"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "D_7",
+      "value": {
+        "rank": "7",
+        "suit": "D"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "D_8",
+      "value": {
+        "rank": "8",
+        "suit": "D"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "D_9",
+      "value": {
+        "rank": "9",
+        "suit": "D"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "D_T",
+      "value": {
+        "rank": "T",
+        "suit": "D"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "D_J",
+      "value": {
+        "rank": "J",
+        "suit": "D"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "D_Q",
+      "value": {
+        "rank": "Q",
+        "suit": "D"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "D_K",
+      "value": {
+        "rank": "K",
+        "suit": "D"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "D_A",
+      "value": {
+        "rank": "A",
+        "suit": "D"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "C_2",
+      "value": {
+        "rank": "2",
+        "suit": "C"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "C_3",
+      "value": {
+        "rank": "3",
+        "suit": "C"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "C_4",
+      "value": {
+        "rank": "4",
+        "suit": "C"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "C_5",
+      "value": {
+        "rank": "5",
+        "suit": "C"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "C_6",
+      "value": {
+        "rank": "6",
+        "suit": "C"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "C_7",
+      "value": {
+        "rank": "7",
+        "suit": "C"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "C_8",
+      "value": {
+        "rank": "8",
+        "suit": "C"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "C_9",
+      "value": {
+        "rank": "9",
+        "suit": "C"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "C_T",
+      "value": {
+        "rank": "T",
+        "suit": "C"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "C_J",
+      "value": {
+        "rank": "J",
+        "suit": "C"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "C_Q",
+      "value": {
+        "rank": "Q",
+        "suit": "C"
+      },
+      "modifier": {}
+    },
+    {
+      "key": "C_K",
+      "value": {
+        "rank": "K",
+        "suit": "C"
+      },
+      "modifier": {
+        "edition": "FOIL"
+      }
+    },
+    {
+      "key": "C_A",
+      "value": {
+        "rank": "A",
+        "suit": "C"
+      },
+      "modifier": {}
+    }
+  ]
+}

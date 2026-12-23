@@ -1,0 +1,160 @@
+{
+  "selected": "p0",
+  "finalists": {
+    "p0": {
+      "members": [
+        2
+      ],
+      "weights": [
+        1.0
+      ],
+      "policy": {
+        "name": "explore",
+        "duel": 0.39,
+        "gap": 0.012,
+        "fee": 0.015,
+        "cash": 0.004,
+        "risk": 0.01,
+        "tree": 1.0
+      },
+      "play": {
+        "low": 2,
+        "high": 7,
+        "visits": 3,
+        "changes": 1,
+        "packs": false,
+        "pack_gap": 0.04,
+        "margin": 0.027,
+        "prudence": 1.0
+      }
+    },
+    "p1": {
+      "members": [
+        1
+      ],
+      "weights": [
+        1.0
+      ],
+      "policy": {
+        "name": "deep",
+        "duel": 0.22,
+        "gap": 0.01,
+        "fee": 0.028,
+        "cash": 0.007,
+        "risk": 0.025,
+        "tree": 1.0
+      },
+      "play": {
+        "low": 1,
+        "high": 8,
+        "visits": 4,
+        "changes": 1,
+        "packs": true,
+        "pack_gap": 0.039,
+        "margin": 0.011,
+        "prudence": 0.68
+      }
+    },
+    "p2": {
+      "members": [
+        2
+      ],
+      "weights": [
+        1.0
+      ],
+      "policy": {
+        "name": "guard",
+        "duel": 0.55,
+        "gap": 0.027,
+        "fee": 0.028,
+        "cash": 0.009,
+        "risk": 0.035,
+        "tree": 0.9
+      },
+      "play": {
+        "low": 1,
+        "high": 8,
+        "visits": 5,
+        "changes": 2,
+        "packs": true,
+        "pack_gap": 0.023,
+        "margin": 0.003,
+        "prudence": 0.2
+      }
+    }
+  },
+  "screening": {
+    "r25": {
+      "n": 132,
+      "wins": 16,
+      "reach7": 29,
+      "ante_total": 686,
+      "spend_total": 3381
+    },
+    "r32": {
+      "n": 132,
+      "wins": 16,
+      "reach7": 28,
+      "ante_total": 694,
+      "spend_total": 4153
+    },
+    "p0": {
+      "n": 132,
+      "wins": 17,
+      "reach7": 29,
+      "ante_total": 696,
+      "spend_total": 3136
+    },
+    "p1": {
+      "n": 132,
+      "wins": 14,
+      "reach7": 28,
+      "ante_total": 701,
+      "spend_total": 2971
+    },
+    "p2": {
+      "n": 132,
+      "wins": 13,
+      "reach7": 25,
+      "ante_total": 665,
+      "spend_total": 2477
+    }
+  },
+  "confirmation": {
+    "r25": {
+      "n": 120,
+      "wins": 15,
+      "reach7": 30,
+      "ante_total": 613,
+      "spend_total": 3333
+    },
+    "r32": {
+      "n": 120,
+      "wins": 19,
+      "reach7": 27,
+      "ante_total": 608,
+      "spend_total": 3501
+    },
+    "p0": {
+      "n": 120,
+      "wins": 15,
+      "reach7": 29,
+      "ante_total": 617,
+      "spend_total": 3449
+    },
+    "p1": {
+      "n": 120,
+      "wins": 17,
+      "reach7": 27,
+      "ante_total": 628,
+      "spend_total": 2955
+    }
+  },
+  "pooled": {
+    "r25": 31,
+    "r32": 35,
+    "p0": 32,
+    "p1": 31
+  },
+  "default_changed": false
+}

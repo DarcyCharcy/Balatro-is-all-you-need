@@ -1,0 +1,5038 @@
+{
+ "preview": false,
+ "loop": [
+  {
+   "generation": 0,
+   "hard_seen": 0,
+   "chosen_epoch": 6,
+   "best": {
+    "config": {
+     "members": [
+      0
+     ],
+     "weights": [
+      1.0
+     ],
+     "policy": {
+      "name": "guard",
+      "duel": 0.55,
+      "gap": 0.027,
+      "fee": 0.028,
+      "cash": 0.009,
+      "risk": 0.035,
+      "tree": 0.9
+     },
+     "play": {
+      "low": 2,
+      "high": 7,
+      "visits": 3,
+      "changes": 1,
+      "packs": false,
+      "pack_gap": 0.04,
+      "margin": 0.027,
+      "prudence": 1.0
+     }
+    },
+    "metrics": {
+     "episodes": 128,
+     "count": 604,
+     "changes": 16,
+     "wins": 115,
+     "four": 466,
+     "next": 579,
+     "rescues": 3,
+     "lost": 0,
+     "seven": 250,
+     "fee_actions": 43,
+     "objective": 0.00490451923359658,
+     "utility": 0.3559707701206207,
+     "robust": 0.0036624783353342537,
+     "dispersion": 0.0026956367152504114,
+     "positive": 6,
+     "negative": 1
+    },
+    "slot": 0
+   },
+   "new_hard": 613
+  },
+  {
+   "generation": 1,
+   "hard_seen": 613,
+   "chosen_epoch": 4,
+   "best": {
+    "config": {
+     "members": [
+      1
+     ],
+     "weights": [
+      1.0
+     ],
+     "policy": {
+      "name": "deep",
+      "duel": 0.22,
+      "gap": 0.01,
+      "fee": 0.028,
+      "cash": 0.007,
+      "risk": 0.025,
+      "tree": 1.0
+     },
+     "play": {
+      "low": 2,
+      "high": 7,
+      "visits": 3,
+      "changes": 1,
+      "packs": false,
+      "pack_gap": 0.04,
+      "margin": 0.027,
+      "prudence": 1.0
+     }
+    },
+    "metrics": {
+     "episodes": 128,
+     "count": 604,
+     "changes": 62,
+     "wins": 116,
+     "four": 467,
+     "next": 580,
+     "rescues": 5,
+     "lost": 1,
+     "seven": 248,
+     "fee_actions": 36,
+     "objective": 0.005953747955220343,
+     "utility": 0.3565523028373718,
+     "robust": 0.004340654423756236,
+     "dispersion": 0.003298840500756488,
+     "positive": 21,
+     "negative": 15
+    },
+    "slot": 0
+   },
+   "new_hard": 609
+  },
+  {
+   "generation": 2,
+   "hard_seen": 609,
+   "chosen_epoch": 6,
+   "best": {
+    "config": {
+     "members": [
+      2
+     ],
+     "weights": [
+      1.0
+     ],
+     "policy": {
+      "name": "explore",
+      "duel": 0.39,
+      "gap": 0.012,
+      "fee": 0.015,
+      "cash": 0.004,
+      "risk": 0.01,
+      "tree": 1.0
+     },
+     "play": {
+      "low": 2,
+      "high": 7,
+      "visits": 3,
+      "changes": 1,
+      "packs": false,
+      "pack_gap": 0.04,
+      "margin": 0.027,
+      "prudence": 1.0
+     }
+    },
+    "metrics": {
+     "episodes": 128,
+     "count": 604,
+     "changes": 60,
+     "wins": 117,
+     "four": 467,
+     "next": 580,
+     "rescues": 6,
+     "lost": 1,
+     "seven": 251,
+     "fee_actions": 41,
+     "objective": 0.007626106875780112,
+     "utility": 0.3584252893924713,
+     "robust": 0.006010145139515532,
+     "dispersion": 0.003702667734932247,
+     "positive": 17,
+     "negative": 16
+    },
+    "slot": 0
+   },
+   "new_hard": 590
+  }
+ ],
+ "finalists": [
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "explore",
+     "duel": 0.39,
+     "gap": 0.012,
+     "fee": 0.015,
+     "cash": 0.004,
+     "risk": 0.01,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 60,
+    "wins": 117,
+    "four": 467,
+    "next": 580,
+    "rescues": 6,
+    "lost": 1,
+    "seven": 251,
+    "fee_actions": 41,
+    "objective": 0.007626106875780112,
+    "utility": 0.3584252893924713,
+    "robust": 0.006010145139515532,
+    "dispersion": 0.003702667734932247,
+    "positive": 17,
+    "negative": 16
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "deep",
+     "duel": 0.22,
+     "gap": 0.01,
+     "fee": 0.028,
+     "cash": 0.007,
+     "risk": 0.025,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 125,
+    "wins": 117,
+    "four": 466,
+    "next": 579,
+    "rescues": 7,
+    "lost": 2,
+    "seven": 245,
+    "fee_actions": 24,
+    "objective": 0.006174710877358318,
+    "utility": 0.35552093386650085,
+    "robust": 0.004060301912734114,
+    "dispersion": 0.004110941610185979,
+    "positive": 26,
+    "negative": 37
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "guard",
+     "duel": 0.55,
+     "gap": 0.027,
+     "fee": 0.028,
+     "cash": 0.009,
+     "risk": 0.035,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 134,
+    "wins": 116,
+    "four": 467,
+    "next": 578,
+    "rescues": 8,
+    "lost": 4,
+    "seven": 246,
+    "fee_actions": 22,
+    "objective": 0.0075182247249794415,
+    "utility": 0.3553221821784973,
+    "robust": 0.004121555565208574,
+    "dispersion": 0.004936729764703702,
+    "positive": 31,
+    "negative": 34
+   },
+   "slot": 2
+  }
+ ],
+ "trials": [
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "guard",
+     "duel": 0.55,
+     "gap": 0.027,
+     "fee": 0.028,
+     "cash": 0.009,
+     "risk": 0.035,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 16,
+    "wins": 115,
+    "four": 466,
+    "next": 579,
+    "rescues": 3,
+    "lost": 0,
+    "seven": 250,
+    "fee_actions": 43,
+    "objective": 0.00490451923359658,
+    "utility": 0.3559707701206207,
+    "robust": 0.0036624783353342537,
+    "dispersion": 0.0026956367152504114,
+    "positive": 6,
+    "negative": 1
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "balanced",
+     "duel": 0.5,
+     "gap": 0.015,
+     "fee": 0.023,
+     "cash": 0.006,
+     "risk": 0.025,
+     "tree": 0.94
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 25,
+    "wins": 115,
+    "four": 467,
+    "next": 578,
+    "rescues": 3,
+    "lost": 0,
+    "seven": 249,
+    "fee_actions": 40,
+    "objective": 0.004772323331322002,
+    "utility": 0.35552042722702026,
+    "robust": 0.003485213791959113,
+    "dispersion": 0.0027114280725917222,
+    "positive": 8,
+    "negative": 6
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "broad",
+     "duel": 0.57,
+     "gap": 0.008,
+     "fee": 0.018,
+     "cash": 0.006,
+     "risk": 0.018,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 32,
+    "wins": 115,
+    "four": 466,
+    "next": 578,
+    "rescues": 3,
+    "lost": 0,
+    "seven": 248,
+    "fee_actions": 42,
+    "objective": 0.004461086809802899,
+    "utility": 0.3550539016723633,
+    "robust": 0.0030945174634292596,
+    "dispersion": 0.0027415009767103003,
+    "positive": 10,
+    "negative": 10
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "safety",
+     "duel": 0.26,
+     "gap": 0.015,
+     "fee": 0.038,
+     "cash": 0.012,
+     "risk": 0.055,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 50,
+    "wins": 114,
+    "four": 465,
+    "next": 579,
+    "rescues": 3,
+    "lost": 1,
+    "seven": 247,
+    "fee_actions": 30,
+    "objective": 0.0033705611455961356,
+    "utility": 0.3535819947719574,
+    "robust": 0.0016917583492925682,
+    "dispersion": 0.002896954637440732,
+    "positive": 17,
+    "negative": 12
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "deep",
+     "duel": 0.22,
+     "gap": 0.01,
+     "fee": 0.028,
+     "cash": 0.007,
+     "risk": 0.025,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 53,
+    "wins": 114,
+    "four": 466,
+    "next": 579,
+    "rescues": 3,
+    "lost": 1,
+    "seven": 248,
+    "fee_actions": 36,
+    "objective": 0.0038051357719787065,
+    "utility": 0.3541851043701172,
+    "robust": 0.002153763130155512,
+    "dispersion": 0.002899031413005623,
+    "positive": 19,
+    "negative": 11
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "network",
+     "duel": 0.79,
+     "gap": 0.017,
+     "fee": 0.02,
+     "cash": 0.005,
+     "risk": 0.02,
+     "tree": 0.78
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 16,
+    "wins": 113,
+    "four": 466,
+    "next": 578,
+    "rescues": 1,
+    "lost": 0,
+    "seven": 248,
+    "fee_actions": 43,
+    "objective": 0.00279666760857903,
+    "utility": 0.353272408246994,
+    "robust": 0.0012940075972179355,
+    "dispersion": 0.0023610942895868296,
+    "positive": 5,
+    "negative": 5
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "economy",
+     "duel": 0.45,
+     "gap": 0.017,
+     "fee": 0.042,
+     "cash": 0.02,
+     "risk": 0.035,
+     "tree": 0.98
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 44,
+    "wins": 115,
+    "four": 467,
+    "next": 580,
+    "rescues": 3,
+    "lost": 0,
+    "seven": 249,
+    "fee_actions": 27,
+    "objective": 0.0051084117276581145,
+    "utility": 0.3555411398410797,
+    "robust": 0.0036415080949464785,
+    "dispersion": 0.0027510726459733913,
+    "positive": 15,
+    "negative": 10
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "explore",
+     "duel": 0.39,
+     "gap": 0.012,
+     "fee": 0.015,
+     "cash": 0.004,
+     "risk": 0.01,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 38,
+    "wins": 114,
+    "four": 466,
+    "next": 580,
+    "rescues": 3,
+    "lost": 1,
+    "seven": 249,
+    "fee_actions": 45,
+    "objective": 0.004005332873955358,
+    "utility": 0.3546590209007263,
+    "robust": 0.0024390888855500012,
+    "dispersion": 0.0028507712665636698,
+    "positive": 13,
+    "negative": 7
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "guard",
+     "duel": 0.55,
+     "gap": 0.027,
+     "fee": 0.028,
+     "cash": 0.009,
+     "risk": 0.035,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 28,
+    "wins": 114,
+    "four": 468,
+    "next": 579,
+    "rescues": 3,
+    "lost": 1,
+    "seven": 250,
+    "fee_actions": 45,
+    "objective": 0.0045840073832334296,
+    "utility": 0.35524043440818787,
+    "robust": 0.003027883399270009,
+    "dispersion": 0.0028521467232090593,
+    "positive": 10,
+    "negative": 4
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "balanced",
+     "duel": 0.5,
+     "gap": 0.015,
+     "fee": 0.023,
+     "cash": 0.006,
+     "risk": 0.025,
+     "tree": 0.94
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 43,
+    "wins": 114,
+    "four": 468,
+    "next": 580,
+    "rescues": 3,
+    "lost": 1,
+    "seven": 250,
+    "fee_actions": 41,
+    "objective": 0.004660873757626134,
+    "utility": 0.3553149104118347,
+    "robust": 0.003078298492634082,
+    "dispersion": 0.0028519697136300576,
+    "positive": 14,
+    "negative": 9
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "broad",
+     "duel": 0.57,
+     "gap": 0.008,
+     "fee": 0.018,
+     "cash": 0.006,
+     "risk": 0.018,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 57,
+    "wins": 114,
+    "four": 465,
+    "next": 580,
+    "rescues": 3,
+    "lost": 1,
+    "seven": 248,
+    "fee_actions": 38,
+    "objective": 0.003754448072513805,
+    "utility": 0.35384368896484375,
+    "robust": 0.002010596153135173,
+    "dispersion": 0.0029128465285632177,
+    "positive": 16,
+    "negative": 16
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "safety",
+     "duel": 0.26,
+     "gap": 0.015,
+     "fee": 0.038,
+     "cash": 0.012,
+     "risk": 0.055,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 55,
+    "wins": 115,
+    "four": 468,
+    "next": 581,
+    "rescues": 4,
+    "lost": 1,
+    "seven": 249,
+    "fee_actions": 31,
+    "objective": 0.005154259799394773,
+    "utility": 0.355756938457489,
+    "robust": 0.0036713918295284455,
+    "dispersion": 0.00297610794912004,
+    "positive": 17,
+    "negative": 12
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "deep",
+     "duel": 0.22,
+     "gap": 0.01,
+     "fee": 0.028,
+     "cash": 0.007,
+     "risk": 0.025,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 62,
+    "wins": 116,
+    "four": 467,
+    "next": 580,
+    "rescues": 5,
+    "lost": 1,
+    "seven": 248,
+    "fee_actions": 36,
+    "objective": 0.005953747955220343,
+    "utility": 0.3565523028373718,
+    "robust": 0.004340654423756236,
+    "dispersion": 0.003298840500756488,
+    "positive": 21,
+    "negative": 15
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "network",
+     "duel": 0.79,
+     "gap": 0.017,
+     "fee": 0.02,
+     "cash": 0.005,
+     "risk": 0.02,
+     "tree": 0.78
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 44,
+    "wins": 114,
+    "four": 466,
+    "next": 579,
+    "rescues": 3,
+    "lost": 1,
+    "seven": 248,
+    "fee_actions": 39,
+    "objective": 0.003919028938147069,
+    "utility": 0.3539246618747711,
+    "robust": 0.0021610433292276743,
+    "dispersion": 0.0029200728666759173,
+    "positive": 12,
+    "negative": 13
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "economy",
+     "duel": 0.45,
+     "gap": 0.017,
+     "fee": 0.042,
+     "cash": 0.02,
+     "risk": 0.035,
+     "tree": 0.98
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 61,
+    "wins": 115,
+    "four": 468,
+    "next": 580,
+    "rescues": 4,
+    "lost": 1,
+    "seven": 249,
+    "fee_actions": 25,
+    "objective": 0.005130672803662557,
+    "utility": 0.35561180114746094,
+    "robust": 0.0036448050730779192,
+    "dispersion": 0.002953921983863509,
+    "positive": 17,
+    "negative": 16
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "explore",
+     "duel": 0.39,
+     "gap": 0.012,
+     "fee": 0.015,
+     "cash": 0.004,
+     "risk": 0.01,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 45,
+    "wins": 114,
+    "four": 468,
+    "next": 580,
+    "rescues": 3,
+    "lost": 1,
+    "seven": 250,
+    "fee_actions": 46,
+    "objective": 0.004607382255522636,
+    "utility": 0.35525214672088623,
+    "robust": 0.0030412377959035727,
+    "dispersion": 0.0028526966074378978,
+    "positive": 14,
+    "negative": 10
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "guard",
+     "duel": 0.55,
+     "gap": 0.027,
+     "fee": 0.028,
+     "cash": 0.009,
+     "risk": 0.035,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 46,
+    "wins": 114,
+    "four": 467,
+    "next": 580,
+    "rescues": 4,
+    "lost": 2,
+    "seven": 250,
+    "fee_actions": 35,
+    "objective": 0.004690259008667735,
+    "utility": 0.3552265167236328,
+    "robust": 0.002878660057780188,
+    "dispersion": 0.003226305873728353,
+    "positive": 13,
+    "negative": 10
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "balanced",
+     "duel": 0.5,
+     "gap": 0.015,
+     "fee": 0.023,
+     "cash": 0.006,
+     "risk": 0.025,
+     "tree": 0.94
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 64,
+    "wins": 114,
+    "four": 467,
+    "next": 578,
+    "rescues": 5,
+    "lost": 3,
+    "seven": 247,
+    "fee_actions": 33,
+    "objective": 0.003999017049318895,
+    "utility": 0.353829562664032,
+    "robust": 0.0017798059048444077,
+    "dispersion": 0.003901400987494588,
+    "positive": 15,
+    "negative": 19
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "broad",
+     "duel": 0.57,
+     "gap": 0.008,
+     "fee": 0.018,
+     "cash": 0.006,
+     "risk": 0.018,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 92,
+    "wins": 114,
+    "four": 469,
+    "next": 578,
+    "rescues": 6,
+    "lost": 4,
+    "seven": 244,
+    "fee_actions": 30,
+    "objective": 0.004058290368241877,
+    "utility": 0.35315021872520447,
+    "robust": 0.0014664878959499018,
+    "dispersion": 0.004103963086596402,
+    "positive": 21,
+    "negative": 24
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "safety",
+     "duel": 0.26,
+     "gap": 0.015,
+     "fee": 0.038,
+     "cash": 0.012,
+     "risk": 0.055,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 67,
+    "wins": 115,
+    "four": 464,
+    "next": 579,
+    "rescues": 4,
+    "lost": 1,
+    "seven": 246,
+    "fee_actions": 26,
+    "objective": 0.004254981455913561,
+    "utility": 0.3540163040161133,
+    "robust": 0.0023379713612160175,
+    "dispersion": 0.003240097010036519,
+    "positive": 20,
+    "negative": 19
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "deep",
+     "duel": 0.22,
+     "gap": 0.01,
+     "fee": 0.028,
+     "cash": 0.007,
+     "risk": 0.025,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 68,
+    "wins": 116,
+    "four": 467,
+    "next": 579,
+    "rescues": 5,
+    "lost": 1,
+    "seven": 248,
+    "fee_actions": 37,
+    "objective": 0.005995247194957186,
+    "utility": 0.35644668340682983,
+    "robust": 0.0042616724840597075,
+    "dispersion": 0.003516821320357942,
+    "positive": 20,
+    "negative": 18
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "network",
+     "duel": 0.79,
+     "gap": 0.017,
+     "fee": 0.02,
+     "cash": 0.005,
+     "risk": 0.02,
+     "tree": 0.78
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 97,
+    "wins": 111,
+    "four": 466,
+    "next": 578,
+    "rescues": 5,
+    "lost": 6,
+    "seven": 242,
+    "fee_actions": 28,
+    "objective": 0.0007515746600413123,
+    "utility": 0.3489106595516205,
+    "robust": -0.002614948839627878,
+    "dispersion": 0.004504141605854207,
+    "positive": 18,
+    "negative": 27
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "economy",
+     "duel": 0.45,
+     "gap": 0.017,
+     "fee": 0.042,
+     "cash": 0.02,
+     "risk": 0.035,
+     "tree": 0.98
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 75,
+    "wins": 114,
+    "four": 466,
+    "next": 579,
+    "rescues": 4,
+    "lost": 2,
+    "seven": 249,
+    "fee_actions": 18,
+    "objective": 0.004327972434158428,
+    "utility": 0.35430678725242615,
+    "robust": 0.0023862229474653192,
+    "dispersion": 0.00326610844963531,
+    "positive": 18,
+    "negative": 20
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "explore",
+     "duel": 0.39,
+     "gap": 0.012,
+     "fee": 0.015,
+     "cash": 0.004,
+     "risk": 0.01,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 60,
+    "wins": 117,
+    "four": 467,
+    "next": 580,
+    "rescues": 6,
+    "lost": 1,
+    "seven": 251,
+    "fee_actions": 41,
+    "objective": 0.007626106875780112,
+    "utility": 0.3584252893924713,
+    "robust": 0.006010145139515532,
+    "dispersion": 0.003702667734932247,
+    "positive": 17,
+    "negative": 16
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "guard",
+     "duel": 0.55,
+     "gap": 0.027,
+     "fee": 0.028,
+     "cash": 0.009,
+     "risk": 0.035,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 28,
+    "wins": 115,
+    "four": 467,
+    "next": 580,
+    "rescues": 3,
+    "lost": 0,
+    "seven": 250,
+    "fee_actions": 39,
+    "objective": 0.0050982094844281775,
+    "utility": 0.3562179505825043,
+    "robust": 0.003856056246974603,
+    "dispersion": 0.002697648155549297,
+    "positive": 11,
+    "negative": 3
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "balanced",
+     "duel": 0.5,
+     "gap": 0.015,
+     "fee": 0.023,
+     "cash": 0.006,
+     "risk": 0.025,
+     "tree": 0.94
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 35,
+    "wins": 114,
+    "four": 467,
+    "next": 580,
+    "rescues": 3,
+    "lost": 1,
+    "seven": 250,
+    "fee_actions": 39,
+    "objective": 0.004293274483273178,
+    "utility": 0.35509803891181946,
+    "robust": 0.0028130832253769468,
+    "dispersion": 0.0028224173585765506,
+    "positive": 11,
+    "negative": 6
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "broad",
+     "duel": 0.57,
+     "gap": 0.008,
+     "fee": 0.018,
+     "cash": 0.006,
+     "risk": 0.018,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 47,
+    "wins": 115,
+    "four": 467,
+    "next": 578,
+    "rescues": 4,
+    "lost": 1,
+    "seven": 249,
+    "fee_actions": 37,
+    "objective": 0.005375006196688792,
+    "utility": 0.3557581901550293,
+    "robust": 0.0036530058659438795,
+    "dispersion": 0.003162976225055466,
+    "positive": 14,
+    "negative": 12
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "safety",
+     "duel": 0.26,
+     "gap": 0.015,
+     "fee": 0.038,
+     "cash": 0.012,
+     "risk": 0.055,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 55,
+    "wins": 114,
+    "four": 467,
+    "next": 579,
+    "rescues": 3,
+    "lost": 1,
+    "seven": 248,
+    "fee_actions": 29,
+    "objective": 0.004048372432720541,
+    "utility": 0.3542277216911316,
+    "robust": 0.002333649173556719,
+    "dispersion": 0.0029161264381701115,
+    "positive": 18,
+    "negative": 13
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "deep",
+     "duel": 0.22,
+     "gap": 0.01,
+     "fee": 0.028,
+     "cash": 0.007,
+     "risk": 0.025,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 58,
+    "wins": 114,
+    "four": 467,
+    "next": 579,
+    "rescues": 3,
+    "lost": 1,
+    "seven": 248,
+    "fee_actions": 35,
+    "objective": 0.004125936351521664,
+    "utility": 0.3545392155647278,
+    "robust": 0.002422680963395972,
+    "dispersion": 0.002915056717161776,
+    "positive": 19,
+    "negative": 12
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "network",
+     "duel": 0.79,
+     "gap": 0.017,
+     "fee": 0.02,
+     "cash": 0.005,
+     "risk": 0.02,
+     "tree": 0.78
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 35,
+    "wins": 115,
+    "four": 466,
+    "next": 579,
+    "rescues": 3,
+    "lost": 0,
+    "seven": 248,
+    "fee_actions": 37,
+    "objective": 0.004730680732488205,
+    "utility": 0.355363667011261,
+    "robust": 0.003251767217255311,
+    "dispersion": 0.0028128384420173943,
+    "positive": 10,
+    "negative": 10
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "economy",
+     "duel": 0.45,
+     "gap": 0.017,
+     "fee": 0.042,
+     "cash": 0.02,
+     "risk": 0.035,
+     "tree": 0.98
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 50,
+    "wins": 115,
+    "four": 466,
+    "next": 578,
+    "rescues": 3,
+    "lost": 0,
+    "seven": 247,
+    "fee_actions": 23,
+    "objective": 0.00435668529477685,
+    "utility": 0.3545280992984772,
+    "robust": 0.0028496742259081966,
+    "dispersion": 0.0027874354919403548,
+    "positive": 14,
+    "negative": 14
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "explore",
+     "duel": 0.39,
+     "gap": 0.012,
+     "fee": 0.015,
+     "cash": 0.004,
+     "risk": 0.01,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 2,
+     "high": 7,
+     "visits": 3,
+     "changes": 1,
+     "packs": false,
+     "pack_gap": 0.04,
+     "margin": 0.027,
+     "prudence": 1.0
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 41,
+    "wins": 114,
+    "four": 466,
+    "next": 579,
+    "rescues": 3,
+    "lost": 1,
+    "seven": 250,
+    "fee_actions": 43,
+    "objective": 0.004212070573386145,
+    "utility": 0.3548316955566406,
+    "robust": 0.0026580869640064585,
+    "dispersion": 0.002858817859354932,
+    "positive": 14,
+    "negative": 7
+   },
+   "slot": 0
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "guard",
+     "duel": 0.55,
+     "gap": 0.027,
+     "fee": 0.028,
+     "cash": 0.009,
+     "risk": 0.035,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 32,
+    "wins": 115,
+    "four": 465,
+    "next": 577,
+    "rescues": 3,
+    "lost": 0,
+    "seven": 248,
+    "fee_actions": 36,
+    "objective": 0.0042567114805208235,
+    "utility": 0.3547615706920624,
+    "robust": 0.0028852371968043247,
+    "dispersion": 0.0027477379111346704,
+    "positive": 11,
+    "negative": 9
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "balanced",
+     "duel": 0.5,
+     "gap": 0.015,
+     "fee": 0.023,
+     "cash": 0.006,
+     "risk": 0.025,
+     "tree": 0.94
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 70,
+    "wins": 113,
+    "four": 467,
+    "next": 580,
+    "rescues": 3,
+    "lost": 2,
+    "seven": 246,
+    "fee_actions": 30,
+    "objective": 0.0030552710489807904,
+    "utility": 0.3525942265987396,
+    "robust": 0.0009098082183425723,
+    "dispersion": 0.003100090436196664,
+    "positive": 20,
+    "negative": 20
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "broad",
+     "duel": 0.57,
+     "gap": 0.008,
+     "fee": 0.018,
+     "cash": 0.006,
+     "risk": 0.018,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 89,
+    "wins": 115,
+    "four": 468,
+    "next": 580,
+    "rescues": 5,
+    "lost": 2,
+    "seven": 247,
+    "fee_actions": 30,
+    "objective": 0.0055047321738347435,
+    "utility": 0.3550654947757721,
+    "robust": 0.003259848340857294,
+    "dispersion": 0.0037498749572168963,
+    "positive": 24,
+    "negative": 25
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "safety",
+     "duel": 0.26,
+     "gap": 0.015,
+     "fee": 0.038,
+     "cash": 0.012,
+     "risk": 0.055,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 93,
+    "wins": 115,
+    "four": 465,
+    "next": 579,
+    "rescues": 4,
+    "lost": 1,
+    "seven": 243,
+    "fee_actions": 19,
+    "objective": 0.0036088700489350298,
+    "utility": 0.3531043231487274,
+    "robust": 0.0016092993668354791,
+    "dispersion": 0.003357104643280524,
+    "positive": 23,
+    "negative": 27
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "deep",
+     "duel": 0.22,
+     "gap": 0.01,
+     "fee": 0.028,
+     "cash": 0.007,
+     "risk": 0.025,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 103,
+    "wins": 114,
+    "four": 466,
+    "next": 579,
+    "rescues": 4,
+    "lost": 2,
+    "seven": 245,
+    "fee_actions": 26,
+    "objective": 0.003245497222952952,
+    "utility": 0.3529496490955353,
+    "robust": 0.0011904523007661113,
+    "dispersion": 0.0034586155864817377,
+    "positive": 26,
+    "negative": 31
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "network",
+     "duel": 0.79,
+     "gap": 0.017,
+     "fee": 0.02,
+     "cash": 0.005,
+     "risk": 0.02,
+     "tree": 0.78
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 55,
+    "wins": 114,
+    "four": 465,
+    "next": 577,
+    "rescues": 3,
+    "lost": 1,
+    "seven": 247,
+    "fee_actions": 32,
+    "objective": 0.0036224595823731373,
+    "utility": 0.35344529151916504,
+    "robust": 0.001766968216434417,
+    "dispersion": 0.0029729219790927664,
+    "positive": 14,
+    "negative": 17
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "economy",
+     "duel": 0.45,
+     "gap": 0.017,
+     "fee": 0.042,
+     "cash": 0.02,
+     "risk": 0.035,
+     "tree": 0.98
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 80,
+    "wins": 114,
+    "four": 464,
+    "next": 579,
+    "rescues": 3,
+    "lost": 1,
+    "seven": 246,
+    "fee_actions": 16,
+    "objective": 0.0034593006013911537,
+    "utility": 0.3529617488384247,
+    "robust": 0.0014413868240037051,
+    "dispersion": 0.0030193206468295897,
+    "positive": 22,
+    "negative": 21
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "explore",
+     "duel": 0.39,
+     "gap": 0.012,
+     "fee": 0.015,
+     "cash": 0.004,
+     "risk": 0.01,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 77,
+    "wins": 114,
+    "four": 467,
+    "next": 579,
+    "rescues": 4,
+    "lost": 2,
+    "seven": 246,
+    "fee_actions": 36,
+    "objective": 0.0036114271439136774,
+    "utility": 0.3535580039024353,
+    "robust": 0.0016311807141289663,
+    "dispersion": 0.003428559846176208,
+    "positive": 23,
+    "negative": 23
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "guard",
+     "duel": 0.55,
+     "gap": 0.027,
+     "fee": 0.028,
+     "cash": 0.009,
+     "risk": 0.035,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 57,
+    "wins": 114,
+    "four": 465,
+    "next": 581,
+    "rescues": 3,
+    "lost": 1,
+    "seven": 248,
+    "fee_actions": 33,
+    "objective": 0.003769757113554122,
+    "utility": 0.35386335849761963,
+    "robust": 0.0020213764357581874,
+    "dispersion": 0.0029129114478695997,
+    "positive": 16,
+    "negative": 17
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "balanced",
+     "duel": 0.5,
+     "gap": 0.015,
+     "fee": 0.023,
+     "cash": 0.006,
+     "risk": 0.025,
+     "tree": 0.94
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 97,
+    "wins": 116,
+    "four": 464,
+    "next": 579,
+    "rescues": 5,
+    "lost": 1,
+    "seven": 246,
+    "fee_actions": 28,
+    "objective": 0.005474126714374739,
+    "utility": 0.35479438304901123,
+    "robust": 0.003329902926724202,
+    "dispersion": 0.0036507204255043736,
+    "positive": 22,
+    "negative": 31
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "broad",
+     "duel": 0.57,
+     "gap": 0.008,
+     "fee": 0.018,
+     "cash": 0.006,
+     "risk": 0.018,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 130,
+    "wins": 113,
+    "four": 465,
+    "next": 579,
+    "rescues": 5,
+    "lost": 4,
+    "seven": 244,
+    "fee_actions": 25,
+    "objective": 0.0032230335114108014,
+    "utility": 0.3512307107448578,
+    "robust": 9.689106049601856e-05,
+    "dispersion": 0.00410173089176414,
+    "positive": 26,
+    "negative": 40
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "safety",
+     "duel": 0.26,
+     "gap": 0.015,
+     "fee": 0.038,
+     "cash": 0.012,
+     "risk": 0.055,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 112,
+    "wins": 116,
+    "four": 463,
+    "next": 579,
+    "rescues": 5,
+    "lost": 1,
+    "seven": 244,
+    "fee_actions": 19,
+    "objective": 0.004616146063786379,
+    "utility": 0.3536798655986786,
+    "robust": 0.0025409401968995143,
+    "dispersion": 0.0034969925868089642,
+    "positive": 27,
+    "negative": 31
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "deep",
+     "duel": 0.22,
+     "gap": 0.01,
+     "fee": 0.028,
+     "cash": 0.007,
+     "risk": 0.025,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 125,
+    "wins": 117,
+    "four": 466,
+    "next": 579,
+    "rescues": 7,
+    "lost": 2,
+    "seven": 245,
+    "fee_actions": 24,
+    "objective": 0.006174710877358318,
+    "utility": 0.35552093386650085,
+    "robust": 0.004060301912734114,
+    "dispersion": 0.004110941610185979,
+    "positive": 26,
+    "negative": 37
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "network",
+     "duel": 0.79,
+     "gap": 0.017,
+     "fee": 0.02,
+     "cash": 0.005,
+     "risk": 0.02,
+     "tree": 0.78
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 100,
+    "wins": 114,
+    "four": 468,
+    "next": 580,
+    "rescues": 5,
+    "lost": 3,
+    "seven": 246,
+    "fee_actions": 23,
+    "objective": 0.004578585817852903,
+    "utility": 0.3535776138305664,
+    "robust": 0.002070133520804096,
+    "dispersion": 0.0037067520190746527,
+    "positive": 22,
+    "negative": 27
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "economy",
+     "duel": 0.45,
+     "gap": 0.017,
+     "fee": 0.042,
+     "cash": 0.02,
+     "risk": 0.035,
+     "tree": 0.98
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 103,
+    "wins": 116,
+    "four": 464,
+    "next": 580,
+    "rescues": 5,
+    "lost": 1,
+    "seven": 248,
+    "fee_actions": 10,
+    "objective": 0.005700922529957319,
+    "utility": 0.3553112745285034,
+    "robust": 0.003811456021957535,
+    "dispersion": 0.0033787935403299793,
+    "positive": 25,
+    "negative": 26
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "explore",
+     "duel": 0.39,
+     "gap": 0.012,
+     "fee": 0.015,
+     "cash": 0.004,
+     "risk": 0.01,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 108,
+    "wins": 115,
+    "four": 465,
+    "next": 580,
+    "rescues": 6,
+    "lost": 3,
+    "seven": 245,
+    "fee_actions": 37,
+    "objective": 0.004557659889060043,
+    "utility": 0.3537508249282837,
+    "robust": 0.0021237604264918103,
+    "dispersion": 0.004003139977748138,
+    "positive": 24,
+    "negative": 35
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "guard",
+     "duel": 0.55,
+     "gap": 0.027,
+     "fee": 0.028,
+     "cash": 0.009,
+     "risk": 0.035,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 91,
+    "wins": 115,
+    "four": 468,
+    "next": 578,
+    "rescues": 6,
+    "lost": 3,
+    "seven": 246,
+    "fee_actions": 23,
+    "objective": 0.005042775600324354,
+    "utility": 0.35489514470100403,
+    "robust": 0.002794420512063336,
+    "dispersion": 0.004055485773712943,
+    "positive": 25,
+    "negative": 22
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "balanced",
+     "duel": 0.5,
+     "gap": 0.015,
+     "fee": 0.023,
+     "cash": 0.006,
+     "risk": 0.025,
+     "tree": 0.94
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 139,
+    "wins": 115,
+    "four": 467,
+    "next": 579,
+    "rescues": 8,
+    "lost": 5,
+    "seven": 243,
+    "fee_actions": 25,
+    "objective": 0.00617544024531029,
+    "utility": 0.3535574972629547,
+    "robust": 0.002433507055999491,
+    "dispersion": 0.00506100001322271,
+    "positive": 32,
+    "negative": 36
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "broad",
+     "duel": 0.57,
+     "gap": 0.008,
+     "fee": 0.018,
+     "cash": 0.006,
+     "risk": 0.018,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 187,
+    "wins": 110,
+    "four": 467,
+    "next": 579,
+    "rescues": 9,
+    "lost": 11,
+    "seven": 239,
+    "fee_actions": 21,
+    "objective": 0.001557028790880855,
+    "utility": 0.3472245931625366,
+    "robust": -0.003618910529990056,
+    "dispersion": 0.005840396313327099,
+    "positive": 34,
+    "negative": 45
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "safety",
+     "duel": 0.26,
+     "gap": 0.015,
+     "fee": 0.038,
+     "cash": 0.012,
+     "risk": 0.055,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 119,
+    "wins": 117,
+    "four": 466,
+    "next": 579,
+    "rescues": 6,
+    "lost": 1,
+    "seven": 244,
+    "fee_actions": 16,
+    "objective": 0.006294000715890509,
+    "utility": 0.3552491068840027,
+    "robust": 0.004051847469658738,
+    "dispersion": 0.0039360567138864416,
+    "positive": 23,
+    "negative": 35
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "deep",
+     "duel": 0.22,
+     "gap": 0.01,
+     "fee": 0.028,
+     "cash": 0.007,
+     "risk": 0.025,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 134,
+    "wins": 115,
+    "four": 464,
+    "next": 579,
+    "rescues": 6,
+    "lost": 3,
+    "seven": 242,
+    "fee_actions": 19,
+    "objective": 0.003939199166213873,
+    "utility": 0.3522351086139679,
+    "robust": 0.0011358652818657935,
+    "dispersion": 0.004279516721502217,
+    "positive": 25,
+    "negative": 38
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "network",
+     "duel": 0.79,
+     "gap": 0.017,
+     "fee": 0.02,
+     "cash": 0.005,
+     "risk": 0.02,
+     "tree": 0.78
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 188,
+    "wins": 110,
+    "four": 467,
+    "next": 578,
+    "rescues": 10,
+    "lost": 12,
+    "seven": 237,
+    "fee_actions": 22,
+    "objective": 0.001371926265683279,
+    "utility": 0.3465286195278168,
+    "robust": -0.004124605850207543,
+    "dispersion": 0.006155315209025846,
+    "positive": 31,
+    "negative": 48
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "economy",
+     "duel": 0.45,
+     "gap": 0.017,
+     "fee": 0.042,
+     "cash": 0.02,
+     "risk": 0.035,
+     "tree": 0.98
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 138,
+    "wins": 115,
+    "four": 467,
+    "next": 579,
+    "rescues": 7,
+    "lost": 4,
+    "seven": 241,
+    "fee_actions": 8,
+    "objective": 0.004636457403514222,
+    "utility": 0.35323312878608704,
+    "robust": 0.0016356694866353496,
+    "dispersion": 0.0045197574755883934,
+    "positive": 31,
+    "negative": 35
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "explore",
+     "duel": 0.39,
+     "gap": 0.012,
+     "fee": 0.015,
+     "cash": 0.004,
+     "risk": 0.01,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 134,
+    "wins": 114,
+    "four": 466,
+    "next": 580,
+    "rescues": 8,
+    "lost": 6,
+    "seven": 244,
+    "fee_actions": 33,
+    "objective": 0.005608669092653834,
+    "utility": 0.3526410758495331,
+    "robust": 0.0015407323907142096,
+    "dispersion": 0.005276698431338136,
+    "positive": 28,
+    "negative": 36
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "guard",
+     "duel": 0.55,
+     "gap": 0.027,
+     "fee": 0.028,
+     "cash": 0.009,
+     "risk": 0.035,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 52,
+    "wins": 115,
+    "four": 466,
+    "next": 578,
+    "rescues": 4,
+    "lost": 1,
+    "seven": 248,
+    "fee_actions": 31,
+    "objective": 0.00503136312592709,
+    "utility": 0.3550713062286377,
+    "robust": 0.003212529952332884,
+    "dispersion": 0.003188630343824388,
+    "positive": 16,
+    "negative": 13
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "balanced",
+     "duel": 0.5,
+     "gap": 0.015,
+     "fee": 0.023,
+     "cash": 0.006,
+     "risk": 0.025,
+     "tree": 0.94
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 92,
+    "wins": 115,
+    "four": 465,
+    "next": 578,
+    "rescues": 5,
+    "lost": 2,
+    "seven": 243,
+    "fee_actions": 24,
+    "objective": 0.004218632312825948,
+    "utility": 0.3532116413116455,
+    "robust": 0.0017838991670556306,
+    "dispersion": 0.0037451451318660615,
+    "positive": 23,
+    "negative": 27
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "broad",
+     "duel": 0.57,
+     "gap": 0.008,
+     "fee": 0.018,
+     "cash": 0.006,
+     "risk": 0.018,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 120,
+    "wins": 114,
+    "four": 467,
+    "next": 579,
+    "rescues": 6,
+    "lost": 4,
+    "seven": 245,
+    "fee_actions": 22,
+    "objective": 0.004604857503374912,
+    "utility": 0.35318857431411743,
+    "robust": 0.0016924623347845014,
+    "dispersion": 0.004179252037249414,
+    "positive": 30,
+    "negative": 31
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "safety",
+     "duel": 0.26,
+     "gap": 0.015,
+     "fee": 0.038,
+     "cash": 0.012,
+     "risk": 0.055,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 106,
+    "wins": 115,
+    "four": 464,
+    "next": 579,
+    "rescues": 4,
+    "lost": 1,
+    "seven": 244,
+    "fee_actions": 16,
+    "objective": 0.0037052811420502556,
+    "utility": 0.3530016243457794,
+    "robust": 0.0016689361136452596,
+    "dispersion": 0.003370918159873053,
+    "positive": 25,
+    "negative": 31
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "deep",
+     "duel": 0.22,
+     "gap": 0.01,
+     "fee": 0.028,
+     "cash": 0.007,
+     "risk": 0.025,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 116,
+    "wins": 115,
+    "four": 465,
+    "next": 579,
+    "rescues": 5,
+    "lost": 2,
+    "seven": 243,
+    "fee_actions": 24,
+    "objective": 0.0036907617678769798,
+    "utility": 0.35253605246543884,
+    "robust": 0.001386424203628453,
+    "dispersion": 0.00381210698318002,
+    "positive": 25,
+    "negative": 36
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "network",
+     "duel": 0.79,
+     "gap": 0.017,
+     "fee": 0.02,
+     "cash": 0.005,
+     "risk": 0.02,
+     "tree": 0.78
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 83,
+    "wins": 112,
+    "four": 466,
+    "next": 578,
+    "rescues": 4,
+    "lost": 4,
+    "seven": 244,
+    "fee_actions": 25,
+    "objective": 0.0022424793941413987,
+    "utility": 0.35088273882865906,
+    "robust": -0.000649969609934474,
+    "dispersion": 0.0036936982730636637,
+    "positive": 21,
+    "negative": 24
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "economy",
+     "duel": 0.45,
+     "gap": 0.017,
+     "fee": 0.042,
+     "cash": 0.02,
+     "risk": 0.035,
+     "tree": 0.98
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 102,
+    "wins": 115,
+    "four": 465,
+    "next": 578,
+    "rescues": 5,
+    "lost": 2,
+    "seven": 246,
+    "fee_actions": 11,
+    "objective": 0.005067800827654201,
+    "utility": 0.35423678159713745,
+    "robust": 0.002656907238483993,
+    "dispersion": 0.0037156043665592903,
+    "positive": 24,
+    "negative": 27
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "explore",
+     "duel": 0.39,
+     "gap": 0.012,
+     "fee": 0.015,
+     "cash": 0.004,
+     "risk": 0.01,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 4,
+     "changes": 1,
+     "packs": true,
+     "pack_gap": 0.039,
+     "margin": 0.011,
+     "prudence": 0.68
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 102,
+    "wins": 115,
+    "four": 468,
+    "next": 579,
+    "rescues": 6,
+    "lost": 3,
+    "seven": 246,
+    "fee_actions": 36,
+    "objective": 0.005235424071562176,
+    "utility": 0.3546576201915741,
+    "robust": 0.0028146081938799283,
+    "dispersion": 0.0041558324164866775,
+    "positive": 24,
+    "negative": 32
+   },
+   "slot": 1
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "guard",
+     "duel": 0.55,
+     "gap": 0.027,
+     "fee": 0.028,
+     "cash": 0.009,
+     "risk": 0.035,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 53,
+    "wins": 114,
+    "four": 466,
+    "next": 579,
+    "rescues": 3,
+    "lost": 1,
+    "seven": 248,
+    "fee_actions": 31,
+    "objective": 0.004069121520671529,
+    "utility": 0.3539375960826874,
+    "robust": 0.002237964117305634,
+    "dispersion": 0.002920578720340822,
+    "positive": 17,
+    "negative": 15
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "balanced",
+     "duel": 0.5,
+     "gap": 0.015,
+     "fee": 0.023,
+     "cash": 0.006,
+     "risk": 0.025,
+     "tree": 0.94
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 107,
+    "wins": 114,
+    "four": 467,
+    "next": 579,
+    "rescues": 5,
+    "lost": 3,
+    "seven": 247,
+    "fee_actions": 22,
+    "objective": 0.0046674433669129,
+    "utility": 0.35370776057243347,
+    "robust": 0.0020982794046907442,
+    "dispersion": 0.003891539274294825,
+    "positive": 28,
+    "negative": 29
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "broad",
+     "duel": 0.57,
+     "gap": 0.008,
+     "fee": 0.018,
+     "cash": 0.006,
+     "risk": 0.018,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 123,
+    "wins": 113,
+    "four": 468,
+    "next": 578,
+    "rescues": 5,
+    "lost": 4,
+    "seven": 244,
+    "fee_actions": 22,
+    "objective": 0.003371500704297892,
+    "utility": 0.3520427346229553,
+    "robust": 0.0005069287975255439,
+    "dispersion": 0.004017431423709795,
+    "positive": 29,
+    "negative": 35
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "safety",
+     "duel": 0.26,
+     "gap": 0.015,
+     "fee": 0.038,
+     "cash": 0.012,
+     "risk": 0.055,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 127,
+    "wins": 112,
+    "four": 465,
+    "next": 579,
+    "rescues": 4,
+    "lost": 4,
+    "seven": 242,
+    "fee_actions": 14,
+    "objective": 0.0013148551941171828,
+    "utility": 0.3493792414665222,
+    "robust": -0.001633496138411405,
+    "dispersion": 0.0037965574739707918,
+    "positive": 30,
+    "negative": 35
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "deep",
+     "duel": 0.22,
+     "gap": 0.01,
+     "fee": 0.028,
+     "cash": 0.007,
+     "risk": 0.025,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 153,
+    "wins": 113,
+    "four": 466,
+    "next": 579,
+    "rescues": 5,
+    "lost": 4,
+    "seven": 242,
+    "fee_actions": 21,
+    "objective": 0.002629097456602245,
+    "utility": 0.3503916263580322,
+    "robust": -0.00045868030896398996,
+    "dispersion": 0.004102192890114214,
+    "positive": 31,
+    "negative": 42
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "network",
+     "duel": 0.79,
+     "gap": 0.017,
+     "fee": 0.02,
+     "cash": 0.005,
+     "risk": 0.02,
+     "tree": 0.78
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 89,
+    "wins": 113,
+    "four": 465,
+    "next": 579,
+    "rescues": 4,
+    "lost": 3,
+    "seven": 245,
+    "fee_actions": 27,
+    "objective": 0.0031035084297807523,
+    "utility": 0.3519216477870941,
+    "robust": 0.0004344444694689203,
+    "dispersion": 0.003586718194411699,
+    "positive": 22,
+    "negative": 27
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "economy",
+     "duel": 0.45,
+     "gap": 0.017,
+     "fee": 0.042,
+     "cash": 0.02,
+     "risk": 0.035,
+     "tree": 0.98
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 113,
+    "wins": 113,
+    "four": 462,
+    "next": 579,
+    "rescues": 4,
+    "lost": 3,
+    "seven": 241,
+    "fee_actions": 8,
+    "objective": 0.0013521336869966186,
+    "utility": 0.3501221537590027,
+    "robust": -0.001295509473980071,
+    "dispersion": 0.0036611062763367607,
+    "positive": 26,
+    "negative": 31
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     0
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "explore",
+     "duel": 0.39,
+     "gap": 0.012,
+     "fee": 0.015,
+     "cash": 0.004,
+     "risk": 0.01,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 124,
+    "wins": 114,
+    "four": 464,
+    "next": 579,
+    "rescues": 5,
+    "lost": 3,
+    "seven": 246,
+    "fee_actions": 34,
+    "objective": 0.0035956848963030284,
+    "utility": 0.35282519459724426,
+    "robust": 0.0011636459249675522,
+    "dispersion": 0.003872173854439092,
+    "positive": 30,
+    "negative": 33
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "guard",
+     "duel": 0.55,
+     "gap": 0.027,
+     "fee": 0.028,
+     "cash": 0.009,
+     "risk": 0.035,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 92,
+    "wins": 116,
+    "four": 465,
+    "next": 579,
+    "rescues": 5,
+    "lost": 1,
+    "seven": 247,
+    "fee_actions": 25,
+    "objective": 0.006082284412345627,
+    "utility": 0.3552100658416748,
+    "robust": 0.0038439951078783436,
+    "dispersion": 0.003665201025081237,
+    "positive": 21,
+    "negative": 29
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "balanced",
+     "duel": 0.5,
+     "gap": 0.015,
+     "fee": 0.023,
+     "cash": 0.006,
+     "risk": 0.025,
+     "tree": 0.94
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 146,
+    "wins": 114,
+    "four": 464,
+    "next": 580,
+    "rescues": 6,
+    "lost": 4,
+    "seven": 243,
+    "fee_actions": 20,
+    "objective": 0.0049696907622423705,
+    "utility": 0.3517096936702728,
+    "robust": 0.0010721334935281874,
+    "dispersion": 0.004732325480639612,
+    "positive": 29,
+    "negative": 44
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "broad",
+     "duel": 0.57,
+     "gap": 0.008,
+     "fee": 0.018,
+     "cash": 0.006,
+     "risk": 0.018,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 201,
+    "wins": 113,
+    "four": 463,
+    "next": 579,
+    "rescues": 8,
+    "lost": 7,
+    "seven": 236,
+    "fee_actions": 17,
+    "objective": 0.0027200409816487752,
+    "utility": 0.34836432337760925,
+    "robust": -0.0018624081666449863,
+    "dispersion": 0.005167012383232571,
+    "positive": 35,
+    "negative": 56
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "safety",
+     "duel": 0.26,
+     "gap": 0.015,
+     "fee": 0.038,
+     "cash": 0.012,
+     "risk": 0.055,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 155,
+    "wins": 115,
+    "four": 466,
+    "next": 579,
+    "rescues": 7,
+    "lost": 4,
+    "seven": 244,
+    "fee_actions": 12,
+    "objective": 0.00485923950712661,
+    "utility": 0.3530135750770569,
+    "robust": 0.0019739528218279513,
+    "dispersion": 0.00439662227117408,
+    "positive": 31,
+    "negative": 39
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "deep",
+     "duel": 0.22,
+     "gap": 0.01,
+     "fee": 0.028,
+     "cash": 0.007,
+     "risk": 0.025,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 174,
+    "wins": 114,
+    "four": 467,
+    "next": 579,
+    "rescues": 8,
+    "lost": 6,
+    "seven": 241,
+    "fee_actions": 22,
+    "objective": 0.005077953084205655,
+    "utility": 0.35135963559150696,
+    "robust": 0.0008837646474596241,
+    "dispersion": 0.0052013035167858815,
+    "positive": 32,
+    "negative": 48
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "network",
+     "duel": 0.79,
+     "gap": 0.017,
+     "fee": 0.02,
+     "cash": 0.005,
+     "risk": 0.02,
+     "tree": 0.78
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 160,
+    "wins": 115,
+    "four": 464,
+    "next": 578,
+    "rescues": 9,
+    "lost": 6,
+    "seven": 243,
+    "fee_actions": 16,
+    "objective": 0.005799573994203334,
+    "utility": 0.3525008261203766,
+    "robust": 0.001830011195248222,
+    "dispersion": 0.00525219248498246,
+    "positive": 30,
+    "negative": 46
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "economy",
+     "duel": 0.45,
+     "gap": 0.017,
+     "fee": 0.042,
+     "cash": 0.02,
+     "risk": 0.035,
+     "tree": 0.98
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 145,
+    "wins": 115,
+    "four": 464,
+    "next": 580,
+    "rescues": 6,
+    "lost": 3,
+    "seven": 246,
+    "fee_actions": 6,
+    "objective": 0.005007492529544709,
+    "utility": 0.35370463132858276,
+    "robust": 0.0023474634348205257,
+    "dispersion": 0.004074031783396178,
+    "positive": 31,
+    "negative": 36
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     1
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "explore",
+     "duel": 0.39,
+     "gap": 0.012,
+     "fee": 0.015,
+     "cash": 0.004,
+     "risk": 0.01,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 158,
+    "wins": 116,
+    "four": 463,
+    "next": 579,
+    "rescues": 7,
+    "lost": 3,
+    "seven": 243,
+    "fee_actions": 35,
+    "objective": 0.005792584108183026,
+    "utility": 0.3535630702972412,
+    "robust": 0.0025667892622609646,
+    "dispersion": 0.0046881073319040055,
+    "positive": 29,
+    "negative": 47
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "guard",
+     "duel": 0.55,
+     "gap": 0.027,
+     "fee": 0.028,
+     "cash": 0.009,
+     "risk": 0.035,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 134,
+    "wins": 116,
+    "four": 467,
+    "next": 578,
+    "rescues": 8,
+    "lost": 4,
+    "seven": 246,
+    "fee_actions": 22,
+    "objective": 0.0075182247249794415,
+    "utility": 0.3553221821784973,
+    "robust": 0.004121555565208574,
+    "dispersion": 0.004936729764703702,
+    "positive": 31,
+    "negative": 34
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "balanced",
+     "duel": 0.5,
+     "gap": 0.015,
+     "fee": 0.023,
+     "cash": 0.006,
+     "risk": 0.025,
+     "tree": 0.94
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 195,
+    "wins": 113,
+    "four": 467,
+    "next": 580,
+    "rescues": 9,
+    "lost": 8,
+    "seven": 242,
+    "fee_actions": 17,
+    "objective": 0.004812064919557152,
+    "utility": 0.3509828448295593,
+    "robust": 0.00027173480151155985,
+    "dispersion": 0.005453804213557478,
+    "positive": 35,
+    "negative": 47
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "broad",
+     "duel": 0.57,
+     "gap": 0.008,
+     "fee": 0.018,
+     "cash": 0.006,
+     "risk": 0.018,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 278,
+    "wins": 107,
+    "four": 465,
+    "next": 578,
+    "rescues": 9,
+    "lost": 14,
+    "seven": 233,
+    "fee_actions": 19,
+    "objective": -0.0021918508215625046,
+    "utility": 0.34137797355651855,
+    "robust": -0.008669344487097316,
+    "dispersion": 0.006726085926259047,
+    "positive": 36,
+    "negative": 59
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "safety",
+     "duel": 0.26,
+     "gap": 0.015,
+     "fee": 0.038,
+     "cash": 0.012,
+     "risk": 0.055,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 161,
+    "wins": 113,
+    "four": 466,
+    "next": 579,
+    "rescues": 7,
+    "lost": 6,
+    "seven": 244,
+    "fee_actions": 11,
+    "objective": 0.004847907532942147,
+    "utility": 0.3512408137321472,
+    "robust": 0.0005647024162766098,
+    "dispersion": 0.005165393032537397,
+    "positive": 30,
+    "negative": 43
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "deep",
+     "duel": 0.22,
+     "gap": 0.01,
+     "fee": 0.028,
+     "cash": 0.007,
+     "risk": 0.025,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 179,
+    "wins": 113,
+    "four": 467,
+    "next": 579,
+    "rescues": 7,
+    "lost": 6,
+    "seven": 244,
+    "fee_actions": 19,
+    "objective": 0.005086520253941814,
+    "utility": 0.3511594533920288,
+    "robust": 0.000717359824074349,
+    "dispersion": 0.005195859955487241,
+    "positive": 31,
+    "negative": 50
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "network",
+     "duel": 0.79,
+     "gap": 0.017,
+     "fee": 0.02,
+     "cash": 0.005,
+     "risk": 0.02,
+     "tree": 0.78
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 255,
+    "wins": 108,
+    "four": 464,
+    "next": 578,
+    "rescues": 11,
+    "lost": 15,
+    "seven": 231,
+    "fee_actions": 16,
+    "objective": -0.0019261024225038685,
+    "utility": 0.34209173917770386,
+    "robust": -0.008343153417344354,
+    "dispersion": 0.006975364440160213,
+    "positive": 35,
+    "negative": 56
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "economy",
+     "duel": 0.45,
+     "gap": 0.017,
+     "fee": 0.042,
+     "cash": 0.02,
+     "risk": 0.035,
+     "tree": 0.98
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 183,
+    "wins": 114,
+    "four": 466,
+    "next": 580,
+    "rescues": 8,
+    "lost": 6,
+    "seven": 239,
+    "fee_actions": 5,
+    "objective": 0.004743290091146978,
+    "utility": 0.3515571355819702,
+    "robust": 0.0004705265409211154,
+    "dispersion": 0.005299836471188107,
+    "positive": 34,
+    "negative": 44
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     2
+    ],
+    "weights": [
+     1.0
+    ],
+    "policy": {
+     "name": "explore",
+     "duel": 0.39,
+     "gap": 0.012,
+     "fee": 0.015,
+     "cash": 0.004,
+     "risk": 0.01,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 199,
+    "wins": 113,
+    "four": 464,
+    "next": 580,
+    "rescues": 8,
+    "lost": 7,
+    "seven": 242,
+    "fee_actions": 28,
+    "objective": 0.004072626986345539,
+    "utility": 0.3505324423313141,
+    "robust": -0.00032142561939889217,
+    "dispersion": 0.005394679507066244,
+    "positive": 33,
+    "negative": 53
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "guard",
+     "duel": 0.55,
+     "gap": 0.027,
+     "fee": 0.028,
+     "cash": 0.009,
+     "risk": 0.035,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 82,
+    "wins": 115,
+    "four": 465,
+    "next": 579,
+    "rescues": 4,
+    "lost": 1,
+    "seven": 246,
+    "fee_actions": 21,
+    "objective": 0.0047948492709256885,
+    "utility": 0.35414639115333557,
+    "robust": 0.002678379513100705,
+    "dispersion": 0.0032619024730420492,
+    "positive": 21,
+    "negative": 23
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "balanced",
+     "duel": 0.5,
+     "gap": 0.015,
+     "fee": 0.023,
+     "cash": 0.006,
+     "risk": 0.025,
+     "tree": 0.94
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 141,
+    "wins": 115,
+    "four": 467,
+    "next": 579,
+    "rescues": 7,
+    "lost": 4,
+    "seven": 245,
+    "fee_actions": 17,
+    "objective": 0.006726085716991563,
+    "utility": 0.3539895713329315,
+    "robust": 0.003010745603040976,
+    "dispersion": 0.0049276646218366455,
+    "positive": 27,
+    "negative": 41
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "broad",
+     "duel": 0.57,
+     "gap": 0.008,
+     "fee": 0.018,
+     "cash": 0.006,
+     "risk": 0.018,
+     "tree": 0.9
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 181,
+    "wins": 112,
+    "four": 466,
+    "next": 579,
+    "rescues": 8,
+    "lost": 8,
+    "seven": 244,
+    "fee_actions": 15,
+    "objective": 0.0042944510873413975,
+    "utility": 0.3506218492984772,
+    "robust": -0.00035683661968566056,
+    "dispersion": 0.005512409536392583,
+    "positive": 34,
+    "negative": 49
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "safety",
+     "duel": 0.26,
+     "gap": 0.015,
+     "fee": 0.038,
+     "cash": 0.012,
+     "risk": 0.055,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 144,
+    "wins": 113,
+    "four": 466,
+    "next": 579,
+    "rescues": 5,
+    "lost": 4,
+    "seven": 242,
+    "fee_actions": 13,
+    "objective": 0.002637102577490071,
+    "utility": 0.35036730766296387,
+    "robust": -0.00045695092361779945,
+    "dispersion": 0.004097947192815833,
+    "positive": 29,
+    "negative": 42
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "deep",
+     "duel": 0.22,
+     "gap": 0.01,
+     "fee": 0.028,
+     "cash": 0.007,
+     "risk": 0.025,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 168,
+    "wins": 113,
+    "four": 467,
+    "next": 579,
+    "rescues": 6,
+    "lost": 5,
+    "seven": 242,
+    "fee_actions": 21,
+    "objective": 0.004180141465409243,
+    "utility": 0.3505607545375824,
+    "robust": 0.00012216711064110463,
+    "dispersion": 0.004838200409150848,
+    "positive": 32,
+    "negative": 46
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "network",
+     "duel": 0.79,
+     "gap": 0.017,
+     "fee": 0.02,
+     "cash": 0.005,
+     "risk": 0.02,
+     "tree": 0.78
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 136,
+    "wins": 111,
+    "four": 466,
+    "next": 578,
+    "rescues": 7,
+    "lost": 8,
+    "seven": 242,
+    "fee_actions": 15,
+    "objective": 0.0030049554028866205,
+    "utility": 0.34935271739959717,
+    "robust": -0.0016829620269060922,
+    "dispersion": 0.005202634098694395,
+    "positive": 31,
+    "negative": 41
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "economy",
+     "duel": 0.45,
+     "gap": 0.017,
+     "fee": 0.042,
+     "cash": 0.02,
+     "risk": 0.035,
+     "tree": 0.98
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 140,
+    "wins": 114,
+    "four": 464,
+    "next": 579,
+    "rescues": 6,
+    "lost": 4,
+    "seven": 241,
+    "fee_actions": 6,
+    "objective": 0.0032002190976205907,
+    "utility": 0.3515188992023468,
+    "robust": 0.00015118323974538613,
+    "dispersion": 0.00426803265137486,
+    "positive": 26,
+    "negative": 41
+   },
+   "slot": 2
+  },
+  {
+   "config": {
+    "members": [
+     0,
+     1,
+     2
+    ],
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "policy": {
+     "name": "explore",
+     "duel": 0.39,
+     "gap": 0.012,
+     "fee": 0.015,
+     "cash": 0.004,
+     "risk": 0.01,
+     "tree": 1.0
+    },
+    "play": {
+     "low": 1,
+     "high": 8,
+     "visits": 5,
+     "changes": 2,
+     "packs": true,
+     "pack_gap": 0.023,
+     "margin": 0.003,
+     "prudence": 0.2
+    }
+   },
+   "metrics": {
+    "episodes": 128,
+    "count": 604,
+    "changes": 150,
+    "wins": 116,
+    "four": 464,
+    "next": 579,
+    "rescues": 7,
+    "lost": 3,
+    "seven": 246,
+    "fee_actions": 29,
+    "objective": 0.006747117601267878,
+    "utility": 0.35445666313171387,
+    "robust": 0.003465823160681363,
+    "dispersion": 0.0048258241308962975,
+    "positive": 29,
+    "negative": 45
+   },
+   "slot": 2
+  }
+ ],
+ "anchor": {
+  "episodes": 128,
+  "count": 604,
+  "changes": 0,
+  "wins": 112,
+  "four": 465,
+  "next": 579,
+  "rescues": 0,
+  "lost": 0,
+  "seven": 247,
+  "fee_actions": 48,
+  "objective": 0.0,
+  "utility": 0.35183507204055786,
+  "robust": 0.0,
+  "dispersion": 0.0,
+  "positive": 0,
+  "negative": 0
+ },
+ "seconds": 144.217
+}

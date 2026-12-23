@@ -1,0 +1,246 @@
+{
+ "model": "cc2d9d118d270bd822a2b68ef13453badc52146c65febcf38ca96fdf805ba731",
+ "selected": "p0",
+ "input_hash": "0e406bd2ae5591c7d6b0c3557a0a51378efa38cc1297614eb018f9377f576fce",
+ "holdout_count": 2125,
+ "episodes": 128,
+ "positions": 584,
+ "seen_different_wins": 116,
+ "q_parameters": 371826,
+ "leaf_parameters": {
+  "valueA": 333705,
+  "valueB": 571913
+ },
+ "unique_parameters": 1277444,
+ "brier": 0.11723123490810394,
+ "constant": 0.14783331751823425,
+ "observed_rate": 0.18023529648780823,
+ "predicted_rate": 0.16232645511627197,
+ "heads": {
+  "brier": [
+   0.11723121255636215,
+   0.027459584176540375,
+   0.1201561689376831,
+   0.1674879789352417,
+   0.14689570665359497,
+   0.12450619041919708,
+   0.053086355328559875,
+   0.10299116373062134,
+   0.07425858080387115
+  ],
+  "delta_error": 0.06461552530527115,
+  "metric": 0.10579507797956467
+ },
+ "individual": {
+  "2": {
+   "brier": [
+    0.11723121255636215,
+    0.027459584176540375,
+    0.1201561689376831,
+    0.1674879789352417,
+    0.14689570665359497,
+    0.12450619041919708,
+    0.053086355328559875,
+    0.10299116373062134,
+    0.07425858080387115
+   ],
+   "delta_error": 0.06461552530527115,
+   "metric": 0.10579507797956467
+  }
+ },
+ "symmetry": {
+  "2": {
+   "center": 5.108969602929392e-08,
+   "permutation": 9.5367431640625e-07,
+   "padding": 0.0
+  }
+ },
+ "winner_order": {
+  "correct": 190,
+  "ties": 0,
+  "pairs": 325
+ },
+ "conditional": {
+  "episodes": 126,
+  "count": 584,
+  "changes": 218,
+  "wins": 121,
+  "four": 461,
+  "next": 572,
+  "rescues": 10,
+  "lost": 14,
+  "seven": 200,
+  "fee_actions": 38,
+  "objective": 0.0010454742498991114,
+  "utility": 0.3565082252025604,
+  "robust": -0.005214168360593161,
+  "dispersion": 0.0073530375238437095,
+  "positive": 53,
+  "negative": 36
+ },
+ "anchor": {
+  "episodes": 126,
+  "count": 584,
+  "changes": 0,
+  "wins": 125,
+  "four": 463,
+  "next": 574,
+  "rescues": 0,
+  "lost": 0,
+  "seven": 204,
+  "fee_actions": 39,
+  "objective": 0.0,
+  "utility": 0.361931174993515,
+  "robust": 0.0,
+  "dispersion": 0.0,
+  "positive": 0,
+  "negative": 0
+ },
+ "free_chosen_observed": 434,
+ "scope": "Q diagnostics only. Only settled alternatives are ranked for conditional metrics. No claim of full-policy win rate from a partial action set. No gates or envelope applied.",
+ "conditional_checks": {
+  "conditional": {
+   "value_tree": {
+    "episodes": 126,
+    "count": 584,
+    "changes": 318,
+    "wins": 125,
+    "four": 463,
+    "next": 569,
+    "rescues": 17,
+    "lost": 17,
+    "seven": 204,
+    "fee_actions": 125,
+    "objective": 0.00827629551818033,
+    "utility": 0.36139732599258423,
+    "robust": 0.00015506136435733528,
+    "dispersion": 0.009060045190029392,
+    "positive": 48,
+    "negative": 60
+   },
+   "predicted_win": {
+    "episodes": 126,
+    "count": 584,
+    "changes": 463,
+    "wins": 108,
+    "four": 458,
+    "next": 568,
+    "rescues": 14,
+    "lost": 31,
+    "seven": 197,
+    "fee_actions": 65,
+    "objective": -0.007406307028423252,
+    "utility": 0.34081438183784485,
+    "robust": -0.01837510093555131,
+    "dispersion": 0.010729028079118689,
+    "positive": 58,
+    "negative": 57
+   },
+   "composite_return": {
+    "episodes": 126,
+    "count": 584,
+    "changes": 435,
+    "wins": 108,
+    "four": 455,
+    "next": 568,
+    "rescues": 14,
+    "lost": 31,
+    "seven": 198,
+    "fee_actions": 64,
+    "objective": -0.008529060801694913,
+    "utility": 0.34048667550086975,
+    "robust": -0.019470166003753436,
+    "dispersion": 0.010485835350830103,
+    "positive": 60,
+    "negative": 55
+   },
+   "deployed_score": {
+    "episodes": 126,
+    "count": 584,
+    "changes": 67,
+    "wins": 126,
+    "four": 465,
+    "next": 572,
+    "rescues": 3,
+    "lost": 2,
+    "seven": 202,
+    "fee_actions": 28,
+    "objective": 0.0026826270226457507,
+    "utility": 0.3627247214317322,
+    "robust": 0.0006413826773154583,
+    "dispersion": 0.003122345579030691,
+    "positive": 20,
+    "negative": 16
+   },
+   "r25": {
+    "episodes": 126,
+    "count": 584,
+    "changes": 0,
+    "wins": 125,
+    "four": 463,
+    "next": 574,
+    "rescues": 0,
+    "lost": 0,
+    "seven": 204,
+    "fee_actions": 39,
+    "objective": 0.0,
+    "utility": 0.361931174993515,
+    "robust": 0.0,
+    "dispersion": 0.0,
+    "positive": 0,
+    "negative": 0
+   },
+   "with_limits": {
+    "episodes": 126,
+    "count": 584,
+    "changes": 67,
+    "wins": 126,
+    "four": 465,
+    "next": 572,
+    "rescues": 3,
+    "lost": 2,
+    "seven": 202,
+    "fee_actions": 28,
+    "objective": 0.0026826270226457507,
+    "utility": 0.3627247214317322,
+    "robust": 0.0006413826773154583,
+    "dispersion": 0.003122345579030691,
+    "positive": 20,
+    "negative": 16
+   }
+  },
+  "coverage": {
+   "all": 538,
+   "changed": 93,
+   "changed_observed": 47,
+   "changed_unobserved": 46
+  },
+  "ordering": {
+   "value_tree": {
+    "n": 325,
+    "correct": 215,
+    "ties": 0,
+    "concordance": 0.6615384615384615
+   },
+   "predicted_win": {
+    "n": 325,
+    "correct": 190,
+    "ties": 0,
+    "concordance": 0.5846153846153846
+   },
+   "composite_return": {
+    "n": 325,
+    "correct": 191,
+    "ties": 0,
+    "concordance": 0.5876923076923077
+   },
+   "deployed_score": {
+    "n": 325,
+    "correct": 215,
+    "ties": 14,
+    "concordance": 0.683076923076923
+   }
+  }
+ },
+ "definition": "conditional and anchor rank jointly observed alternatives with raw policy scores. conditional_checks includes the live age, margin and safety limits for one transaction, never a full game."
+}

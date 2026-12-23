@@ -1,0 +1,50 @@
+{
+  "series": "R40",
+  "variant": "P0",
+  "deck": "Red Deck",
+  "stake": "Gold Stake",
+  "members": [
+    "valueA",
+    "valueB",
+    "g2"
+  ],
+  "reference": "R25",
+  "ante_range": [
+    2,
+    7
+  ],
+  "max_evaluations_per_shop": 3,
+  "max_changes_per_shop": 1,
+  "cases": [
+    38,
+    50,
+    73,
+    91,
+    94,
+    278,
+    312,
+    345
+  ],
+  "paired": {
+    "groups": 500,
+    "runs": 1500,
+    "wins": {
+      "R25": 56,
+      "R32": 57,
+      "R40": 75
+    },
+    "r40_decisions": 12840,
+    "r40_changes": 1570
+  },
+  "r25_sha256": "026e631fa0b38be029603779285237e1eb35bc943401cfec9c4bec36c24e5a0d",
+  "sha256": {
+    "cases.json.gz": "191ed918b5246527eb3dc795886468f498159d4349084f2717905ed860aebf7d",
+    "checkpoint/calibration34.json": "5b6a086aa3c125ff5bbdcc45948ba0839f7098f8315d5a81dfd95ab1074411c6",
+    "checkpoint/g2.pt": "2c4260ab06e8831064edeb349b607566f5de81a64c49a22df2167c0f172138e4",
+    "checkpoint/p0.json": "87ab466a54a37e817d3a501f3691a84d6b344879a42ab4285359b0eb1c9b74c7",
+    "checkpoint/pools35.json.gz": "f7352634b9ee5b4bcbe5990a15a50a2a2656122b45107aa7b6d42e2f7807083c",
+    "checkpoint/valueA.pt": "f77535b31cbc1bc912d2c1bf74297a4e177f72b849df103e03b3ddaf9610253d",
+    "checkpoint/valueB.pt": "73a06c5280095d580c11609f528bdc31bbb1172c2aa66e5e4d94917a671c6580",
+    "example.json": "ed492a0f8f3ab98f5db363242dd474f8f34ff5540b5286ad011db73319751e3f"
+  }
+}

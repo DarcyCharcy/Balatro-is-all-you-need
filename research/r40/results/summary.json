@@ -1,0 +1,498 @@
+{
+  "n": 500,
+  "primary": [
+    "r40-r25",
+    "r40-r32"
+  ],
+  "inference": {
+    "mc": "exact conditional two-sided McNemar",
+    "adjusted": "Holm among both primary contrasts",
+    "bootstrap": "percentile by seed",
+    "seed": 400500,
+    "replicates": 50000,
+    "unit": "percentage points"
+  },
+  "contrasts": {
+    "r40-r25": {
+      "a": "r40",
+      "b": "r25",
+      "n": 500,
+      "wins_a": 75,
+      "wins_b": 56,
+      "a_only": 37,
+      "b_only": 18,
+      "both": 38,
+      "neither": 407,
+      "net": 19,
+      "pp": 3.8,
+      "ci95_pp": [
+        1.0,
+        6.800000000000001
+      ],
+      "mcnemar_p": 0.014453833533827731,
+      "delta_ante": 0.04,
+      "ci95_ante": [
+        -0.068,
+        0.15
+      ],
+      "ante_up": 102,
+      "ante_down": 95,
+      "reach_delta": {
+        "2": 0,
+        "3": 3,
+        "4": -5,
+        "5": -11,
+        "6": 8,
+        "7": 14,
+        "8": 16
+      },
+      "holm_p": 0.028907667067655463,
+      "significant": true
+    },
+    "r40-r32": {
+      "a": "r40",
+      "b": "r32",
+      "n": 500,
+      "wins_a": 75,
+      "wins_b": 57,
+      "a_only": 39,
+      "b_only": 21,
+      "both": 36,
+      "neither": 404,
+      "net": 18,
+      "pp": 3.6,
+      "ci95_pp": [
+        0.6,
+        6.6000000000000005
+      ],
+      "mcnemar_p": 0.027340133868077935,
+      "delta_ante": 0.124,
+      "ci95_ante": [
+        0.004,
+        0.242
+      ],
+      "ante_up": 133,
+      "ante_down": 98,
+      "reach_delta": {
+        "2": 0,
+        "3": 3,
+        "4": 1,
+        "5": 5,
+        "6": 27,
+        "7": 18,
+        "8": 13
+      },
+      "holm_p": 0.028907667067655463,
+      "significant": true
+    },
+    "r32-r25": {
+      "a": "r32",
+      "b": "r25",
+      "n": 500,
+      "wins_a": 57,
+      "wins_b": 56,
+      "a_only": 19,
+      "b_only": 18,
+      "both": 38,
+      "neither": 425,
+      "net": 1,
+      "pp": 0.2,
+      "ci95_pp": [
+        -2.1999999999999997,
+        2.6
+      ],
+      "mcnemar_p": 1.0,
+      "delta_ante": -0.084,
+      "ci95_ante": [
+        -0.17,
+        0.004
+      ],
+      "ante_up": 69,
+      "ante_down": 104,
+      "reach_delta": {
+        "2": 0,
+        "3": 0,
+        "4": -6,
+        "5": -16,
+        "6": -19,
+        "7": -4,
+        "8": 3
+      }
+    }
+  },
+  "by_stage": {
+    "r25": {
+      "by_ante": {
+        "1": {
+          "enter": 500,
+          "end": 13,
+          "boss_losses": 6,
+          "advance": 487,
+          "survive": 0.974
+        },
+        "2": {
+          "enter": 487,
+          "end": 37,
+          "boss_losses": 18,
+          "advance": 450,
+          "survive": 0.9240246406570842
+        },
+        "3": {
+          "enter": 450,
+          "end": 34,
+          "boss_losses": 21,
+          "advance": 416,
+          "survive": 0.9244444444444444
+        },
+        "4": {
+          "enter": 416,
+          "end": 62,
+          "boss_losses": 36,
+          "advance": 354,
+          "survive": 0.8509615384615384
+        },
+        "5": {
+          "enter": 354,
+          "end": 127,
+          "boss_losses": 77,
+          "advance": 227,
+          "survive": 0.6412429378531074
+        },
+        "6": {
+          "enter": 227,
+          "end": 98,
+          "boss_losses": 40,
+          "advance": 129,
+          "survive": 0.5682819383259912
+        },
+        "7": {
+          "enter": 129,
+          "end": 46,
+          "boss_losses": 27,
+          "advance": 83,
+          "survive": 0.6434108527131783
+        },
+        "8": {
+          "enter": 83,
+          "end": 27,
+          "boss_losses": 24,
+          "advance": 56,
+          "survive": 0.6746987951807228
+        }
+      },
+      "losses_by_blind": {
+        "Big Blind": 135,
+        "Small Blind": 60,
+        "The Needle": 24,
+        "The Wall": 22,
+        "The Wheel": 16,
+        "The Fish": 16,
+        "The Psychic": 14,
+        "The Plant": 13,
+        "The Water": 12,
+        "The Pillar": 12,
+        "Violet Vessel": 11,
+        "The Flint": 10,
+        "The Window": 9,
+        "The Mark": 9,
+        "The Tooth": 9,
+        "The Manacle": 8,
+        "The Head": 8,
+        "The Mouth": 7,
+        "The Eye": 7,
+        "The House": 7,
+        "Amber Acorn": 6,
+        "The Goad": 6,
+        "The Arm": 5,
+        "The Serpent": 4,
+        "The Hook": 3,
+        "The Club": 3,
+        "Verdant Leaf": 3,
+        "Crimson Heart": 2,
+        "Cerulean Bell": 2,
+        "The Ox": 1
+      },
+      "end56": 225,
+      "losses56": {
+        "Big Blind": 77,
+        "Small Blind": 31,
+        "The Wall": 14,
+        "The Needle": 12,
+        "The Wheel": 10,
+        "The Psychic": 9,
+        "The Tooth": 9,
+        "The Plant": 8,
+        "The Water": 6,
+        "The Pillar": 6,
+        "The Flint": 5,
+        "The Mark": 5,
+        "The Mouth": 5,
+        "The Serpent": 4,
+        "The Eye": 4,
+        "The Fish": 3,
+        "The House": 3,
+        "The Arm": 3,
+        "The Window": 2,
+        "The Hook": 2,
+        "The Club": 2,
+        "The Goad": 2,
+        "The Manacle": 2,
+        "The Head": 1
+      },
+      "near_56": 43,
+      "severe_56": 33,
+      "won_interval": [
+        0.08726280019410226,
+        0.1426536880040623
+      ]
+    },
+    "r32": {
+      "by_ante": {
+        "1": {
+          "enter": 500,
+          "end": 13,
+          "boss_losses": 6,
+          "advance": 487,
+          "survive": 0.974
+        },
+        "2": {
+          "enter": 487,
+          "end": 37,
+          "boss_losses": 18,
+          "advance": 450,
+          "survive": 0.9240246406570842
+        },
+        "3": {
+          "enter": 450,
+          "end": 40,
+          "boss_losses": 26,
+          "advance": 410,
+          "survive": 0.9111111111111111
+        },
+        "4": {
+          "enter": 410,
+          "end": 72,
+          "boss_losses": 44,
+          "advance": 338,
+          "survive": 0.824390243902439
+        },
+        "5": {
+          "enter": 338,
+          "end": 130,
+          "boss_losses": 70,
+          "advance": 208,
+          "survive": 0.6153846153846154
+        },
+        "6": {
+          "enter": 208,
+          "end": 83,
+          "boss_losses": 37,
+          "advance": 125,
+          "survive": 0.6009615384615384
+        },
+        "7": {
+          "enter": 125,
+          "end": 39,
+          "boss_losses": 20,
+          "advance": 86,
+          "survive": 0.688
+        },
+        "8": {
+          "enter": 86,
+          "end": 29,
+          "boss_losses": 24,
+          "advance": 57,
+          "survive": 0.6627906976744186
+        }
+      },
+      "losses_by_blind": {
+        "Big Blind": 138,
+        "Small Blind": 60,
+        "The Needle": 24,
+        "The Wall": 20,
+        "The Wheel": 15,
+        "The Fish": 14,
+        "The Flint": 14,
+        "The Pillar": 12,
+        "The Plant": 12,
+        "The Window": 11,
+        "The Psychic": 10,
+        "The House": 10,
+        "Violet Vessel": 10,
+        "The Eye": 10,
+        "The Manacle": 9,
+        "The Arm": 9,
+        "The Head": 9,
+        "The Water": 8,
+        "The Goad": 8,
+        "The Mark": 7,
+        "The Mouth": 5,
+        "Verdant Leaf": 5,
+        "The Hook": 5,
+        "The Serpent": 4,
+        "Amber Acorn": 4,
+        "The Tooth": 3,
+        "Cerulean Bell": 3,
+        "Crimson Heart": 2,
+        "The Club": 2
+      },
+      "end56": 213,
+      "losses56": {
+        "Big Blind": 74,
+        "Small Blind": 32,
+        "The Needle": 11,
+        "The Wall": 11,
+        "The Wheel": 8,
+        "The Flint": 7,
+        "The Arm": 7,
+        "The Plant": 7,
+        "The Pillar": 6,
+        "The Eye": 6,
+        "The Window": 5,
+        "The Goad": 5,
+        "The Psychic": 5,
+        "The Serpent": 4,
+        "The Water": 4,
+        "The Mouth": 3,
+        "The Hook": 3,
+        "The Tooth": 3,
+        "The Head": 3,
+        "The Fish": 2,
+        "The Club": 2,
+        "The Manacle": 2,
+        "The House": 2,
+        "The Mark": 1
+      },
+      "near_56": 46,
+      "severe_56": 30,
+      "won_interval": [
+        0.08903690099400285,
+        0.1448490898423155
+      ]
+    },
+    "r40": {
+      "by_ante": {
+        "1": {
+          "enter": 500,
+          "end": 13,
+          "boss_losses": 6,
+          "advance": 487,
+          "survive": 0.974
+        },
+        "2": {
+          "enter": 487,
+          "end": 34,
+          "boss_losses": 16,
+          "advance": 453,
+          "survive": 0.9301848049281314
+        },
+        "3": {
+          "enter": 453,
+          "end": 43,
+          "boss_losses": 29,
+          "advance": 411,
+          "survive": 0.9072847682119205
+        },
+        "4": {
+          "enter": 411,
+          "end": 67,
+          "boss_losses": 36,
+          "advance": 343,
+          "survive": 0.8345498783454988
+        },
+        "5": {
+          "enter": 343,
+          "end": 109,
+          "boss_losses": 52,
+          "advance": 235,
+          "survive": 0.685131195335277
+        },
+        "6": {
+          "enter": 235,
+          "end": 94,
+          "boss_losses": 48,
+          "advance": 143,
+          "survive": 0.6085106382978723
+        },
+        "7": {
+          "enter": 143,
+          "end": 41,
+          "boss_losses": 24,
+          "advance": 99,
+          "survive": 0.6923076923076923
+        },
+        "8": {
+          "enter": 99,
+          "end": 24,
+          "boss_losses": 17,
+          "advance": 75,
+          "survive": 0.7575757575757576
+        }
+      },
+      "losses_by_blind": {
+        "Big Blind": 126,
+        "Small Blind": 71,
+        "The Wall": 18,
+        "The Fish": 16,
+        "The Pillar": 14,
+        "The Manacle": 14,
+        "The Needle": 13,
+        "The Flint": 13,
+        "The House": 13,
+        "The Mark": 10,
+        "The Water": 10,
+        "The Goad": 10,
+        "The Eye": 10,
+        "The Psychic": 9,
+        "The Plant": 9,
+        "The Mouth": 8,
+        "The Window": 8,
+        "Violet Vessel": 8,
+        "The Wheel": 7,
+        "The Head": 6,
+        "The Club": 5,
+        "The Tooth": 5,
+        "The Arm": 5,
+        "The Serpent": 4,
+        "Verdant Leaf": 4,
+        "The Hook": 3,
+        "Amber Acorn": 2,
+        "Cerulean Bell": 2,
+        "Crimson Heart": 1,
+        "The Ox": 1
+      },
+      "end56": 203,
+      "losses56": {
+        "Big Blind": 65,
+        "Small Blind": 38,
+        "The Wall": 9,
+        "The Pillar": 8,
+        "The Flint": 7,
+        "The Mark": 6,
+        "The Manacle": 6,
+        "The Plant": 6,
+        "The Needle": 6,
+        "The Fish": 6,
+        "The Goad": 5,
+        "The House": 5,
+        "The Window": 4,
+        "The Serpent": 4,
+        "The Wheel": 4,
+        "The Psychic": 4,
+        "The Water": 4,
+        "The Eye": 4,
+        "The Club": 3,
+        "The Mouth": 3,
+        "The Tooth": 2,
+        "The Arm": 2,
+        "The Hook": 2
+      },
+      "near_56": 34,
+      "severe_56": 30,
+      "won_interval": [
+        0.12137595769138819,
+        0.18396108063169836
+      ]
+    }
+  }
+}

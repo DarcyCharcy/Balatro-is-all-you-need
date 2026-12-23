@@ -1,10 +1,22 @@
 # Balatro is all you need
 
-[English](README.md) · [Skill 入口](skills/balatro/SKILL.md) · [R32 商店模型](skills/balatro/references/r32-zh.md) · [更新日志](CHANGELOG.md) · [下载版本](https://github.com/DarcyCharcy/Balatro-is-all-you-need/releases) · [MIT 开源协议](LICENSE)
+[English](README.md) · [Skill 入口](skills/balatro/SKILL.md) · [R40 商店模型](skills/balatro/references/r40-zh.md) · [R32 商店模型](skills/balatro/references/r32-zh.md) · [更新日志](CHANGELOG.md) · [下载版本](https://github.com/DarcyCharcy/Balatro-is-all-you-need/releases) · [MIT 开源协议](LICENSE)
 
 让 Codex 看着《小丑牌》的画面，帮你选牌、算分、逛商店、过 Boss。你可以发一张截图让它当教练，也可以在支持窗口控制的桌面环境里授权它接手一局。
 
-## R32 · 手里刚好有 25 块，你会花 5 块刷新吗？
+## R40 · 红牌金注 500 局，通关 75 局
+
+[![每格代表一组开局。R40 赢了 75 局，R32 赢了 57 局。点击下载离线互动复盘。](docs/r40/cover-zh.svg)](https://github.com/DarcyCharcy/Balatro-is-all-you-need/releases/download/v0.4.0/r40-results.html)
+
+第 3 底注，手上有 **$24**。你会花 $10 买下「象形文字」，用每回合少一次出牌，换一个底注的成长时间吗？第 91 组，R40 买了，最终通关。R25 和 R32 都直接离店，止步第 6 底注。第 345 组，R40 做了相同的购买决定，这一次却只有它输了。
+
+**[下载离线互动复盘](https://github.com/DarcyCharcy/Balatro-is-all-you-need/releases/download/v0.4.0/r40-results.html)**，在浏览器打开就能按胜负筛选 500 组对局，查看两版第一次做出不同选择的时刻。也可以进入「商店挑战」，先试 8 个真实局面，再揭晓模型选择。
+
+我们在 macOS Steam 独立环境里，让三个冻结策略各打同一批 500 个开局。R40 通关 **75 局（15.0%）**，R32 通关 **57 局（11.4%）**，R25 通关 **56 局（11.2%）**。与 R32 对比，39 组只有 R40 赢，21 组只有 R32 赢，净多赢 18 局。配对胜率差为 **+3.6 个百分点**，95% 区间为 +0.6 至 +6.6 个百分点。两版后续的决策和随机事件也会变化，单次购物无法解释整局胜负。
+
+[下载 v0.4.0](https://github.com/DarcyCharcy/Balatro-is-all-you-need/releases/tag/v0.4.0) · [独立 Skill 压缩包](https://github.com/DarcyCharcy/Balatro-is-all-you-need/releases/download/v0.4.0/balatro-v0.4.0.zip) · [运行 R40](skills/balatro/references/r40-zh.md) · [复现实验](research/r40/README.md) · [1,500 局明细](research/r40/results/games.csv)
+
+## 旧版 R32 · 手里刚好有 25 块，你会花 5 块刷新吗？
 
 [![R31 带着 25 元离店，R32 刷新后剩 20 元。点击下载互动复盘。](docs/r32/cover-zh.svg)](https://github.com/DarcyCharcy/Balatro-is-all-you-need/releases/download/v0.3.0/r32-shops.html)
 
@@ -29,13 +41,13 @@ R31 带着 25 块离店，接下来连过四盲。R32 花 5 块刷新，带着 2
 $skill-installer install https://github.com/DarcyCharcy/Balatro-is-all-you-need/tree/main/skills/balatro
 ```
 
-下一轮对话中输入 `$balatro` 调用。如果列表暂时没有显示，重启 Codex。想固定使用本版，可把链接中的 `main` 改成 `v0.3.0`。手动安装时，只需把 [balatro 文件夹](skills/balatro) 放进 `$CODEX_HOME/skills/`，通常是 `~/.codex/skills/`。已有的个性化版本请另行保留。
+下一轮对话中输入 `$balatro` 调用。如果列表暂时没有显示，重启 Codex。想固定使用本版，可把链接中的 `main` 改成 `v0.4.0`。手动安装时，只需把 [balatro 文件夹](skills/balatro) 放进 `$CODEX_HOME/skills/`，通常是 `~/.codex/skills/`。已有的个性化版本请另行保留。
 
 ## 四种玩法
 
 **复盘商店**
 
-> $balatro 打开 R32 第 58 例，先让我自己选，再告诉我两个模型分别选了什么，以及各自过了几盲。
+> $balatro 打开 R40 第 91 组，先让我自己选。揭晓后，再和第 345 组对比，看看同一张礼券为什么值得讨论。
 
 **截图教学**
 
@@ -52,12 +64,26 @@ $skill-installer install https://github.com/DarcyCharcy/Balatro-is-all-you-need/
 ## 运行条件和边界
 
 - 看图讲解需要能理解图片的 Codex。分数和牌型工具使用 Python 3.9 以上版本，只依赖标准库。
+- R40 案例只需浏览器或标准 Python。用冻结权重重算或试算新商店，需要 Python 3.11 以上版本、NumPy、PyTorch 和 C++17 编译器。
 - R32 案例可直接用浏览器或标准 Python 查看。重算评分需 Python 3.11 以上版本、NumPy 和 PyTorch。从新商店状态生成候选还需 C++17 工具。
 - 可选的 R22 决策示例需要 Python 3.9 以上版本及 macOS 或 Linux 上的 C++17 编译器。普通截图教学和算分不用编译。
 - 实际代玩需要你自己的游戏和可操作游戏窗口的工具。Skill 本身不会安装后台服务，也不读取或修改游戏存档。
 - 随附的可选 Mac 控制程序仅针对 Apple Arcade 的 Balatro+，需要 Swift 和现有的屏幕录制、辅助功能权限。后台拖动可能被游戏忽略，必须看新画面确认。程序不会退回到全局鼠标操作。
 - 计分工具支持 12 类标准牌型和明确输入的触发效果。暗牌、随机事件、复制目标变化和特殊判型要结合游戏画面判断。
 - 战绩记录按需启用，保存在本机。胜利、下一档赌注可选、收藏已登记是三件事，分别核对。下方的模型实验与截图版 Skill 分开统计。
+
+## 在本地复盘 R40
+
+在完整仓库根目录运行以下命令，只需 Python 3.9 以上版本和标准库。
+
+```sh
+python3 skills/balatro/scripts/r40/shops.py case 91 --prompt zh
+python3 skills/balatro/scripts/r40/shops.py case 91
+python3 skills/balatro/scripts/r40/shops.py case 345
+python3 research/r40/verify.py --shops
+```
+
+R40 在第 2 至 7 底注比较购买、换购、重掷与离店。每家店最多改动一次。按照[推理说明](skills/balatro/references/r40-zh.md)编译后，试试保持第 91 组阵容不变，只把钱从 $24 改到 $11。查看完整的[对照方法和复现命令](research/r40/README.md)。
 
 ## 在本地复盘 R32
 

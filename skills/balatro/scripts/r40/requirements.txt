@@ -1,0 +1,2 @@
+# CPU inference and training share the R32 Python stack. Python 3.11+.
+-r ../r32/requirements.txt

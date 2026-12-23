@@ -1,11 +1,11 @@
 ---
 name: balatro
-description: "Coach or play Balatro (小丑牌) from screenshots or a live desktop game, especially macOS Balatro+. Use for scoring, card and Joker order, shops, Ante 8 runs, stake progression, unlocks, run reviews and offline Red Deck Gold Stake (红牌金注) policy experiments, including R32 shop decisions. Supports English and Chinese. Use a phone-specific skill for iPhone mirroring."
+description: "Coach or play Balatro (小丑牌) from screenshots or a live desktop game, especially macOS Balatro+. Use for scoring, card and Joker order, shops, Ante 8 runs, stake progression, unlocks, run reviews and offline Red Deck Gold Stake (红牌金注) policy experiments, including R40 and R32 shop decisions. Supports English and Chinese. Use a phone-specific skill for iPhone mirroring."
 ---
 
 # Balatro is all you need
 
-Respond in the player's language. Treat the visible game as the source of truth. Commands below are relative to this skill directory, regardless of the current workspace. Core calculators use the Python standard library. Recorded R32 shop cases use the standard library. Neural scoring needs NumPy and PyTorch. Building a fresh shortlist and running R22 examples also need C++17.
+Respond in the player's language. Treat the visible game as the source of truth. Commands below are relative to this skill directory, regardless of the current workspace. Core calculators use the Python standard library. Recorded R40 and R32 cases use the standard library. Neural scoring needs NumPy and PyTorch. R40 scoring, new R32 shortlists and R22 examples also need C++17.
 
 ## Pick the requested mode
 
@@ -13,7 +13,8 @@ Respond in the player's language. Treat the visible game as the source of truth.
 - **Play / 实战** — Use app-specific screenshot and gesture tools only when the player requests play. Read [controls](references/controls.md) first. A request to continue means resume the existing run. Starting over, repeated attempts, moving between decks and Endless mode each follow the user's actual goal.
 - **Collect / 收藏** — Check the active profile and current collection against [unlock routes](references/collection.md). Separate a condition met, an item found, and a persistent collection entry. Preserve a viable winning line when collecting incidental items.
 - **Review / 复盘** — Use the supplied evidence or [local run log](references/session.md). Separate confirmed results from hypotheses. Keep private history out of shared files.
-- **R32 / 商店复盘** — For a model decision or a reroll comparison, read the [R32 guide](references/r32.md) or [中文说明](references/r32-zh.md). For a quiz, show the requested case with `python3 scripts/r32/shops.py case 58 --prompt en` (use `zh` for Chinese) and wait for the player’s choice. Omit the prompt flag to reveal the routes. Distinguish the recorded continuation from a new score and report which controller acted. Never infer a whole-run win probability from four blinds or a model utility. Use a matching visible input for new inferences.
+- **R40 / 商店决策** — For R40, paired full-run results or a new Red Deck, Gold Stake shop, read the [R40 guide](references/r40.md) or [中文说明](references/r40-zh.md). For a quiz start with `python3 scripts/r40/shops.py case 91 --prompt en` (use `zh` for Chinese). Wait for the player's choice before revealing the case and its contrasting example 345. Distinguish a recorded decision, a rescore and a fresh shop. Compare final results by matched opening. A ranking utility is meaningful only within the current shop. Never supply hidden state or infer that one purchase caused the ending. This optional offline tool does not take over live play.
+- **R32 / 商店复盘** — For R32 or its four-blind reroll comparisons, read the [R32 guide](references/r32.md) or [中文说明](references/r32-zh.md). For a quiz, show the requested case with `python3 scripts/r32/shops.py case 58 --prompt en` (use `zh` for Chinese) and wait for the player’s choice. Omit the prompt flag to reveal the routes. Distinguish the recorded continuation from a new score and report which controller acted. Never infer a whole-run win probability from four blinds or a model utility. Use a matching visible input for new inferences.
 - **R22 / 开局** — For the older checkpoint, an opening hand or the synthetic shop, read the [R22 guide](references/red-gold.md). Start with `python3 scripts/red_gold/advise.py info`. State any experimental override.
 
 If control is unavailable, say what is missing and continue with any available screenshot. Use only the normal game UI. Do not read or edit game saves, change cloud settings, inject code, install mods or take over the system pointer. Pause input immediately on a player takeover or stop request.

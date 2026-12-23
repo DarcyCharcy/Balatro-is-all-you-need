@@ -1,0 +1,27 @@
+{
+  "members": [
+    2
+  ],
+  "weights": [
+    1.0
+  ],
+  "policy": {
+    "name": "explore",
+    "duel": 0.39,
+    "gap": 0.012,
+    "fee": 0.015,
+    "cash": 0.004,
+    "risk": 0.01,
+    "tree": 1.0
+  },
+  "play": {
+    "low": 2,
+    "high": 7,
+    "visits": 3,
+    "changes": 1,
+    "packs": false,
+    "pack_gap": 0.04,
+    "margin": 0.027,
+    "prudence": 1.0
+  }
+}
